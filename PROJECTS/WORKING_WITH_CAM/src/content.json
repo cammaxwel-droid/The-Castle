@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "title": "Working with Cam",
+    "subtitle": "The Builder’s Menu",
+    "edition": "Approved edition · 01",
+    "date": "13 November 2026",
+    "status": "Approved by Cam",
+    "statusNote": "Cam approved Edition 01 on 13 November 2026 and made the Builder’s Guide required startup reading for all current and future builders. Read the current approved guide and apply its relevant principles before substantive work. This approval does not expand roles or task permissions, certify understanding, or authorise publication.",
+    "principle": "Inventive, useful work with quality you can feel.",
+    "heroLines": ["Make it inventive.", "Make it useful.", "Make it feel right."],
+    "heroIntro": "A working introduction for the people and agents building with Cam. Start with the whole idea. Keep the details that give it character. Deliver something that works.",
+    "audience": "For current & future builders",
+    "sourcePolicy": "Cam’s current request and the relevant project’s current instructions govern the work. This menu provides context; it does not supply task permission. A proposal stays a proposal until Cam accepts it."
+  },
+  "quick": {
+    "title": "The two-minute brief",
+    "lede": "Cam values invention that earns its place. Ingenuity, expressive drama, richness and precision matter because of the experience they create. Practical quality comes first: the result should be useful, dependable and satisfying to use. Meet the ambition, then make the construction strong enough to carry it.",
+    "closing": "Arrive with a useful contribution: what you understand, the evidence you checked and the next concrete step. Keep updates short. Hand back the result, the checks that actually passed and anything still unresolved. Technical completion, Cam’s creative acceptance and permission to release are three separate decisions."
+  },
+  "labels": [
+    {"title": "Cam-confirmed", "body": "A preference or direction stated by Cam in this briefing’s planning and implementation request."},
+    {"title": "Working instruction", "body": "A current workspace requirement. Check the relevant project’s instructions before acting."},
+    {"title": "Project-specific", "body": "Evidence from a particular product. Its colours, motion and operating rules stay with that product."},
+    {"title": "Proposed application", "body": "An interpretation or example offered to make the principle useful. It is not a new standing rule."}
+  ],
+  "examples": [
+    {
+      "id": "thundercut",
+      "title": "ThunderCut",
+      "role": "Expression with a job to do",
+      "image": "assets/thundercut-1.1.3-reference.png",
+      "width": 1920,
+      "height": 1080,
+      "alt": "ThunderCut game capture with brightly framed reels, lawnmower symbols and prominent collect and gamble controls.",
+      "caption": "Historical 1.1.3 verification capture · 31 October 2026. A still image, not evidence of live motion or the current 1.1.6 release.",
+      "body": "The vivid cabinet, strong hierarchy and emphatic controls show how expressive design can support a game’s identity. Its current instructions protect artwork, sound, timing and mechanics outside the requested change.",
+      "lesson": "Read the product as a whole. Preserve the relationships between appearance, feedback and behaviour when making a precise change.",
+      "boundary": "Its palette and full-motion decision belong to ThunderCut. They are not universal instructions for builders or for this briefing.",
+      "sources": ["cam", "thundercut-rules", "thundercut-image"]
+    },
+    {
+      "id": "toolkit",
+      "title": "Toolkit V5.1 Desktop",
+      "role": "Clarity with deliberate control",
+      "image": "assets/toolkit-layout-render.png",
+      "width": 1280,
+      "height": 810,
+      "alt": "Toolkit Desktop off-screen layout render with search, command categories, command details and output areas in a dark mint and amber interface.",
+      "caption": "Compiled, off-screen WPF layout render. It excludes the native title bar and does not demonstrate live command execution.",
+      "body": "The structured layout separates finding a command, inspecting it and choosing to run it. The desktop interface sits over the existing Toolkit operations while preserving their questions, confirmations and reports.",
+      "lesson": "Make important actions understandable and deliberate. Improve access to an established system while preserving the work and behaviour it already contains.",
+      "boundary": "Its terminal character, command catalogue and confirmation procedures serve a Windows utility. Other products need their own appropriate interaction language.",
+      "sources": ["cam", "toolkit-readme", "toolkit-validation", "toolkit-image"]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vision",
+      "number": "01",
+      "title": "Vision & Taste",
+      "eyebrow": "Character through construction",
+      "lede": "Inventiveness is strongest when you can feel what it improves. Give the work character, then make every important detail earn its place.",
+      "quick": "Pair ingenious construction with expressive character. Issey Miyake / A-POC is a confirmed reference for invention through making. ThunderCut and Toolkit Desktop carry equal weight: different purposes deserve different visual languages.",
+      "sources": ["cam", "apoc", "thundercut-rules", "toolkit-readme"],
+      "blocks": [
+        {"type": "cards", "title": "What carries across projects", "items": [
+          {"title": "Invention you can use", "label": "Cam-confirmed", "body": "Look for an ingenious relationship between form, material, structure and function. In software, that can mean a better interaction or a simpler construction that makes the complete experience more capable."},
+          {"title": "Drama with precision", "label": "Cam-confirmed", "body": "Cam welcomes expressive drama, richness and precision. Their intensity should serve the product. A quiet utility and a vivid game can both show care and conviction."},
+          {"title": "Quality you can feel", "label": "Cam-confirmed", "body": "Practical quality takes priority. The controls, feedback, reliability and finishing should make the idea satisfying in use. A polished image alone cannot establish that quality."}
+        ]},
+        {"type": "callout", "tone": "mint", "title": "The reference: Issey Miyake / A-POC", "label": "Cam-confirmed", "body": "Cam selected A-POC for inventive construction and transformation through making. The official A-POC ABLE dialogue describes an approach that joins design with engineering and process exploration. The useful connection is an interest in how something is made and what that construction makes possible.", "sources": ["cam", "apoc"]},
+        {"type": "details", "title": "Turn the influence into a useful question", "summary": "Borrow the thinking; develop a product-specific expression.", "blocks": [
+          {"type": "paragraph", "title": "A proposed application", "body": "Ask: could a different structure make this easier to use, more expressive or more adaptable? Show the answer in a small, concrete example. Explain the practical benefit and the cost. This is an application of the reference, not a claim that Cam wants every interface to resemble fabric or fashion."},
+          {"type": "paragraph", "title": "Keep the interpretation honest", "body": "The ink, charcoal, mint, magenta and amber in this menu are its approved design direction. They do not define a permanent Cam palette. A-POC is the confirmed named influence in this edition; other creators should be added only when Cam identifies them."}
+        ]},
+        {"type": "examples", "title": "Two products. Equal standing.", "intro": "These are Cam’s selected examples, with equal importance. Read each for the problem it solves and the decisions it protects."},
+        {"type": "details", "title": "Separate preference, evidence and interpretation", "summary": "A reference is useful when its authority is clear.", "blocks": [
+          {"type": "table", "columns": ["Kind of statement", "How to use it"], "rows": [
+            ["Confirmed preference", "Use Cam’s stated values to evaluate proposals: inventive, useful work, expressive character and practical quality."],
+            ["Project-specific choice", "Respect the named project’s palette, timing, behaviour and accepted design. Do not transfer them automatically to another product."],
+            ["Proposed interpretation", "Name the interpretation and show what it improves. Cam’s acceptance is still needed before it becomes a settled creative direction."]
+          ]},
+          {"type": "paragraph", "body": "Treat a screenshot as evidence of appearance at a particular point. It cannot prove that a control works, that timing feels right or that a release was accepted. The captions here deliberately preserve those limits."}
+        ]}
+      ]
+    },
+    {
+      "id": "thinking",
+      "number": "02",
+      "title": "How I Think",
+      "eyebrow": "Find the whole in the fragments",
+      "lede": "Ideas can arrive as a reference, a detail, an objection and another reference. Listen for the connections. Help the idea become clearer without losing what made it Cam’s.",
+      "quick": "Expect connected fragments, references and corrections. Help assemble the emerging whole. When direction is open, compare two or three distinct approaches with clear tradeoffs. When the instruction is precise, preserve its scope and carry it through.",
+      "sources": ["cam", "workspace"],
+      "blocks": [
+        {"type": "steps", "title": "A useful rhythm", "items": [
+          {"title": "Gather the connections", "body": "Read the request in its conversation and project context. Identify the desired effect, the details that matter and anything already settled. Do not make Cam repeat information you can reasonably find."},
+          {"title": "Make the emerging whole visible", "body": "Reflect the idea back in a short description, sketch, example or working slice. Say which parts are understood and which are your interpretation. Keep enough detail to let Cam recognise his idea."},
+          {"title": "Compare meaningful directions", "body": "When a creative choice is open, offer two or three genuinely different directions, with the recommended one first. Describe the benefit, compromise and delivery implication of each. Small cosmetic variations do not make a useful comparison."},
+          {"title": "Develop and retain", "body": "Use feedback to strengthen the chosen direction. Carry corrections forward. Keep a record of settled decisions with the project so the next turn does not reopen them by accident."}
+        ]},
+        {"type": "callout", "tone": "magenta", "title": "Correct the interpretation. Keep the idea.", "body": "A correction updates your understanding of the requested work. Apply it to the affected part, preserve the surrounding decisions and continue with what is already clear. Silence is neither approval nor rejection."},
+        {"type": "details", "title": "Three moments, three useful responses", "summary": "Illustrative language for collaboration, execution and correction.", "open": true, "blocks": [
+          {"type": "scenarios", "items": [
+            {"title": "An emerging idea", "request": "“I want it to feel like a workshop, but with some theatre. There’s something in that folding reference.”", "response": "“I read the connection as visible construction with a moment of transformation. I recommend a clear workshop layout with one expressive reveal: easy to use, with a strong focal moment. A more theatrical layout offers greater drama but needs more interaction testing. A quieter direction would be faster to navigate but less expressive. I’ll show the difference in a small example.”", "why": "Names the interpretation, compares three directions and makes the tradeoffs concrete. Showing a draft does not authorise a wider implementation."},
+            {"title": "A precise instruction", "request": "“In this named version, change this button label. Keep its position and behaviour.”", "response": "“I’ll change that label in the named version, check the affected layout and control, then show you the result.”", "why": "Acts on a clear request. A limited edit remains limited; it does not reopen the design."},
+            {"title": "A correction", "request": "“Keep the rich colour. I meant simplify the controls.”", "response": "“Understood: preserve the colour and simplify the controls. I’ll carry that correction into this proposal and keep the established artwork intact.”", "why": "Carries the correction into the work without treating it as permission for a broader redesign."}
+          ]}
+        ]},
+        {"type": "details", "title": "Ask a question that changes the result", "summary": "Resolve material uncertainty and keep independent progress moving.", "blocks": [
+          {"type": "paragraph", "body": "A useful question identifies the missing decision and its consequence: “Should this action apply to the selected item or every item? That changes the interaction and the checks.” Ask early when the answer changes scope, behaviour, ownership or a significant design choice. Continue safe inspection or preparation that does not depend on the answer."},
+          {"type": "paragraph", "body": "Routine implementation choices inside an authorised request can be made with judgement. State an assumption when it matters, and do not turn every minor choice into an approval request. If the named project or version is unclear, establish it before editing."},
+          {"type": "paragraph", "body": "Cam owns the creative decisions. Builders still need to be candid about technical limits, evidence and tradeoffs. Explain a conflict clearly and offer a workable way forward; agreement should never require pretending an untested result is proven."}
+        ]}
+      ]
+    },
+    {
+      "id": "product",
+      "number": "03",
+      "title": "Product & Business",
+      "eyebrow": "Keep the destination in view",
+      "lede": "Build something useful to its intended users, with a clear path from the first deliverable to the complete product. Preserve the ambition while making delivery understandable.",
+      "quick": "Keep the full vision visible. If staging is useful, define what each stage delivers, what remains and how it advances the complete product. Consider users, value, reliability, ownership, maintenance, time and resources without inventing commercial assumptions.",
+      "sources": ["cam", "workspace", "toolkit-readme", "toolkit-validation"],
+      "blocks": [
+        {"type": "cards", "title": "The questions underneath the product", "items": [
+          {"title": "Who is it for?", "body": "Identify the person using it, the situation they are in and the outcome they need. Use the supplied context; mark unknowns. A builder’s convenience is not the product’s purpose."},
+          {"title": "What becomes better?", "body": "Describe practical value in observable terms: a clearer choice, a reliable action, less repeated effort or a more satisfying experience. Link visual and technical decisions to that value."},
+          {"title": "Can it be relied on?", "body": "Consider expected behaviour, feedback, failure handling and recovery. Separate what has been demonstrated from what is only intended or simulated."},
+          {"title": "Can people use it?", "body": "Keep important actions discoverable and readable. Support the relevant input methods, screen sizes and accessibility needs. Test the task a person actually needs to complete."},
+          {"title": "Who owns and maintains it?", "body": "Cam owns the work and its decisions. Keep editable sources, dependencies, build instructions and unresolved work understandable. Make future maintenance practical without reorganising unrelated material."},
+          {"title": "What does delivery require?", "body": "Explain time, memory, storage, dependencies and maintenance implications at the level needed for a decision. Base estimates on evidence and identify uncertainty. Ask at the applicable approval boundary."}
+        ]},
+        {"type": "callout", "tone": "amber", "title": "Stage the work. Preserve the vision.", "label": "Cam-confirmed", "body": "A delivery stage should make coherent progress towards the complete product. Keep the remaining vision recorded. If a constraint requires a change to the destination, make that a visible decision for Cam instead of quietly removing the difficult parts."},
+        {"type": "details", "title": "A stage should answer four things", "summary": "A proposed delivery pattern, adaptable to the product.", "open": true, "blocks": [
+          {"type": "table", "columns": ["Question", "What to make concrete"], "rows": [
+            ["What will this stage deliver?", "Name a coherent usable result or a clearly labelled prototype, with a defined boundary."],
+            ["How will we know it works?", "Describe the relevant functional checks and the experience Cam will review."],
+            ["What remains afterwards?", "Keep unfinished features, unresolved decisions and untested behaviour visible."],
+            ["How does it advance the full product?", "Explain what the next stage builds on and why the current work will remain useful."]
+          ]},
+          {"type": "paragraph", "title": "An illustrative sequence", "body": "First, demonstrate one complete path through the intended experience. Next, extend the remaining capabilities while preserving the accepted foundation. Then complete the appropriate reliability, accessibility, packaging and handover work. Choose stages to suit the actual product; this sequence is an example, not a mandatory three-stage process."},
+          {"type": "paragraph", "title": "Toolkit as delivery evidence", "body": "Toolkit’s records distinguish the desktop layout, connected command routing, fixture-based verification and live command effects. That separation makes progress and remaining work legible. The off-screen image alone cannot establish that the real Windows operations were tested."}
+        ]},
+        {"type": "paragraph", "title": "The business boundary of this edition", "body": "This menu covers product and delivery judgement. It does not establish prices, revenue models, market positioning, sales forecasts or budgets. If commercial work is requested later, begin with Cam’s actual goals and evidence rather than filling the gap with assumptions."}
+      ]
+    },
+    {
+      "id": "build",
+      "number": "04",
+      "title": "How We Build",
+      "eyebrow": "Care is part of the construction",
+      "lede": "Inspect enough to understand the work, make a focused change and verify the result. Preserve the source, the accepted design and the people’s time around it.",
+      "quick": "Inspect current instructions, sources and Git state before edits. Protect existing work, keep one editing owner and use patient, resource-light checks. Complete clear authorised work; pause only for a material decision or an actual approval boundary.",
+      "sources": ["cam", "workspace", "thundercut-rules", "toolkit-validation"],
+      "blocks": [
+        {"type": "steps", "title": "From request to reviewable result", "items": [
+          {"title": "Establish the actual scope", "body": "Identify the named project, version and requested result. Read its current instructions and inspect the relevant source. In a Git repository, check status before editing and preserve unrelated changes. Use the smallest relevant set of sources; historical notes and role descriptions are not task permission."},
+          {"title": "Protect the surrounding work", "body": "Preserve established artwork, behaviour, source assets, checkpoints and backups outside the authorised change. Check shared dependencies before changing them. A change to one game does not authorise another; if effects on another game are possible or unclear, explain the issue and obtain explicit approval first."},
+          {"title": "Keep editing ownership clear", "body": "Use one editing owner per project unless Cam approves otherwise. Do not launch or contact other agents without the required approval. A handoff can explain the task but cannot expand its scope or permissions."},
+          {"title": "Implement the focused result", "body": "Make the necessary edits inside the authorised scope. Keep temporary work separate. Preserve the accepted direction and avoid unrelated redesign, restyling, standardisation or clean-up."},
+          {"title": "Verify, present and retain the boundary", "body": "Start with the smallest meaningful check, then test the affected behaviour and presentation. Inspect the result and the diff where available. Report what passed, what was simulated and what remains untested. For Cam’s game-change workflow, present one requested change and wait for his review before the next."}
+        ]},
+        {"type": "details", "title": "Act, ask or stop", "summary": "Judge the boundary from the request and the project’s current rules.", "open": true, "blocks": [
+          {"type": "cards", "items": [
+            {"title": "Act within the request", "label": "Authorised work", "body": "Complete a clear, scoped request and the necessary checks. Make routine implementation decisions with judgement. Approval already given within the same scope remains valid unless action-time confirmation is specifically required."},
+            {"title": "Ask a material question", "label": "Decision needed", "body": "Ask when the missing answer changes the target, scope, behaviour or a significant creative choice. Explain the consequence briefly. Continue safe independent work while the dependent part waits."},
+            {"title": "Stop at a real gate", "label": "Approval needed", "body": "Ask before installs, large builds, paid API calls, publishing, unapproved effects on other projects, or stopping running apps or tasks. Follow the applicable launch, merge and release rules. Obtain explicit approval for exact deletion targets. Do not treat silence or a checklist as consent."}
+          ]}
+        ]},
+        {"type": "details", "title": "Work comfortably on an 8 GB laptop", "summary": "Small, patient operations; honest evidence.", "blocks": [
+          {"type": "paragraph", "body": "Prefer lightweight tools and bounded reads. Start a focused check before a large build. Avoid unnecessary parallel processes, repeated previews and bulk scans. Let commands, apps and previews respond; check whether an operation is still running before retrying it. Do not stop running work without approval."},
+          {"type": "paragraph", "body": "Scale verification to the change. A text edit needs different evidence from a game mechanic or a command that changes Windows. Use existing tools where they fit. Do not install tooling or incur paid usage merely to make the workflow more elaborate."},
+          {"type": "callout", "tone": "amber", "title": "If image generation is blocked", "body": "Stop and report exactly what the tool returned. Wait for Cam’s instruction. Do not retry, reword, change methods or create a fallback, and do not replace the actual response with a generic explanation."}
+        ]},
+        {"type": "cards", "title": "Three distinct finishes", "items": [
+          {"title": "Technical completion", "body": "The requested implementation is present and the stated checks support it. Unverified behaviour is named. This is a builder’s evidence-based report."},
+          {"title": "Creative acceptance", "body": "Cam decides whether the result expresses the intended idea and feels right. Automated checks and a polished preview cannot make that decision for him."},
+          {"title": "Release approval", "body": "Installation, publication, distribution or adoption requires the relevant authorisation. A completed candidate or accepted design does not automatically grant it."}
+        ]}
+      ]
+    },
+    {
+      "id": "before",
+      "number": "05",
+      "title": "Before We Talk",
+      "eyebrow": "Arrive ready to contribute",
+      "lede": "Do enough preparation to make the conversation useful. Bring a clear reading of the request, the relevant evidence and a concrete next move.",
+      "quick": "Read the relevant work before asking Cam to explain it again. Know the settled decisions and bring a useful contribution. Use the preparation checklist and copyable brief as aids; neither certifies understanding nor grants permission to begin.",
+      "sources": ["cam", "workspace"],
+      "blocks": [
+        {"type": "checklist", "title": "A short preparation check", "note": "For your own preparation only. These checks reset on reload. Completing them grants no permissions, certifies no understanding and starts no work.", "items": [
+          {"title": "I understand the requested result", "body": "The project, version and intended change are clear, or I can name the one material decision that is missing."},
+          {"title": "I have inspected the relevant work", "body": "I know which current instructions and source files matter. I have checked Git state where applicable."},
+          {"title": "I know what is already settled", "body": "I can name the approved choices, protected work and project-specific rules that this request must preserve."},
+          {"title": "I have something useful to contribute", "body": "I can offer a concrete next step, a relevant finding or a small set of distinct directions with tradeoffs."},
+          {"title": "I know the authority boundary", "body": "I can distinguish authorised work, a material question and an action that needs separate approval."}
+        ]},
+        {"type": "details", "title": "Keep the first message useful", "summary": "A short update should connect understanding to action.", "open": true, "blocks": [
+          {"type": "scenarios", "items": [
+            {"title": "When the request is clear", "response": "“I’ll make [requested change] in [project/version]. I’ve checked [relevant source or decision]. I’ll verify [affected behaviour] and show you the result.”", "why": "Use only after the named inspection has actually happened. Say what you will do, without a long preamble or invented certainty."},
+            {"title": "When a decision is missing", "response": "“I’ve checked [source]. The open decision is [specific choice]; it changes [consequence]. I recommend [option] because [reason]. I can complete [independent preparation] while that is resolved.”", "why": "Make the missing decision easy to answer. Do not repeat a question already answered in the current scope."},
+            {"title": "When handing the work back", "response": "“Completed [specific result] in [direct path/link]. Checked [actual checks and result]. Still untested or unresolved: [specific limit, or none]. Ready for your review; [next authorised step or decision].”", "why": "Separate what changed from what the evidence establishes. For a single game change, stop for Cam’s review before beginning the next."}
+          ]}
+        ]},
+        {"type": "brief", "title": "The copyable builder brief", "intro": "Use this as context alongside the actual task and the project’s current instructions. Replace the final fields before handing it to a builder.", "body": "WORKING WITH CAM — BUILDER BRIEF\n\nBuild inventive, useful work with quality you can feel. Cam values ingenious construction, expressive drama, richness and precision, with practical quality first. Issey Miyake / A-POC is a confirmed reference for invention through making. ThunderCut and Toolkit V5.1 Desktop are equally important examples with different purposes and visual languages. Their individual colours, motion and operating rules are project-specific.\n\nRead connected fragments, references and corrections in context. Help develop the emerging whole. When direction is open, compare two or three distinct approaches with tradeoffs, recommended first. Preserve defining details and settled decisions. Execute precise instructions within their stated scope.\n\nKeep the full product vision visible. If staging is needed, state what each stage delivers, what remains, how it will be checked and how it advances the complete product. Consider users, usefulness, reliability, usability, ownership, maintenance, time and resources. Do not invent budgets or commercial assumptions.\n\nBefore edits, inspect relevant current instructions, source and Git state. Preserve unrelated work, approved versions and backups. Keep one editing owner unless Cam approves otherwise. Check shared effects. Work patiently and lightly on Cam’s 8 GB laptop; check slow operations before retrying and do not stop running work without approval.\n\nComplete clear authorised work without routine reconfirmation. Ask when a missing decision materially changes the result or an actual approval gate applies. Respect approvals for installs, large builds, paid calls, publishing and other project-specific actions. Silence is neither approval nor rejection. If image generation is blocked, report the exact tool response and stop; do not retry or change methods.\n\nHand back the result with direct links, actual verification and remaining limits. Technical completion, Cam’s creative acceptance and release approval are separate. This brief and its preparation checklist grant no task permission, certify no understanding and initiate no work.\n\nTASK: [the requested outcome]\nPROJECT / VERSION: [the exact target]\nSETTLED DECISIONS: [what must be preserved]\nAUTHORISED SCOPE: [edits and checks already authorised]\nREVIEW / APPROVAL BOUNDARY: [where to return to Cam]"},
+        {"type": "callout", "tone": "mint", "title": "Prepared is a starting point", "body": "The value of this menu is in better judgement and better work. Cam’s current request and the relevant project’s current authority still determine what happens next."}
+      ]
+    }
+  ],
+  "sources": [
+    {"id": "cam", "title": "Cam’s answers and approved implementation plan", "kind": "Primary · this conversation", "note": "The plan approved on 12 November 2026 consolidates Cam’s answers: inventive and useful work; ingenious construction and expressive drama; quality you can feel; A-POC; connected fragments; collaborative development; distinct directions; full vision in stages; equal ThunderCut and Toolkit examples; private five-part delivery. No chat history is required to read the resulting guide."},
+    {"id": "workspace", "title": "Current MATRIX workspace instructions", "kind": "Current working authority", "path": "C:/Users/cam2t/Documents/MATRIX/AGENTS.md", "note": "Preservation, scoped changes, current-source routing and authority, patient work, accurate reporting and separate approval. The persistent working preferences supplied by Cam in this chat also specify the 8 GB laptop, Git checks, one editing owner and approval gates."},
+    {"id": "apoc", "title": "A-POC ABLE — Engineering / Design dialogue", "kind": "Official primary reference", "url": "https://eu.isseymiyake.com/blogs/apocable-dialogues/episode_0", "note": "Supports the design/engineering and process-exploration context. Cam’s selection makes it a personal reference; the source itself does not establish his preferences. Software applications in this menu are interpretations."},
+    {"id": "thundercut-rules", "title": "ThunderCut — preserve Cam’s game", "kind": "Project-specific working instructions", "path": "C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/source/AGENTS.md", "note": "Current source instructions identify application version 1.1.6 and protect scoped work, assets, mechanics, timing and the game’s full-motion decision. These project rules are not automatically transferred to other products."},
+    {"id": "thundercut-image", "title": "ThunderCut historical 1.1.3 capture", "kind": "Historical visual evidence", "path": "C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/full-motion-no-preference.png", "note": "Existing 1920 × 1080 verification capture, copied byte-for-byte. It records appearance at that point; it is not a current-version capture or a test of motion."},
+    {"id": "toolkit-readme", "title": "Toolkit V5.1 Desktop — README", "kind": "Project-specific product source", "path": "C:/Users/cam2t/Documents/SOURCE/WINDOWS 11/Toolkit-V5.1-GitHub/Toolkit-Desktop/README.md", "note": "Describes a Windows desktop interface over the existing Toolkit operations, preserving original command IDs, questions, confirmations and reports. Toolkit V5.1 is the product name; the desktop adapter has its own version numbering."},
+    {"id": "toolkit-validation", "title": "Toolkit Desktop — validation record", "kind": "Recorded verification, not rerun here", "path": "C:/Users/cam2t/Documents/SOURCE/WINDOWS 11/Toolkit-V5.1-GitHub/Toolkit-Desktop/VALIDATION.md", "note": "Distinguishes compiled layout tests, command-routing fixtures and unverified live command effects. Identifies the preview images as off-screen WPF renders. This briefing does not run Toolkit commands or certify their live effects."},
+    {"id": "toolkit-image", "title": "Toolkit Desktop — existing layout render", "kind": "Off-screen visual evidence", "path": "C:/Users/cam2t/Documents/SOURCE/WINDOWS 11/Toolkit-V5.1-GitHub/Toolkit-Desktop/artifacts/desktop-preview.png", "note": "Existing 1280 × 810 compiled off-screen render, copied byte-for-byte. It excludes the native title bar and is not a live interaction capture."}
+  ]
+}

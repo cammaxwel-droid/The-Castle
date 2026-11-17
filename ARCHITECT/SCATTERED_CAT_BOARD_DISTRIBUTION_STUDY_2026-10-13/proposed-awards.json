@@ -1,0 +1,31 @@
+{
+  "id": "cat-top50-proposed-awards-v01",
+  "label": "ARCHITECT PROPOSAL FOR CAM REVIEW — NOT FINAL PAYOUT APPROVAL",
+  "probabilityTotal": 10000,
+  "minor": { "label": "MINOR", "multiple": 25, "centsPerBet": 2500, "provisional": true },
+  "scratch": {
+    "patches": 3,
+    "prizeTable": [
+      { "tier": "zero", "label": "No extra prize", "weight": 3500, "centsPerBet": 0 },
+      { "tier": "two", "label": "2x bet", "weight": 3500, "centsPerBet": 200 },
+      { "tier": "five", "label": "5x bet", "weight": 2000, "centsPerBet": 500 },
+      { "tier": "ten", "label": "10x bet", "weight": 900, "centsPerBet": 1000 },
+      { "tier": "minor", "label": "MINOR — provisional 25x bet", "weight": 100, "centsPerBet": 2500 }
+    ]
+  },
+  "tower": {
+    "levels": 3,
+    "minConnectedCells": 6,
+    "prizeTable": [
+      { "tier": "zero", "label": "No extra prize", "weight": 4000, "centsPerBet": 0 },
+      { "tier": "one", "label": "1x bet", "weight": 3000, "centsPerBet": 100 },
+      { "tier": "three", "label": "3x bet", "weight": 2000, "centsPerBet": 300 },
+      { "tier": "eight", "label": "8x bet", "weight": 900, "centsPerBet": 800 },
+      { "tier": "minor", "label": "MINOR — provisional 25x bet", "weight": 100, "centsPerBet": 2500 }
+    ]
+  },
+  "catwalk": {
+    "targetRanks": [1, 2, 3, 4],
+    "centsPerMatchPerBet": 50
+  }
+}

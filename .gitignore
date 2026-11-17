@@ -1,0 +1,34 @@
+# Working material — not source
+/.agents/
+/.archive/
+/.codex/
+/TO_SORT/
+desktop.ini
+
+# Projects are published as their own repositories
+/PROJECTS/*
+!/PROJECTS/WORKING_WITH_CAM/
+
+# Tools are published as their own repositories
+/TOOLS/
+
+# Agent working output
+/ARCHITECT/checkpoints/
+/EXECUTIONER/RUNS/
+
+# Creative media — published separately as its own repository
+/NEXUS/NEXUS MEDIA/
+
+# Caches and environments
+**/node_modules/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/site-packages/
+**/.pytest_cache/
+**/.cache/
+**/.tmp/
+**/*.pyc
+**/*.log
+**/Thumbs.db
+**/.DS_Store

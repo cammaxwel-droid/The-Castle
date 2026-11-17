@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="A private five-part introduction to building with Cam: vision, thinking, product, practice and preparation.">
+  <meta name="content-source-sha256" content="36f58f2eb11c194882978905f17227b237b4bf8989989b3d474e89dcb27815cd">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; font-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Working with Cam — The Builder’s Menu</title>
+  <style>:root {
+  color-scheme: dark;
+  --ink: #101513;
+  --sidebar: #0b100e;
+  --surface: #19201c;
+  --surface-raised: #202a24;
+  --text: #eff3e9;
+  --muted: #b2bdb5;
+  --quiet: #9eada3;
+  --line: #37443c;
+  --control-line: #718177;
+  --mint: #b6f2cf;
+  --magenta: #f2a6cd;
+  --amber: #ebce8b;
+  --sidebar-width: 246px;
+  --font: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { margin: 0; background: var(--ink); color: var(--text); font: 16px/1.65 var(--font); -webkit-font-smoothing: antialiased; }
+body:has(dialog[open]) { overflow: hidden; }
+[hidden] { display: none !important; }
+body:not(.enhanced) [data-ui-only] { display: none !important; }
+a { color: inherit; text-underline-offset: .22em; }
+button, input, textarea { font: inherit; }
+button { color: inherit; cursor: pointer; }
+button, a, input, textarea, summary, [tabindex] { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--mint); outline-offset: 5px; }
+textarea:focus-visible, input:focus-visible { outline-offset: 2px; }
+h1, h2, h3, h4, h5, p, blockquote, figure { margin: 0; }
+h1, h2, h3, h4, h5 { line-height: 1.18; font-weight: 600; text-wrap: balance; }
+h2 { font-size: clamp(2.15rem, 3.2vw, 3.25rem); letter-spacing: -.045em; }
+h3 { font-size: 1.45rem; letter-spacing: -.025em; }
+h4 { font-size: 1.16rem; letter-spacing: -.015em; }
+h5 { font-size: .88rem; color: var(--mint); }
+p { color: var(--muted); }
+button, a, summary { touch-action: manipulation; }
+button svg { width: 18px; height: 18px; stroke: currentColor; stroke-width: 1.6; }
+.small { font-size: .79rem; line-height: 1.6; color: var(--quiet); }
+.eyebrow, .nav-label, .edition-tag { font: 600 .67rem/1.5 var(--font); letter-spacing: .12em; text-transform: uppercase; }
+.eyebrow { color: var(--mint); }
+.label { display: block; font-size: .68rem; line-height: 1.5; letter-spacing: .055em; color: var(--quiet); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.skip-link { position: fixed; top: -100px; left: 20px; z-index: 100; padding: 10px 18px; background: var(--mint); color: var(--ink); }
+.skip-link:focus { top: 15px; }
+.sidebar { width: var(--sidebar-width); position: fixed; inset: 0 auto 0 0; z-index: 20; background: var(--sidebar); border-right: 1px solid var(--line); padding: 32px 20px 24px; display: flex; flex-direction: column; overflow-y: auto; }
+.brand { display: flex; gap: 14px; align-items: center; text-decoration: none; font-size: 1.52rem; font-weight: 600; letter-spacing: -.05em; line-height: 1.12; padding: 4px 4px 0; }
+.brand-dot { color: var(--mint); }
+.brand-name > span { display: block; }
+.brand-mark { display: flex; align-items: center; width: 29px; height: 44px; gap: 4px; }
+.brand-mark i { width: 6px; height: 36px; background: var(--mint); transform: skewY(-28deg); }
+.brand-mark i:nth-child(2) { height: 25px; background: var(--magenta); }
+.brand-mark i:nth-child(3) { height: 15px; background: var(--amber); }
+.sidebar-meta { display: flex; flex-direction: column; gap: 4px; margin: 22px 4px 29px; font-size: .8rem; color: var(--muted); }
+.overview-link { display: flex; align-items: center; gap: 9px; padding: 10px 11px; border: 1px solid var(--line); text-decoration: none; font-size: .78rem; border-radius: 4px; }
+.overview-link:hover, .overview-link[aria-current="page"] { background: var(--surface-raised); border-color: var(--control-line); }
+.overview-symbol { color: var(--mint); font-size: 1.15rem; }
+.sidebar nav { margin-top: 29px; }
+.nav-label { display: block; color: var(--quiet); padding: 0 11px; margin-bottom: 14px; font-size: .59rem; }
+.nav-link { display: flex; align-items: center; gap: 12px; padding: 12px 10px; border: 1px solid transparent; text-decoration: none; font-size: .8rem; line-height: 1.5; border-radius: 3px; margin-bottom: 6px; transition: background 160ms, border-color 160ms; }
+.nav-number { color: var(--quiet); font-size: .69rem; font-variant-numeric: tabular-nums; }
+.nav-arrow { margin-left: auto; color: var(--quiet); }
+.nav-link:hover { background: var(--surface); }
+.nav-link[aria-current="page"] { background: var(--surface-raised); border-color: var(--line); color: var(--mint); }
+.nav-link[aria-current="page"] .nav-number, .nav-link[aria-current="page"] .nav-arrow { color: var(--mint); }
+.sidebar-footer { margin-top: auto; padding: 38px 9px 0; }
+.status { display: flex; gap: 7px; align-items: center; color: var(--amber); font-size: .69rem; }
+.status > span { width: 5px; height: 5px; background: var(--amber); border-radius: 50%; }
+.sidebar-footer p { font-size: .86rem; margin: 13px 0 19px; line-height: 1.5; }
+.sidebar-footer a { font-size: .72rem; color: var(--muted); }
+.workspace { margin-left: var(--sidebar-width); min-width: 0; }
+.topbar { min-height: 74px; border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 22px; padding: 15px 42px; background: var(--ink); position: sticky; top: 0; z-index: 10; }
+body:not(.enhanced) .topbar { display: none; }
+.topbar-caption { font-size: .72rem; color: var(--quiet); margin-right: auto; }
+.search-trigger { display: flex; align-items: center; gap: 9px; background: transparent; border: 1px solid var(--control-line); border-radius: 4px; padding: 7px 10px; font-size: .76rem; min-height: 38px; }
+.search-trigger:hover { background: var(--surface-raised); }
+kbd { color: var(--quiet); font: .7rem/1.3 var(--font); border: 1px solid var(--line); padding: 1px 6px; border-radius: 2px; margin-left: 12px; }
+.text-button { background: transparent; border: 0; padding: 7px 0; color: var(--mint); font-size: .78rem; text-align: left; min-height: 34px; text-underline-offset: .25em; }
+.text-button:hover { text-decoration: underline; }
+.button { display: inline-flex; align-items: center; justify-content: space-between; gap: 28px; min-height: 45px; padding: 11px 17px; text-decoration: none; border: 1px solid var(--control-line); border-radius: 3px; font-size: .8rem; font-weight: 600; transition: transform 180ms, background 180ms; }
+.button.primary { background: var(--mint); border-color: var(--mint); color: #122019; }
+.button:hover { transform: translateY(-2px); background: #cff7df; }
+.button span { font-size: 1.1rem; line-height: 1; }
+main { max-width: 1390px; margin: 0 auto; }
+main:focus { outline: none; }
+.panel { animation: unfold 220ms ease-out; }
+@keyframes unfold { from { opacity: .4; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+.hero { padding: 40px 52px 39px; position: relative; border-bottom: 1px solid var(--line); overflow: hidden; isolation: isolate; }
+.hero-top { display: flex; justify-content: space-between; gap: 14px; align-items: start; margin-bottom: 28px; }
+.edition-tag { color: var(--quiet); font-size: .57rem; }
+.hero h1 { font-size: clamp(3.1rem, 5.15vw, 5.5rem); line-height: 1.06; letter-spacing: -.065em; position: relative; z-index: 1; }
+.hero h1 span { display: block; }
+.hero h1 span:nth-child(2) { color: var(--mint); }
+.hero h1 span:nth-child(3) { color: var(--magenta); }
+.hero-bottom { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-top: 28px; position: relative; z-index: 1; }
+.hero-bottom p { max-width: 490px; font-size: .84rem; }
+.hero-bottom .button { flex: 0 0 auto; }
+.construction { position: absolute; z-index: -1; right: -85px; top: 100px; width: 390px; height: 270px; transform: rotate(-31deg); opacity: .45; pointer-events: none; }
+.construction span { position: absolute; border: 1px solid #526456; width: 220px; height: 220px; left: 0; top: 0; transform: skewX(18deg); background: linear-gradient(135deg, transparent 49.7%, #3b493f 50%, transparent 50.3%); }
+.construction span:nth-child(2) { left: 65px; top: 65px; border-color: #704d61; }
+.construction span:nth-child(3) { left: 130px; top: 130px; border-color: #6b5c39; }
+.overview-body { padding: 41px 52px 20px; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 22px; margin-bottom: 19px; }
+.section-heading h2 { font-size: 1.8rem; margin-top: 8px; }
+.section-heading .eyebrow { font-size: .6rem; color: var(--quiet); }
+.section-heading button { flex: 0 0 auto; }
+.quick-lede, .quick-closing { max-width: 850px; font-size: .92rem; }
+.quick-list { margin: 28px 0; border-top: 1px solid var(--line); }
+.quick-item { display: flex; gap: 24px; padding: 23px 8px; border-bottom: 1px solid var(--line); text-decoration: none; transition: background 150ms; }
+.quick-item:hover { background: var(--surface); }
+.quick-number { color: var(--mint); font-size: .72rem; padding-top: 4px; font-variant-numeric: tabular-nums; }
+.quick-item h3 { font-size: 1.05rem; margin-bottom: 7px; }
+.quick-item p { font-size: .86rem; max-width: 800px; }
+.quick-arrow { margin-left: auto; color: var(--quiet); padding-left: 14px; }
+.north-star { margin: 34px 0; padding: 26px 29px; border-left: 2px solid var(--mint); background: var(--surface); }
+.north-star p { font-size: 1.65rem; color: var(--text); line-height: 1.3; letter-spacing: -.03em; margin-top: 10px; max-width: 650px; text-wrap: balance; }
+.evidence-key { margin-top: 34px; }
+details { border: 1px solid var(--line); border-radius: 4px; background: var(--sidebar); }
+summary { display: flex; justify-content: space-between; gap: 20px; padding: 22px 23px; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary:hover { background: var(--surface); }
+.plus { position: relative; display: block; flex: 0 0 18px; width: 18px; height: 18px; margin-top: 3px; }
+.plus::before, .plus::after { content: ""; width: 14px; height: 1px; background: var(--mint); position: absolute; left: 2px; top: 8px; }
+.plus::after { transform: rotate(90deg); transition: transform 180ms; }
+details[open] > summary .plus::after { transform: rotate(0deg); }
+.evidence-key summary { font-size: .85rem; }
+.label-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 6px 24px 28px; }
+.label-grid .label { color: var(--mint); margin-bottom: 8px; }
+.label-grid p { font-size: .79rem; }
+.review-note { margin: 31px 0 12px; }
+.review-note .label { color: var(--amber); }
+.review-note p { font-size: .75rem; margin-top: 8px; max-width: 900px; }
+.chapter { padding: 46px 52px 24px; }
+.chapter-header { border-bottom: 1px solid var(--line); padding-bottom: 22px; margin-bottom: 35px; }
+.chapter-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.chapter-number { color: var(--quiet); font-size: 1rem; font-variant-numeric: tabular-nums; }
+.chapter-header h2 { margin-bottom: 20px; }
+.lede { max-width: 790px; font-size: 1.05rem; }
+.chapter-tools { display: flex; gap: 28px; margin-top: 23px; }
+.content-block { margin: 32px 0; scroll-margin-top: 100px; }
+.content-block > h3 { margin-bottom: 20px; }
+.content-block > p { max-width: 850px; }
+.content-block > p + p { margin-top: 14px; }
+.principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.principle { padding: 21px 0 3px; border-top: 2px solid var(--line); }
+.principle:nth-child(3n+1) { border-top-color: var(--mint); }
+.principle:nth-child(3n+2) { border-top-color: var(--magenta); }
+.principle:nth-child(3n+3) { border-top-color: var(--amber); }
+.principle .label { margin-bottom: 10px; }
+.principle h4 { margin-bottom: 13px; }
+.principle p { font-size: .85rem; }
+.callout { padding: 27px 30px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--mint); }
+.callout.magenta { border-left-color: var(--magenta); }
+.callout.amber { border-left-color: var(--amber); }
+.callout .label { margin-bottom: 11px; }
+.callout h3 { margin-bottom: 13px; font-size: 1.35rem; }
+.callout p { max-width: 850px; font-size: .94rem; }
+.disclosure-title { display: block; font-size: 1rem; font-weight: 600; line-height: 1.4; }
+.disclosure-summary { display: block; margin-top: 7px; color: var(--quiet); font-size: .79rem; line-height: 1.55; }
+.details-body { padding: 0 25px 7px; border-top: 1px solid var(--line); }
+.details-body > .content-block { margin: 24px 0; }
+.details-body h3 { font-size: 1.1rem; }
+.details-body p { font-size: .88rem; }
+.details-body .principle p { font-size: .83rem; }
+.project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 26px; }
+.project-card { border: 1px solid var(--line); background: var(--sidebar); min-width: 0; }
+.project-heading { padding: 24px 22px 20px; }
+.project-heading .label { color: var(--magenta); margin-bottom: 9px; }
+.project-card.toolkit .label { color: var(--mint); }
+.project-heading h4 { font-size: 1.4rem; }
+.project-heading p { margin-top: 8px; font-size: .8rem; }
+.project-card figure > a { display: block; text-decoration: none; position: relative; background: #080b09; }
+.project-card img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: contain; display: block; }
+.image-link { display: block; padding: 8px 22px; font-size: .67rem; color: var(--mint); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+figcaption { padding: 15px 22px 0; font-size: .7rem; color: var(--quiet); line-height: 1.6; }
+.project-copy { padding: 20px 22px 24px; }
+.project-copy p { font-size: .82rem; }
+.project-copy h5 { margin: 24px 0 8px; }
+.source-links { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 19px; }
+.source-link { text-align: left; border: 0; border-bottom: 1px solid var(--line); padding: 4px 0; background: transparent; color: var(--quiet); font-size: .65rem; line-height: 1.6; }
+.source-link:hover { color: var(--mint); border-color: var(--mint); }
+body:not(.enhanced) .source-links { display: none; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; font-size: .85rem; }
+th, td { padding: 16px 15px; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { color: var(--mint); font-weight: 600; font-size: .75rem; background: var(--surface); }
+tbody th { width: 31%; font-weight: 500; line-height: 1.55; }
+td { color: var(--muted); }
+.steps { padding: 0; margin: 0; list-style: none; }
+.steps li { display: flex; gap: 25px; padding: 23px 0; border-bottom: 1px solid var(--line); }
+.steps li:first-child { padding-top: 10px; }
+.step-number { color: var(--mint); font-size: .72rem; padding-top: 4px; flex: 0 0 26px; }
+.steps h4 { margin-bottom: 10px; }
+.steps p { font-size: .9rem; max-width: 850px; }
+.scenario { padding: 26px 0; border-bottom: 1px solid var(--line); }
+.scenario:first-child { padding-top: 0; }
+.scenario:last-child { border-bottom: 0; padding-bottom: 0; }
+.scenario h4 { margin-bottom: 17px; }
+.scenario-request { margin: 16px 0; }
+.scenario-request p { margin-top: 5px; font-size: .88rem; }
+.scenario-response { padding: 18px 20px; border-left: 2px solid var(--mint); background: var(--surface); }
+.scenario-response .label { color: var(--mint); }
+blockquote { font-size: .93rem; line-height: 1.7; margin-top: 8px; }
+.scenario-why { margin-top: 13px; font-size: .8rem !important; }
+.checklist-note { margin-bottom: 20px; font-size: .85rem; }
+.checklist { border-top: 1px solid var(--line); }
+.check-item { display: flex; gap: 16px; align-items: start; cursor: pointer; padding: 20px 8px; border-bottom: 1px solid var(--line); }
+.check-item:hover { background: var(--surface); }
+.check-item input { accent-color: var(--mint); width: 20px; height: 20px; flex: 0 0 20px; margin: 4px 0 0; cursor: pointer; }
+.check-item strong { font-size: .96rem; font-weight: 500; display: block; }
+.check-item > span > span { display: block; margin-top: 5px; color: var(--muted); font-size: .83rem; }
+.check-item:has(input:checked) strong { color: var(--mint); }
+.checklist-footer { display: flex; justify-content: space-between; gap: 18px; align-items: center; padding-top: 12px; }
+.checklist-footer p { font-size: .7rem; }
+.brief-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 19px; }
+.brief-top h3 { font-size: 1.45rem; }
+.brief-top .button { flex: 0 0 auto; }
+textarea { display: block; width: 100%; background: var(--sidebar); color: var(--muted); border: 1px solid var(--control-line); border-radius: 3px; resize: vertical; padding: 22px; line-height: 1.75; font-size: .82rem; min-height: 220px; }
+.brief-text { height: 420px; margin: 23px 0 10px; }
+.chapter-footer { border-top: 1px solid var(--line); margin-top: 42px; padding: 25px 0 10px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.next-link { text-decoration: none; font-size: 1.1rem; letter-spacing: -.02em; }
+.next-link > span:first-child { display: block; font-size: .63rem; color: var(--quiet); letter-spacing: .05em; margin-bottom: 4px; }
+.next-link > span:last-child { color: var(--mint); padding-left: 20px; }
+.next-link:hover { color: var(--mint); }
+.page-footer { margin: 15px 52px 0; padding: 24px 0; display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); font-size: .65rem; color: var(--quiet); }
+dialog { padding: 30px; color: var(--text); border: 1px solid var(--control-line); border-radius: 8px; background: var(--ink); width: min(740px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); overscroll-behavior: contain; }
+dialog::backdrop { background: rgb(0 0 0 / 78%); }
+.dialog-heading { display: flex; justify-content: space-between; gap: 20px; align-items: start; margin-bottom: 23px; }
+.dialog-heading h2 { font-size: 2rem; margin-top: 8px; }
+.icon-button { min-width: 38px; height: 38px; font-size: 1.6rem; line-height: 1; background: var(--surface); border: 1px solid var(--control-line); border-radius: 3px; }
+.icon-button:hover { background: var(--surface-raised); }
+.search-field { display: flex; gap: 16px; }
+.search-field input { background: var(--sidebar); color: var(--text); width: 100%; min-width: 0; border: 1px solid var(--control-line); border-radius: 3px; padding: 12px 14px; }
+input::placeholder { color: var(--quiet); opacity: 1; }
+#search-status { padding: 16px 0 11px; }
+.search-results { min-height: 100px; }
+.search-result { display: block; text-decoration: none; padding: 15px 14px; border: 1px solid var(--line); border-radius: 3px; margin: 9px 0; background: var(--sidebar); }
+.search-result:hover { border-color: var(--control-line); background: var(--surface); }
+.search-result .label { color: var(--mint); margin-bottom: 5px; }
+.search-result strong { display: block; font-size: .96rem; line-height: 1.4; font-weight: 500; }
+.search-result p { font-size: .79rem; margin-top: 6px; }
+mark { background: #ebce8b; color: #172019; padding: 0 1px; }
+.empty-search { color: var(--muted); font-size: .9rem; padding: 18px 0; }
+.dialog-hint { font-size: .68rem; border-top: 1px solid var(--line); padding-top: 14px; margin-top: 22px; color: var(--quiet); }
+.sources-dialog > p { font-size: .85rem; margin: 13px 0; }
+.sources-dialog > .small { font-size: .75rem; }
+.source-note { border-top: 1px solid var(--line); padding: 22px 0; }
+.source-note h3 { font-size: 1.12rem; margin: 8px 0 10px; }
+.source-note p { font-size: .84rem; }
+.source-note a { display: inline-block; color: var(--mint); font-size: .78rem; margin-top: 13px; }
+.source-note code { display: block; font-size: .68rem; color: var(--quiet); overflow-wrap: anywhere; margin-top: 9px; }
+.source-filter { color: var(--amber); }
+.copy-dialog p { font-size: .85rem; margin-bottom: 18px; }
+#copy-fallback { height: 340px; margin-bottom: 20px; }
+.toast { position: fixed; bottom: 24px; left: calc(50% + var(--sidebar-width) / 2); transform: translateX(-50%); background: var(--mint); color: var(--ink); padding: 11px 20px; border-radius: 4px; z-index: 40; font-size: .82rem; opacity: 0; pointer-events: none; transition: opacity 180ms; box-shadow: 0 7px 30px #0006; max-width: calc(100vw - 32px); }
+.toast.visible { opacity: 1; }
+.search-focus { border-radius: 3px; }
+.search-focus:focus { outline: 2px solid var(--amber); outline-offset: 8px; }
+.noscript-note { margin: 30px; padding: 20px; border: 1px solid var(--line); font-size: .85rem; }
+@media (min-width: 1700px) { .hero h1 { font-size: 5.8rem; } }
+@media (max-width: 1180px) {
+  :root { --sidebar-width: 221px; }
+  .sidebar { padding-left: 15px; padding-right: 15px; }
+  .topbar { padding-left: 32px; padding-right: 32px; gap: 18px; }
+  .hero, .chapter { padding-left: 34px; padding-right: 34px; }
+  .overview-body { padding-left: 34px; padding-right: 34px; }
+  .page-footer { margin-left: 34px; margin-right: 34px; }
+  .hero-bottom { align-items: start; flex-direction: column; gap: 21px; }
+  .hero-bottom p { max-width: 600px; }
+  .principles { gap: 19px; }
+  .project-grid { gap: 18px; }
+  .project-heading, .project-copy { padding-left: 18px; padding-right: 18px; }
+  .topbar-caption { display: none; }
+  .search-trigger { margin-right: auto; }
+}
+@media (max-width: 900px) {
+  :root { --sidebar-width: 0px; }
+  html { scroll-padding-top: calc(var(--sticky-nav, 115px) + 80px); }
+  .sidebar { position: sticky; top: 0; width: 100%; padding: 15px 24px 0; display: grid; grid-template-columns: 1fr auto; overflow: visible; border-right: 0; border-bottom: 1px solid var(--line); }
+  .brand { font-size: 1.1rem; padding: 0; gap: 10px; }
+  .brand { min-width: 0; }
+  .brand-name { min-width: 0; }
+  .brand-name > span { display: inline; }
+  .brand-mark { height: 26px; width: 21px; gap: 3px; }
+  .brand-mark i { height: 24px; width: 5px; }
+  .brand-mark i:nth-child(2) { height: 17px; }
+  .brand-mark i:nth-child(3) { height: 11px; }
+  .sidebar-meta, .sidebar-footer, .nav-label { display: none; }
+  .overview-link { padding: 6px 10px; font-size: .68rem; }
+  .sidebar nav { grid-column: 1 / -1; margin: 12px -10px 0; display: flex; overflow-x: auto; gap: 9px; padding: 0 10px 9px; scrollbar-width: thin; }
+  .nav-link { flex: 0 0 auto; font-size: .72rem; padding: 9px 10px; gap: 7px; margin: 0; }
+  .nav-arrow { display: none; }
+  .nav-number { font-size: .61rem; }
+  .workspace { margin-left: 0; }
+  .topbar { position: sticky; top: var(--sticky-nav, 115px); min-height: 64px; padding: 12px 32px; }
+  .hero h1 { font-size: clamp(3.25rem, 7.5vw, 5rem); }
+  .hero-bottom { flex-direction: row; align-items: end; }
+  .hero-bottom p { max-width: 420px; }
+  .hero { padding-top: 31px; }
+  .chapter { padding-top: 32px; }
+  .content-block { scroll-margin-top: calc(var(--sticky-nav, 115px) + 80px); }
+  .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .principles > :last-child:nth-child(3) { grid-column: 1 / -1; }
+  .toast { left: 50%; }
+}
+@media (max-width: 600px) {
+  body { font-size: 15px; }
+  .sidebar { padding: 12px 17px 0; }
+  .brand { font-size: 1rem; }
+  .overview-link { font-size: .61rem; gap: 5px; padding: 5px 7px; }
+  .overview-symbol { font-size: .92rem; }
+  .sidebar nav { gap: 4px; margin-top: 11px; }
+  .nav-link { padding: 8px 7px; font-size: .69rem; }
+  .topbar { padding: 12px 22px; gap: 14px; }
+  .search-trigger { font-size: .7rem; padding: 7px 9px; }
+  .search-trigger kbd { display: none; }
+  .source-trigger { font-size: .7rem; }
+  .hero, .chapter { padding-left: 23px; padding-right: 23px; }
+  .hero { padding-top: 28px; padding-bottom: 31px; }
+  .hero-top { flex-direction: column; gap: 10px; margin-bottom: 23px; }
+  .hero-top .eyebrow { font-size: .57rem; }
+  .edition-tag { font-size: .51rem; }
+  .hero h1 { font-size: clamp(2.55rem, 10.6vw, 3.7rem); }
+  .hero-bottom { flex-direction: column; align-items: start; gap: 23px; margin-top: 23px; }
+  .hero-bottom p { font-size: .83rem; }
+  .construction { opacity: .23; width: 300px; right: -190px; top: 130px; }
+  .overview-body { padding: 28px 23px 10px; }
+  .section-heading { flex-direction: column; align-items: start; gap: 12px; }
+  .section-heading h2 { font-size: 1.7rem; }
+  .quick-lede, .quick-closing { font-size: .88rem; }
+  .quick-item { gap: 14px; padding: 22px 2px; }
+  .quick-item p { font-size: .82rem; }
+  .quick-arrow { padding-left: 0; font-size: .9rem; }
+  .quick-number { font-size: .63rem; }
+  .quick-item h3 { font-size: 1rem; }
+  .north-star { padding: 23px 20px; }
+  .north-star p { font-size: 1.4rem; }
+  .label-grid { grid-template-columns: 1fr; padding: 3px 20px 25px; }
+  .evidence-key summary { font-size: .78rem; }
+  .chapter-header h2 { font-size: 2.4rem; }
+  .chapter-meta { margin-bottom: 19px; }
+  .chapter-meta .eyebrow { max-width: 230px; font-size: .58rem; }
+  .lede { font-size: .96rem; }
+  .chapter-tools { gap: 20px; flex-wrap: wrap; }
+  .chapter-tools .text-button { font-size: .73rem; }
+  .principles { grid-template-columns: 1fr; gap: 24px; }
+  .principle { padding-top: 17px; }
+  .principle p { font-size: .87rem; }
+  .content-block { margin: 28px 0; }
+  .content-block > h3 { font-size: 1.3rem; }
+  .content-block > p { font-size: .9rem; }
+  .callout { padding: 22px 20px; }
+  .callout h3 { font-size: 1.25rem; }
+  .callout p { font-size: .88rem; }
+  summary { padding: 19px 18px; }
+  .disclosure-title { font-size: .94rem; }
+  .disclosure-summary { font-size: .75rem; }
+  .details-body { padding: 0 18px 3px; }
+  .project-grid { grid-template-columns: 1fr; gap: 25px; }
+  .project-card img { aspect-ratio: auto; }
+  .steps li { gap: 14px; }
+  .step-number { flex-basis: 20px; }
+  .steps p { font-size: .86rem; }
+  .steps h4 { font-size: 1.08rem; }
+  .scenario-response { padding: 16px; }
+  blockquote { font-size: .86rem; }
+  th, td { padding: 13px 9px; font-size: .79rem; }
+  tbody th { width: 35%; }
+  .check-item { gap: 13px; padding: 19px 2px; }
+  .check-item strong { font-size: .9rem; }
+  .check-item > span > span { font-size: .79rem; }
+  .checklist-footer { flex-direction: column; align-items: start; gap: 4px; }
+  .brief-top { flex-direction: column; align-items: start; gap: 14px; }
+  textarea { padding: 17px; font-size: .79rem; }
+  .next-link { font-size: 1rem; }
+  .page-footer { margin: 12px 23px 0; flex-direction: column; gap: 6px; font-size: .61rem; }
+  dialog { padding: 23px 20px; max-height: calc(100dvh - 24px); width: calc(100vw - 24px); }
+  .dialog-heading h2 { font-size: 1.7rem; }
+  .dialog-heading { margin-bottom: 20px; }
+  .search-field input { font-size: 1rem; padding: 10px; }
+  .search-field { gap: 11px; }
+  .dialog-heading .eyebrow { font-size: .58rem; }
+  #copy-fallback { height: 300px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .button:hover { transform: none; }
+}
+@media (forced-colors: active) {
+  .nav-link[aria-current="page"], .overview-link[aria-current="page"] { border: 2px solid Highlight; }
+  .button, .source-link, .callout, .principle { border: 1px solid ButtonText; }
+  .plus::before, .plus::after { background: ButtonText; }
+}
+@media print {
+  .sidebar, .topbar, [data-ui-only], dialog, .toast, .construction, .chapter-footer, .source-links { display: none !important; }
+  .workspace { margin: 0; }
+  body { background: white; color: black; }
+  .panel[hidden] { display: block !important; }
+  p, .label, .small, h1, h2, h3, h4, .hero h1 span { color: black !important; }
+  .hero, .overview-body, .chapter { padding: 20px 0; }
+  details, .callout, .project-card, .north-star, .scenario-response, textarea { background: white; color: black; }
+  .project-grid { grid-template-columns: 1fr 1fr; }
+  .chapter { break-before: page; }
+  .page-footer { margin: 0; }
+}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to briefing</a>
+  <aside class="sidebar" aria-label="Briefing navigation">
+    <a class="brand" href="#brief" aria-label="Working with Cam, quick brief"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name"><span>Working</span> <span>with Cam<span class="brand-dot">.</span></span></span></a>
+    <div class="sidebar-meta"><span>The Builder’s Menu</span><span class="small">Approved edition · 01</span></div>
+    <a class="overview-link" href="#brief"><span class="overview-symbol" aria-hidden="true">↳</span> The two-minute brief</a>
+    <nav aria-label="Five parts of the builder briefing"><span class="nav-label">THE MENU / 01—05</span><a class="nav-link" href="#vision"><span class="nav-number">01</span><span>Vision &amp; Taste</span><span class="nav-arrow" aria-hidden="true">↗</span></a><a class="nav-link" href="#thinking"><span class="nav-number">02</span><span>How I Think</span><span class="nav-arrow" aria-hidden="true">↗</span></a><a class="nav-link" href="#product"><span class="nav-number">03</span><span>Product &amp; Business</span><span class="nav-arrow" aria-hidden="true">↗</span></a><a class="nav-link" href="#build"><span class="nav-number">04</span><span>How We Build</span><span class="nav-arrow" aria-hidden="true">↗</span></a><a class="nav-link" href="#before"><span class="nav-number">05</span><span>Before We Talk</span><span class="nav-arrow" aria-hidden="true">↗</span></a></nav>
+    <div class="sidebar-footer"><span class="status"><span aria-hidden="true"></span>Approved by Cam</span><p>One vision.<br>Many ways to make it real.</p><a href="BUILDER_GUIDE.md" target="_blank" rel="noopener">Open the text guide ↗</a></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <span class="topbar-caption">A briefing, before the building.</span>
+      <button type="button" class="search-trigger" id="open-search" data-ui-only aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><span>Search the guide</span><kbd>/</kbd></button>
+      <button type="button" class="source-trigger text-button" id="open-sources" data-ui-only aria-haspopup="dialog">Source notes ↗</button>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="panel overview" id="brief" aria-labelledby="brief-title">
+        <header class="hero">
+          <div class="hero-top"><span class="eyebrow">For current &amp; future builders</span><span class="edition-tag">PRIVATE / LOCAL</span></div>
+          <h1 id="brief-title" tabindex="-1"><span>Make it inventive.</span><span>Make it useful.</span><span>Make it feel right.</span></h1>
+          <div class="hero-bottom"><p>A working introduction for the people and agents building with Cam. Start with the whole idea. Keep the details that give it character. Deliver something that works.</p><a href="#vision" class="button primary">Explore the five parts <span aria-hidden="true">↗</span></a></div>
+          <div class="construction" aria-hidden="true"><span></span><span></span><span></span></div>
+        </header>
+        <div class="overview-body">
+          <div class="section-heading"><div><span class="eyebrow">Start here / approx. 2 minutes</span><h2>The two-minute brief</h2></div><button type="button" class="text-button" data-copy="quick-copy" data-ui-only>Copy quick brief ↗</button></div>
+          <p class="quick-lede">Cam values invention that earns its place. Ingenuity, expressive drama, richness and precision matter because of the experience they create. Practical quality comes first: the result should be useful, dependable and satisfying to use. Meet the ambition, then make the construction strong enough to carry it.</p>
+          <div class="quick-list"><a class="quick-item" href="#vision"><span class="quick-number">01</span><div><h3>Vision &amp; Taste</h3><p>Pair ingenious construction with expressive character. Issey Miyake / A-POC is a confirmed reference for invention through making. ThunderCut and Toolkit Desktop carry equal weight: different purposes deserve different visual languages.</p></div><span class="quick-arrow" aria-hidden="true">↗</span></a><a class="quick-item" href="#thinking"><span class="quick-number">02</span><div><h3>How I Think</h3><p>Expect connected fragments, references and corrections. Help assemble the emerging whole. When direction is open, compare two or three distinct approaches with clear tradeoffs. When the instruction is precise, preserve its scope and carry it through.</p></div><span class="quick-arrow" aria-hidden="true">↗</span></a><a class="quick-item" href="#product"><span class="quick-number">03</span><div><h3>Product &amp; Business</h3><p>Keep the full vision visible. If staging is useful, define what each stage delivers, what remains and how it advances the complete product. Consider users, value, reliability, ownership, maintenance, time and resources without inventing commercial assumptions.</p></div><span class="quick-arrow" aria-hidden="true">↗</span></a><a class="quick-item" href="#build"><span class="quick-number">04</span><div><h3>How We Build</h3><p>Inspect current instructions, sources and Git state before edits. Protect existing work, keep one editing owner and use patient, resource-light checks. Complete clear authorised work; pause only for a material decision or an actual approval boundary.</p></div><span class="quick-arrow" aria-hidden="true">↗</span></a><a class="quick-item" href="#before"><span class="quick-number">05</span><div><h3>Before We Talk</h3><p>Read the relevant work before asking Cam to explain it again. Know the settled decisions and bring a useful contribution. Use the preparation checklist and copyable brief as aids; neither certifies understanding nor grants permission to begin.</p></div><span class="quick-arrow" aria-hidden="true">↗</span></a></div>
+          <p class="quick-closing">Arrive with a useful contribution: what you understand, the evidence you checked and the next concrete step. Keep updates short. Hand back the result, the checks that actually passed and anything still unresolved. Technical completion, Cam’s creative acceptance and permission to release are three separate decisions.</p>
+          <div class="north-star"><span class="eyebrow">The central principle</span><p>Inventive, useful work with quality you can feel.</p></div>
+          <details class="evidence-key"><summary><span>Read the labels. Know the weight of a statement.</span><span class="plus" aria-hidden="true"></span></summary><div class="label-grid"><div><span class="label">Cam-confirmed</span><p>A preference or direction stated by Cam in this briefing’s planning and implementation request.</p></div><div><span class="label">Working instruction</span><p>A current workspace requirement. Check the relevant project’s instructions before acting.</p></div><div><span class="label">Project-specific</span><p>Evidence from a particular product. Its colours, motion and operating rules stay with that product.</p></div><div><span class="label">Proposed application</span><p>An interpretation or example offered to make the principle useful. It is not a new standing rule.</p></div></div></details>
+          <div class="review-note"><span class="label">Approved by Cam</span><p>Cam approved Edition 01 on 13 November 2026 and made the Builder’s Guide required startup reading for all current and future builders. Read the current approved guide and apply its relevant principles before substantive work. This approval does not expand roles or task permissions, certify understanding, or authorise publication.</p><p>Cam’s current request and the relevant project’s current instructions govern the work. This menu provides context; it does not supply task permission. A proposal stays a proposal until Cam accepts it.</p></div>
+        </div>
+      </section>
+      <section class="panel chapter" id="vision" aria-labelledby="vision-title">
+      <header class="chapter-header"><div class="chapter-meta"><span class="eyebrow">Character through construction</span><span class="chapter-number" aria-hidden="true">01</span></div>
+      <h2 id="vision-title" tabindex="-1">Vision &amp; Taste</h2><p class="lede">Inventiveness is strongest when you can feel what it improves. Give the work character, then make every important detail earn its place.</p>
+      <div class="chapter-tools" data-ui-only><button type="button" class="text-button" data-expand="vision">Expand all detail</button><button type="button" class="text-button" data-sources="vision">Sources for this part ↗</button></div></header>
+      <div id="vision-1" class="content-block cards-block" data-search-unit><h3>What carries across projects</h3><div class="principles"><article class="principle"><span class="label">Cam-confirmed</span><h4>Invention you can use</h4><p>Look for an ingenious relationship between form, material, structure and function. In software, that can mean a better interaction or a simpler construction that makes the complete experience more capable.</p></article><article class="principle"><span class="label">Cam-confirmed</span><h4>Drama with precision</h4><p>Cam welcomes expressive drama, richness and precision. Their intensity should serve the product. A quiet utility and a vivid game can both show care and conviction.</p></article><article class="principle"><span class="label">Cam-confirmed</span><h4>Quality you can feel</h4><p>Practical quality takes priority. The controls, feedback, reliability and finishing should make the idea satisfying in use. A polished image alone cannot establish that quality.</p></article></div></div><div id="vision-2" class="content-block callout-block" data-search-unit><div class="callout mint"><span class="label">Cam-confirmed</span><h3>The reference: Issey Miyake / A-POC</h3><p>Cam selected A-POC for inventive construction and transformation through making. The official A-POC ABLE dialogue describes an approach that joins design with engineering and process exploration. The useful connection is an interest in how something is made and what that construction makes possible.</p><div class="source-links" aria-label="Supporting sources"><button type="button" class="source-link" data-source="cam">Cam’s answers and approved implementation plan</button><button type="button" class="source-link" data-source="apoc">A-POC ABLE — Engineering / Design dialogue</button></div></div></div><details id="vision-3" class="content-block details-block" data-search-unit><summary><span><span class="disclosure-title">Turn the influence into a useful question</span><span class="disclosure-summary">Borrow the thinking; develop a product-specific expression.</span></span><span class="plus" aria-hidden="true"></span></summary><div class="details-body"><div id="vision-3-1" class="content-block paragraph-block" data-search-unit><h3>A proposed application</h3><p>Ask: could a different structure make this easier to use, more expressive or more adaptable? Show the answer in a small, concrete example. Explain the practical benefit and the cost. This is an application of the reference, not a claim that Cam wants every interface to resemble fabric or fashion.</p></div><div id="vision-3-2" class="content-block paragraph-block" data-search-unit><h3>Keep the interpretation honest</h3><p>The ink, charcoal, mint, magenta and amber in this menu are its approved design direction. They do not define a permanent Cam palette. A-POC is the confirmed named influence in this edition; other creators should be added only when Cam identifies them.</p></div></div></details><div id="vision-4" class="content-block examples-block" data-search-unit><h3>Two products. Equal standing.</h3><p>These are Cam’s selected examples, with equal importance. Read each for the problem it solves and the decisions it protects.</p><div class="project-grid"><article class="project-card thundercut">
+          <div class="project-heading"><span class="label">Project-specific</span><h4>ThunderCut</h4><p>Expression with a job to do</p></div>
+          <figure><a href="assets/thundercut-1.1.3-reference.png" target="_blank" rel="noopener" aria-label="Open original-size ThunderCut reference image"><img src="assets/thundercut-1.1.3-reference.png" width="1920" height="1080" loading="lazy" alt="ThunderCut game capture with brightly framed reels, lawnmower symbols and prominent collect and gamble controls."><span class="image-link">View full image ↗</span></a><figcaption>Historical 1.1.3 verification capture · 31 October 2026. A still image, not evidence of live motion or the current 1.1.6 release.</figcaption></figure>
+          <div class="project-copy"><p>The vivid cabinet, strong hierarchy and emphatic controls show how expressive design can support a game’s identity. Its current instructions protect artwork, sound, timing and mechanics outside the requested change.</p><h5>What to take from it</h5><p>Read the product as a whole. Preserve the relationships between appearance, feedback and behaviour when making a precise change.</p><h5>Keep with this project</h5><p>Its palette and full-motion decision belong to ThunderCut. They are not universal instructions for builders or for this briefing.</p><div class="source-links" aria-label="Supporting sources"><button type="button" class="source-link" data-source="cam">Cam’s answers and approved implementation plan</button><button type="button" class="source-link" data-source="thundercut-rules">ThunderCut — preserve Cam’s game</button><button type="button" class="source-link" data-source="thundercut-image">ThunderCut historical 1.1.3 capture</button></div></div>
+        </article><article class="project-card toolkit">
+          <div class="project-heading"><span class="label">Project-specific</span><h4>Toolkit V5.1 Desktop</h4><p>Clarity with deliberate control</p></div>
+          <figure><a href="assets/toolkit-layout-render.png" target="_blank" rel="noopener" aria-label="Open original-size Toolkit V5.1 Desktop reference image"><img src="assets/toolkit-layout-render.png" width="1280" height="810" loading="lazy" alt="Toolkit Desktop off-screen layout render with search, command categories, command details and output areas in a dark mint and amber interface."><span class="image-link">View full image ↗</span></a><figcaption>Compiled, off-screen WPF layout render. It excludes the native title bar and does not demonstrate live command execution.</figcaption></figure>
+          <div class="project-copy"><p>The structured layout separates finding a command, inspecting it and choosing to run it. The desktop interface sits over the existing Toolkit operations while preserving their questions, confirmations and reports.</p><h5>What to take from it</h5><p>Make important actions understandable and deliberate. Improve access to an established system while preserving the work and behaviour it already contains.</p><h5>Keep with this project</h5><p>Its terminal character, command catalogue and confirmation procedures serve a Windows utility. Other products need their own appropriate interaction language.</p><div class="source-links" aria-label="Supporting sources"><button type="button" class="source-link" data-source="cam">Cam’s answers and approved implementation plan</button><button type="button" class="source-link" data-source="toolkit-readme">Toolkit V5.1 Desktop — README</button><button type="button" class="source-link" data-source="toolkit-validation">Toolkit Desktop — validation record</button><button type="button" class="source-link" data-source="toolkit-image">Toolkit Desktop — existing layout render</button></div></div>
+        </article></div></div><details id="vision-5" class="content-block details-block" data-search-unit><summary><span><span class="disclosure-title">Separate preference, evidence and interpretation</span><span class="disclosure-summary">A reference is useful when its authority is clear.</span></span><span class="plus" aria-hidden="true"></span></summary><div class="details-body"><div id="vision-5-1" class="content-block table-block" data-search-unit><div class="table-wrap" tabindex="0" role="region" aria-label="Comparison table"><table><thead><tr><th scope="col">Kind of statement</th><th scope="col">How to use it</th></tr></thead><tbody><tr><th scope="row">Confirmed preference</th><td>Use Cam’s stated values to evaluate proposals: inventive, useful work, expressive character and practical quality.</td></tr><tr><th scope="row">Project-specific choice</th><td>Respect the named project’s palette, timing, behaviour and accepted design. Do not transfer them automatically to another product.</td></tr><tr><th scope="row">Proposed interpretation</th><td>Name the interpretation and show what it improves. Cam’s acceptance is still needed before it becomes a settled creative direction.</td></tr></tbody></table></div></div><div id="vision-5-2" class="content-block paragraph-block" data-search-unit><p>Treat a screenshot as evidence of appearance at a particular point. It cannot prove that a control works, that timing feels right or that a release was accepted. The captions here deliberately preserve those limits.</p></div></div></details><footer class="chapter-footer"><a class="next-link" href="#thinking"><span>Next / 02</span>How I Think <span aria-hidden="true">→</span></a><span class="small">01 / 05</span></footer>
+    </section><section class="panel chapter" id="thinking" aria-labelledby="thinking-title">
+      <header class="chapter-header"><div class="chapter-meta"><span class="eyebrow">Find the whole in the fragments</span><span class="chapter-number" aria-hidden="true">02</span></div>
+      <h2 id="thinking-title" tabindex="-1">How I Think</h2><p class="lede">Ideas can arrive as a reference, a detail, an objection and another reference. Listen for the connections. Help the idea become clearer without losing what made it Cam’s.</p>
+      <div class="chapter-tools" data-ui-only><button type="button" class="text-button" data-expand="thinking">Expand all detail</button><button type="button" class="text-button" data-sources="thinking">Sources for this part ↗</button></div></header>
+      <div id="thinking-1" class="content-block steps-block" data-search-unit><h3>A useful rhythm</h3><ol class="steps"><li><span class="step-number" aria-hidden="true">01</span><div><h4>Gather the connections</h4><p>Read the request in its conversation and project context. Identify the desired effect, the details that matter and anything already settled. Do not make Cam repeat information you can reasonably find.</p></div></li><li><span class="step-number" aria-hidden="true">02</span><div><h4>Make the emerging whole visible</h4><p>Reflect the idea back in a short description, sketch, example or working slice. Say which parts are understood and which are your interpretation. Keep enough detail to let Cam recognise his idea.</p></div></li><li><span class="step-number" aria-hidden="true">03</span><div><h4>Compare meaningful directions</h4><p>When a creative choice is open, offer two or three genuinely different directions, with the recommended one first. Describe the benefit, compromise and delivery implication of each. Small cosmetic variations do not make a useful comparison.</p></div></li><li><span class="step-number" aria-hidden="true">04</span><div><h4>Develop and retain</h4><p>Use feedback to strengthen the chosen direction. Carry corrections forward. Keep a record of settled decisions with the project so the next turn does not reopen them by accident.</p></div></li></ol></div><div id="thinking-2" class="content-block callout-block" data-search-unit><div class="callout magenta"><h3>Correct the interpretation. Keep the idea.</h3><p>A correction updates your understanding of the requested work. Apply it to the affected part, preserve the surrounding decisions and continue with what is already clear. Silence is neither approval nor rejection.</p></div></div><details id="thinking-3" class="content-block details-block" data-search-unit open><summary><span><span class="disclosure-title">Three moments, three useful responses</span><span class="disclosure-summary">Illustrative language for collaboration, execution and correction.</span></span><span class="plus" aria-hidden="true"></span></summary><div class="details-body"><div id="thinking-3-1" class="content-block scenarios-block" data-search-unit><article class="scenario"><h4>An emerging idea</h4><div class="scenario-request"><span class="label">The request · example</span><p>“I want it to feel like a workshop, but with some theatre. There’s something in that folding reference.”</p></div><div class="scenario-response"><span class="label">A useful response · example</span><blockquote>“I read the connection as visible construction with a moment of transformation. I recommend a clear workshop layout with one expressive reveal: easy to use, with a strong focal moment. A more theatrical layout offers greater drama but needs more interaction testing. A quieter direction would be faster to navigate but less expressive. I’ll show the difference in a small example.”</blockquote></div><p class="scenario-why">Names the interpretation, compares three directions and makes the tradeoffs concrete. Showing a draft does not authorise a wider implementation.</p></article><article class="scenario"><h4>A precise instruction</h4><div class="scenario-request"><span class="label">The request · example</span><p>“In this named version, change this button label. Keep its position and behaviour.”</p></div><div class="scenario-response"><span class="label">A useful response · example</span><blockquote>“I’ll change that label in the named version, check the affected layout and control, then show you the result.”</blockquote></div><p class="scenario-why">Acts on a clear request. A limited edit remains limited; it does not reopen the design.</p></article><article class="scenario"><h4>A correction</h4><div class="scenario-request"><span class="label">The request · example</span><p>“Keep the rich colour. I meant simplify the controls.”</p></div><div class="scenario-response"><span class="label">A useful response · example</span><blockquote>“Understood: preserve the colour and simplify the controls. I’ll carry that correction into this proposal and keep the established artwork intact.”</blockquote></div><p class="scenario-why">Carries the correction into the work without treating it as permission for a broader redesign.</p></article></div></div></details><details id="thinking-4" class="content-block details-block" data-search-unit><summary><span><span class="disclosure-title">Ask a question that changes the result</span><span class="disclosure-summary">Resolve material uncertainty and keep independent progress moving.</span></span><span class="plus" aria-hidden="true"></span></summary><div class="details-body"><div id="thinking-4-1" class="content-block paragraph-block" data-search-unit><p>A useful question identifies the missing decision and its consequence: “Should this action apply to the selected item or every item? That changes the interaction and the checks.” Ask early when the answer changes scope, behaviour, ownership or a significant design choice. Continue safe inspection or preparation that does not depend on the answer.</p></div><div id="thinking-4-2" class="content-block paragraph-block" data-search-unit><p>Routine implementation choices inside an authorised request can be made with judgement. State an assumption when it matters, and do not turn every minor choice into an approval request. If the named project or version is unclear, establish it before editing.</p></div><div id="thinking-4-3" class="content-block paragraph-block" data-search-unit><p>Cam owns the creative decisions. Builders still need to be candid about technical limits, evidence and tradeoffs. Explain a conflict clearly and offer a workable way forward; agreement should never require pretending an untested result is proven.</p></div></div></details><footer class="chapter-footer"><a class="next-link" href="#product"><span>Next / 03</span>Product &amp; Business <span aria-hidden="true">→</span></a><span class="small">02 / 05</span></footer>
+    </section><section class="panel chapter" id="product" aria-labelledby="product-title">
+      <header class="chapter-header"><div class="chapter-meta"><span class="eyebrow">Keep the destination in view</span><span class="chapter-number" aria-hidden="true">03</span></div>
+      <h2 id="product-title" tabindex="-1">Product &amp; Business</h2><p class="lede">Build something useful to its intended users, with a clear path from the first deliverable to the complete product. Preserve the ambition while making delivery understandable.</p>
+      <div class="chapter-tools" data-ui-only><button type="button" class="text-button" data-expand="product">Expand all detail</button><button type="button" class="text-button" data-sources="product">Sources for this part ↗</button></div></header>
+      <div id="product-1" class="content-block cards-block" data-search-unit><h3>The questions underneath the product</h3><div class="principles"><article class="principle"><h4>Who is it for?</h4><p>Identify the person using it, the situation they are in and the outcome they need. Use the supplied context; mark unknowns. A builder’s convenience is not the product’s purpose.</p></article><article class="principle"><h4>What becomes better?</h4><p>Describe practical value in observable terms: a clearer choice, a reliable action, less repeated effort or a more satisfying experience. Link visual and technical decisions to that value.</p></article><article class="principle"><h4>Can it be relied on?</h4><p>Consider expected behaviour, feedback, failure handling and recovery. Separate what has been demonstrated from what is only intended or simulated.</p></article><article class="principle"><h4>Can people use it?</h4><p>Keep important actions discoverable and readable. Support the relevant input methods, screen sizes and accessibility needs. Test the task a person actually needs to complete.</p></article><article class="principle"><h4>Who owns and maintains it?</h4><p>Cam owns the work and its decisions. Keep editable sources, dependencies, build instructions and unresolved work understandable. Make future maintenance practical without reorganising unrelated material.</p></article><article class="principle"><h4>What does delivery require?</h4><p>Explain time, memory, storage, dependencies and maintenance implications at the level needed for a decision. Base estimates on evidence and identify uncertainty. Ask at the applicable approval boundary.</p></article></div></div><div id="product-2" class="content-block callout-block" data-search-unit><div class="callout amber"><span class="label">Cam-confirmed</span><h3>Stage the work. Preserve the vision.</h3><p>A delivery stage should make coherent progress towards the complete product. Keep the remaining vision recorded. If a constraint requires a change to the destination, make that a visible decision for Cam instead of quietly removing the difficult parts.</p></div></div><details id="product-3" class="content-block details-block" data-search-unit open><summary><span><span class="disclosure-title">A stage should answer four things</span><span class="disclosure-summary">A proposed delivery pattern, adaptable to the product.</span></span><span class="plus" aria-hidden="true"></span></summary><div class="details-body"><div id="product-3-1" class="content-block table-block" data-search-unit><div class="table-wrap" tabindex="0" role="region" aria-label="Comparison table"><table><thead><tr><th scope="col">Question</th><th scope="col">What to make concrete</th></tr></thead><tbody><tr><th scope="row">What will this stage deliver?</th><td>Name a coherent usable result or a clearly labelled prototype, with a defined boundary.</td></tr><tr><th scope="row">How will we know it works?</th><td>Describe the relevant functional checks and the experience Cam will review.</td></tr><tr><th scope="row">What remains afterwards?</th><td>Keep unfinished features, unresolved decisions and untested behaviour visible.</td></tr><tr><th scope="row">How does it advance the full product?</th><td>Explain what the next stage builds on and why the current work will remain useful.</td></tr></tbody></table></div></div><div id="product-3-2" class="content-block paragraph-block" data-search-unit><h3>An illustrative sequence</h3><p>First, demonstrate one complete path through the intended experience. Next, extend the remaining capabilities while preserving the accepted foundation. Then complete the appropriate reliability, accessibility, packaging and handover work. Choose stages to suit the actual product; this sequence is an example, not a mandatory three-stage process.</p></div><div id="product-3-3" class="content-block paragraph-block" data-search-unit><h3>Toolkit as delivery evidence</h3><p>Toolkit’s records distinguish the desktop layout, connected command routing, fixture-based verification and live command effects. That separation makes progress and remaining work legible. The off-screen image alone cannot establish that the real Windows operations were tested.</p></div></div></details><div id="product-4" class="content-block paragraph-block" data-search-unit><h3>The business boundary of this edition</h3><p>This menu covers product and delivery judgement. It does not establish prices, revenue models, market positioning, sales forecasts or budgets. If commercial work is requested later, begin with Cam’s actual goals and evidence rather than filling the gap with assumptions.</p></div><footer class="chapter-footer"><a class="next-link" href="#build"><span>Next / 04</span>How We Build <span aria-hidden="true">→</span></a><span class="small">03 / 05</span></footer>
+    </section><section class="panel chapter" id="build" aria-labelledby="build-title">
+      <header class="chapter-header"><div class="chapter-meta"><span class="eyebrow">Care is part of the construction</span><span class="chapter-number" aria-hidden="true">04</span></div>
+      <h2 id="build-title" tabindex="-1">How We Build</h2><p class="lede">Inspect enough to understand the work, make a focused change and verify the result. Preserve the source, the accepted design and the people’s time around it.</p>
+      <div class="chapter-tools" data-ui-only><button type="button" class="text-button" data-expand="build">Expand all detail</button><button type="button" class="text-button" data-sources="build">Sources for this part ↗</button></div></header>
+      <div id="build-1" class="content-block steps-block" data-search-unit><h3>From request to reviewable result</h3><ol class="steps"><li><span class="step-number" aria-hidden="true">01</span><div><h4>Establish the actual scope</h4><p>Identify the named project, version and requested result. Read its current instructions and inspect the relevant source. In a Git repository, check status before editing and preserve unrelated changes. Use the smallest relevant set of sources; historical notes and role descriptions are not task permission.</p></div></li><li><span class="step-number" aria-hidden="true">02</span><div><h4>Protect the surrounding work</h4><p>Preserve established artwork, behaviour, source assets, checkpoints and backups outside the authorised change. Check shared dependencies before changing them. A change to one game does not authorise another; if effects on another game are possible or unclear, explain the issue and obtain explicit approval first.</p></div></li><li><span class="step-number" aria-hidden="true">03</span><div><h4>Keep editing ownership clear</h4><p>Use one editing owner per project unless Cam approves otherwise. Do not launch or contact other agents without the required approval. A handoff can explain the task but cannot expand its scope or permissions.</p></div></li><li><span class="step-number" aria-hidden="true">04</span><div><h4>Implement the focused result</h4><p>Make the necessary edits inside the authorised scope. Keep temporary work separate. Preserve the accepted direction and avoid unrelated redesign, restyling, standardisation or clean-up.</p></div></li><li><span class="step-number" aria-hidden="true">05</span><div><h4>Verify, present and retain the boundary</h4><p>Start with the smallest meaningful check, then test the affected behaviour and presentation. Inspect the result and the diff where available. Report what passed, what was simulated and what remains untested. For Cam’s game-change workflow, present one requested change and wait for his review before the next.</p></div></li></ol></div><details id="build-2" class="content-block details-block" data-search-unit open><summary><span><span class="disclosure-title">Act, ask or stop</span><span class="disclosure-summary">Judge the boundary from the request and the project’s current rules.</span></span><span class="plus" aria-hidden="true"></span></summary><div class="details-body"><div id="build-2-1" class="content-block cards-block" data-search-unit><div class="principles"><article class="principle"><span class="label">Authorised work</span><h4>Act within the request</h4><p>Complete a clear, scoped request and the necessary checks. Make routine implementation decisions with judgement. Approval already given within the same scope remains valid unless action-time confirmation is specifically required.</p></article><article class="principle"><span class="label">Decision needed</span><h4>Ask a material question</h4><p>Ask when the missing answer changes the target, scope, behaviour or a significant creative choice. Explain the consequence briefly. Continue safe independent work while the dependent part waits.</p></article><article class="principle"><span class="label">Approval needed</span><h4>Stop at a real gate</h4><p>Ask before installs, large builds, paid API calls, publishing, unapproved effects on other projects, or stopping running apps or tasks. Follow the applicable launch, merge and release rules. Obtain explicit approval for exact deletion targets. Do not treat silence or a checklist as consent.</p></article></div></div></div></details><details id="build-3" class="content-block details-block" data-search-unit><summary><span><span class="disclosure-title">Work comfortably on an 8 GB laptop</span><span class="disclosure-summary">Small, patient operations; honest evidence.</span></span><span class="plus" aria-hidden="true"></span></summary><div class="details-body"><div id="build-3-1" class="content-block paragraph-block" data-search-unit><p>Prefer lightweight tools and bounded reads. Start a focused check before a large build. Avoid unnecessary parallel processes, repeated previews and bulk scans. Let commands, apps and previews respond; check whether an operation is still running before retrying it. Do not stop running work without approval.</p></div><div id="build-3-2" class="content-block paragraph-block" data-search-unit><p>Scale verification to the change. A text edit needs different evidence from a game mechanic or a command that changes Windows. Use existing tools where they fit. Do not install tooling or incur paid usage merely to make the workflow more elaborate.</p></div><div id="build-3-3" class="content-block callout-block" data-search-unit><div class="callout amber"><h3>If image generation is blocked</h3><p>Stop and report exactly what the tool returned. Wait for Cam’s instruction. Do not retry, reword, change methods or create a fallback, and do not replace the actual response with a generic explanation.</p></div></div></div></details><div id="build-4" class="content-block cards-block" data-search-unit><h3>Three distinct finishes</h3><div class="principles"><article class="principle"><h4>Technical completion</h4><p>The requested implementation is present and the stated checks support it. Unverified behaviour is named. This is a builder’s evidence-based report.</p></article><article class="principle"><h4>Creative acceptance</h4><p>Cam decides whether the result expresses the intended idea and feels right. Automated checks and a polished preview cannot make that decision for him.</p></article><article class="principle"><h4>Release approval</h4><p>Installation, publication, distribution or adoption requires the relevant authorisation. A completed candidate or accepted design does not automatically grant it.</p></article></div></div><footer class="chapter-footer"><a class="next-link" href="#before"><span>Next / 05</span>Before We Talk <span aria-hidden="true">→</span></a><span class="small">04 / 05</span></footer>
+    </section><section class="panel chapter" id="before" aria-labelledby="before-title">
+      <header class="chapter-header"><div class="chapter-meta"><span class="eyebrow">Arrive ready to contribute</span><span class="chapter-number" aria-hidden="true">05</span></div>
+      <h2 id="before-title" tabindex="-1">Before We Talk</h2><p class="lede">Do enough preparation to make the conversation useful. Bring a clear reading of the request, the relevant evidence and a concrete next move.</p>
+      <div class="chapter-tools" data-ui-only><button type="button" class="text-button" data-expand="before">Expand all detail</button><button type="button" class="text-button" data-sources="before">Sources for this part ↗</button></div></header>
+      <div id="before-1" class="content-block checklist-block" data-search-unit><h3>A short preparation check</h3><p class="checklist-note">For your own preparation only. These checks reset on reload. Completing them grants no permissions, certifies no understanding and starts no work.</p><div class="checklist"><label class="check-item"><input type="checkbox" name="preparation" value="1"><span><strong>I understand the requested result</strong><span>The project, version and intended change are clear, or I can name the one material decision that is missing.</span></span></label><label class="check-item"><input type="checkbox" name="preparation" value="2"><span><strong>I have inspected the relevant work</strong><span>I know which current instructions and source files matter. I have checked Git state where applicable.</span></span></label><label class="check-item"><input type="checkbox" name="preparation" value="3"><span><strong>I know what is already settled</strong><span>I can name the approved choices, protected work and project-specific rules that this request must preserve.</span></span></label><label class="check-item"><input type="checkbox" name="preparation" value="4"><span><strong>I have something useful to contribute</strong><span>I can offer a concrete next step, a relevant finding or a small set of distinct directions with tradeoffs.</span></span></label><label class="check-item"><input type="checkbox" name="preparation" value="5"><span><strong>I know the authority boundary</strong><span>I can distinguish authorised work, a material question and an action that needs separate approval.</span></span></label></div><div class="checklist-footer" data-ui-only><p id="checklist-status" role="status">0 of 5 preparation items checked · no permission granted</p><button class="text-button" type="button" id="reset-checklist">Reset checks</button></div></div><details id="before-2" class="content-block details-block" data-search-unit open><summary><span><span class="disclosure-title">Keep the first message useful</span><span class="disclosure-summary">A short update should connect understanding to action.</span></span><span class="plus" aria-hidden="true"></span></summary><div class="details-body"><div id="before-2-1" class="content-block scenarios-block" data-search-unit><article class="scenario"><h4>When the request is clear</h4><div class="scenario-response"><span class="label">A useful response · example</span><blockquote>“I’ll make [requested change] in [project/version]. I’ve checked [relevant source or decision]. I’ll verify [affected behaviour] and show you the result.”</blockquote></div><p class="scenario-why">Use only after the named inspection has actually happened. Say what you will do, without a long preamble or invented certainty.</p></article><article class="scenario"><h4>When a decision is missing</h4><div class="scenario-response"><span class="label">A useful response · example</span><blockquote>“I’ve checked [source]. The open decision is [specific choice]; it changes [consequence]. I recommend [option] because [reason]. I can complete [independent preparation] while that is resolved.”</blockquote></div><p class="scenario-why">Make the missing decision easy to answer. Do not repeat a question already answered in the current scope.</p></article><article class="scenario"><h4>When handing the work back</h4><div class="scenario-response"><span class="label">A useful response · example</span><blockquote>“Completed [specific result] in [direct path/link]. Checked [actual checks and result]. Still untested or unresolved: [specific limit, or none]. Ready for your review; [next authorised step or decision].”</blockquote></div><p class="scenario-why">Separate what changed from what the evidence establishes. For a single game change, stop for Cam’s review before beginning the next.</p></article></div></div></details><div id="before-3" class="content-block brief-block" data-search-unit><div class="brief-top"><h3>The copyable builder brief</h3><button type="button" class="button primary" data-copy="builder-brief" data-ui-only>Copy brief <span aria-hidden="true">↗</span></button></div><p>Use this as context alongside the actual task and the project’s current instructions. Replace the final fields before handing it to a builder.</p><textarea id="builder-brief" class="brief-text" readonly spellcheck="false" aria-label="Copyable builder brief">WORKING WITH CAM — BUILDER BRIEF
+
+Build inventive, useful work with quality you can feel. Cam values ingenious construction, expressive drama, richness and precision, with practical quality first. Issey Miyake / A-POC is a confirmed reference for invention through making. ThunderCut and Toolkit V5.1 Desktop are equally important examples with different purposes and visual languages. Their individual colours, motion and operating rules are project-specific.
+
+Read connected fragments, references and corrections in context. Help develop the emerging whole. When direction is open, compare two or three distinct approaches with tradeoffs, recommended first. Preserve defining details and settled decisions. Execute precise instructions within their stated scope.
+
+Keep the full product vision visible. If staging is needed, state what each stage delivers, what remains, how it will be checked and how it advances the complete product. Consider users, usefulness, reliability, usability, ownership, maintenance, time and resources. Do not invent budgets or commercial assumptions.
+
+Before edits, inspect relevant current instructions, source and Git state. Preserve unrelated work, approved versions and backups. Keep one editing owner unless Cam approves otherwise. Check shared effects. Work patiently and lightly on Cam’s 8 GB laptop; check slow operations before retrying and do not stop running work without approval.
+
+Complete clear authorised work without routine reconfirmation. Ask when a missing decision materially changes the result or an actual approval gate applies. Respect approvals for installs, large builds, paid calls, publishing and other project-specific actions. Silence is neither approval nor rejection. If image generation is blocked, report the exact tool response and stop; do not retry or change methods.
+
+Hand back the result with direct links, actual verification and remaining limits. Technical completion, Cam’s creative acceptance and release approval are separate. This brief and its preparation checklist grant no task permission, certify no understanding and initiate no work.
+
+TASK: [the requested outcome]
+PROJECT / VERSION: [the exact target]
+SETTLED DECISIONS: [what must be preserved]
+AUTHORISED SCOPE: [edits and checks already authorised]
+REVIEW / APPROVAL BOUNDARY: [where to return to Cam]</textarea><p class="small">You can also select this text and press Ctrl+C. On Mac, use Command+C.</p></div><div id="before-4" class="content-block callout-block" data-search-unit><div class="callout mint"><h3>Prepared is a starting point</h3><p>The value of this menu is in better judgement and better work. Cam’s current request and the relevant project’s current authority still determine what happens next.</p></div></div><footer class="chapter-footer"><a class="next-link" href="#brief"><span>Return to</span>The two-minute brief <span aria-hidden="true">↗</span></a><span class="small">05 / 05</span></footer>
+    </section>
+      <noscript><div class="noscript-note">JavaScript is off. All five parts and native expandable details remain readable. Select the builder brief manually, or open <a href="BUILDER_GUIDE.md">the complete text guide with source notes</a>.</div></noscript>
+    </main>
+    <footer class="page-footer"><span>Working with Cam / The Builder’s Menu</span><span>13 November 2026 · Approved by Cam</span></footer>
+  </div>
+  <dialog id="search-dialog" aria-labelledby="search-title" class="search-dialog">
+    <div class="dialog-heading"><div><span class="eyebrow">All five parts</span><h2 id="search-title">Find a thought.</h2></div><button type="button" class="icon-button" data-close aria-label="Close search">×</button></div>
+    <div class="search-field"><label class="sr-only" for="guide-search">Search the guide</label><input type="search" id="guide-search" placeholder="Try quality, approvals, A-POC…" autocomplete="off" spellcheck="false"><button type="button" id="clear-search" class="text-button">Clear</button></div>
+    <p id="search-status" class="small" role="status" aria-live="polite">Search the complete guide, including folded details.</p>
+    <div id="search-results" class="search-results"></div>
+    <p class="dialog-hint">Tab through results. Enter opens a section. Esc closes search.</p>
+  </dialog>
+  <dialog id="sources-dialog" aria-labelledby="sources-title" class="sources-dialog">
+    <div class="dialog-heading"><div><span class="eyebrow">Evidence & authority</span><h2 id="sources-title">Source notes.</h2></div><button type="button" class="icon-button" data-close aria-label="Close source notes">×</button></div>
+    <p>Cam’s current request and the relevant project’s current instructions govern the work. This menu provides context; it does not supply task permission. A proposal stays a proposal until Cam accepts it.</p><p class="small">Local links refer to Cam’s existing files. The A-POC link opens an external website only if selected. This briefing needs no network connection.</p>
+    <p id="source-filter-label" class="source-filter small"></p>
+    <button type="button" id="all-sources" class="text-button">Show all sources</button>
+    <div id="source-list"><article id="source-cam" class="source-note"><span class="label">Primary · this conversation</span><h3>Cam’s answers and approved implementation plan</h3><p>The plan approved on 12 November 2026 consolidates Cam’s answers: inventive and useful work; ingenious construction and expressive drama; quality you can feel; A-POC; connected fragments; collaborative development; distinct directions; full vision in stages; equal ThunderCut and Toolkit examples; private five-part delivery. No chat history is required to read the resulting guide.</p></article><article id="source-workspace" class="source-note"><span class="label">Current working authority</span><h3>Current MATRIX workspace instructions</h3><p>Preservation, scoped changes, current-source routing and authority, patient work, accurate reporting and separate approval. The persistent working preferences supplied by Cam in this chat also specify the 8 GB laptop, Git checks, one editing owner and approval gates.</p><a href="file:///C:/Users/cam2t/Documents/MATRIX/AGENTS.md" target="_blank" rel="noopener">Open local source ↗</a><code>C:/Users/cam2t/Documents/MATRIX/AGENTS.md</code></article><article id="source-apoc" class="source-note"><span class="label">Official primary reference</span><h3>A-POC ABLE — Engineering / Design dialogue</h3><p>Supports the design/engineering and process-exploration context. Cam’s selection makes it a personal reference; the source itself does not establish his preferences. Software applications in this menu are interpretations.</p><a href="https://eu.isseymiyake.com/blogs/apocable-dialogues/episode_0" target="_blank" rel="noopener">Open official reference ↗</a></article><article id="source-thundercut-rules" class="source-note"><span class="label">Project-specific working instructions</span><h3>ThunderCut — preserve Cam’s game</h3><p>Current source instructions identify application version 1.1.6 and protect scoped work, assets, mechanics, timing and the game’s full-motion decision. These project rules are not automatically transferred to other products.</p><a href="file:///C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/source/AGENTS.md" target="_blank" rel="noopener">Open local source ↗</a><code>C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/source/AGENTS.md</code></article><article id="source-thundercut-image" class="source-note"><span class="label">Historical visual evidence</span><h3>ThunderCut historical 1.1.3 capture</h3><p>Existing 1920 × 1080 verification capture, copied byte-for-byte. It records appearance at that point; it is not a current-version capture or a test of motion.</p><a href="file:///C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/full-motion-no-preference.png" target="_blank" rel="noopener">Open local source ↗</a><code>C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/full-motion-no-preference.png</code></article><article id="source-toolkit-readme" class="source-note"><span class="label">Project-specific product source</span><h3>Toolkit V5.1 Desktop — README</h3><p>Describes a Windows desktop interface over the existing Toolkit operations, preserving original command IDs, questions, confirmations and reports. Toolkit V5.1 is the product name; the desktop adapter has its own version numbering.</p><a href="file:///C:/Users/cam2t/Documents/SOURCE/WINDOWS%2011/Toolkit-V5.1-GitHub/Toolkit-Desktop/README.md" target="_blank" rel="noopener">Open local source ↗</a><code>C:/Users/cam2t/Documents/SOURCE/WINDOWS 11/Toolkit-V5.1-GitHub/Toolkit-Desktop/README.md</code></article><article id="source-toolkit-validation" class="source-note"><span class="label">Recorded verification, not rerun here</span><h3>Toolkit Desktop — validation record</h3><p>Distinguishes compiled layout tests, command-routing fixtures and unverified live command effects. Identifies the preview images as off-screen WPF renders. This briefing does not run Toolkit commands or certify their live effects.</p><a href="file:///C:/Users/cam2t/Documents/SOURCE/WINDOWS%2011/Toolkit-V5.1-GitHub/Toolkit-Desktop/VALIDATION.md" target="_blank" rel="noopener">Open local source ↗</a><code>C:/Users/cam2t/Documents/SOURCE/WINDOWS 11/Toolkit-V5.1-GitHub/Toolkit-Desktop/VALIDATION.md</code></article><article id="source-toolkit-image" class="source-note"><span class="label">Off-screen visual evidence</span><h3>Toolkit Desktop — existing layout render</h3><p>Existing 1280 × 810 compiled off-screen render, copied byte-for-byte. It excludes the native title bar and is not a live interaction capture.</p><a href="file:///C:/Users/cam2t/Documents/SOURCE/WINDOWS%2011/Toolkit-V5.1-GitHub/Toolkit-Desktop/artifacts/desktop-preview.png" target="_blank" rel="noopener">Open local source ↗</a><code>C:/Users/cam2t/Documents/SOURCE/WINDOWS 11/Toolkit-V5.1-GitHub/Toolkit-Desktop/artifacts/desktop-preview.png</code></article></div>
+  </dialog>
+  <dialog id="copy-dialog" aria-labelledby="copy-title" class="copy-dialog">
+    <div class="dialog-heading"><div><span class="eyebrow">Manual copy</span><h2 id="copy-title">Your text, ready to take.</h2></div><button type="button" class="icon-button" data-close aria-label="Close copy text">×</button></div>
+    <p id="copy-reason">Automatic copying is unavailable in this browser. Select the text below and press Ctrl+C (Command+C on Mac).</p>
+    <label class="sr-only" for="copy-fallback">Text ready to copy</label><textarea id="copy-fallback" readonly spellcheck="false"></textarea>
+    <button type="button" id="select-copy" class="button primary">Select all text</button>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <textarea id="quick-copy" hidden readonly>Working with Cam — The two-minute brief
+
+Inventive, useful work with quality you can feel.
+
+Cam values invention that earns its place. Ingenuity, expressive drama, richness and precision matter because of the experience they create. Practical quality comes first: the result should be useful, dependable and satisfying to use. Meet the ambition, then make the construction strong enough to carry it.
+
+01 / Vision &amp; Taste
+Pair ingenious construction with expressive character. Issey Miyake / A-POC is a confirmed reference for invention through making. ThunderCut and Toolkit Desktop carry equal weight: different purposes deserve different visual languages.
+
+02 / How I Think
+Expect connected fragments, references and corrections. Help assemble the emerging whole. When direction is open, compare two or three distinct approaches with clear tradeoffs. When the instruction is precise, preserve its scope and carry it through.
+
+03 / Product &amp; Business
+Keep the full vision visible. If staging is useful, define what each stage delivers, what remains and how it advances the complete product. Consider users, value, reliability, ownership, maintenance, time and resources without inventing commercial assumptions.
+
+04 / How We Build
+Inspect current instructions, sources and Git state before edits. Protect existing work, keep one editing owner and use patient, resource-light checks. Complete clear authorised work; pause only for a material decision or an actual approval boundary.
+
+05 / Before We Talk
+Read the relevant work before asking Cam to explain it again. Know the settled decisions and bring a useful contribution. Use the preparation checklist and copyable brief as aids; neither certifies understanding nor grants permission to begin.
+
+Arrive with a useful contribution: what you understand, the evidence you checked and the next concrete step. Keep updates short. Hand back the result, the checks that actually passed and anything still unresolved. Technical completion, Cam’s creative acceptance and permission to release are three separate decisions.
+
+Cam approved Edition 01 on 13 November 2026 and made the Builder’s Guide required startup reading for all current and future builders. Read the current approved guide and apply its relevant principles before substantive work. This approval does not expand roles or task permissions, certify understanding, or authorise publication.</textarea>
+  <script id="content-map" type="application/json">{"vision": {"title": "Vision & Taste", "sources": ["cam", "apoc", "thundercut-rules", "toolkit-readme"]}, "thinking": {"title": "How I Think", "sources": ["cam", "workspace"]}, "product": {"title": "Product & Business", "sources": ["cam", "workspace", "toolkit-readme", "toolkit-validation"]}, "build": {"title": "How We Build", "sources": ["cam", "workspace", "thundercut-rules", "toolkit-validation"]}, "before": {"title": "Before We Talk", "sources": ["cam", "workspace"]}}</script>
+  <script>(() => {
+  'use strict';
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const contentMap = JSON.parse($('#content-map').textContent);
+  const panels = $$('.panel');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const dialogs = $$('dialog');
+  const searchDialog = $('#search-dialog');
+  const sourceDialog = $('#sources-dialog');
+  const copyDialog = $('#copy-dialog');
+  const searchInput = $('#guide-search');
+  const searchResults = $('#search-results');
+  let activeId = 'brief';
+  let toastTimer;
+  let pendingSearchTarget = null;
+  let sourceFocus = null;
+  const navigation = $('.sidebar nav');
+  const updateStickyHeight = () => document.documentElement.style.setProperty('--sticky-nav', $('.sidebar').offsetHeight + 'px');
+  new ResizeObserver(updateStickyHeight).observe($('.sidebar'));
+  updateStickyHeight();
+
+  // All substantive content exists in HTML before enhancement; no fetch or storage.
+  function route(focus = false) {
+    let requested;
+    try { requested = decodeURIComponent(location.hash.slice(1)); } catch { requested = ''; }
+    activeId = panels.some(panel => panel.id === requested) ? requested : 'brief';
+    for (const panel of panels) panel.hidden = panel.id !== activeId;
+    for (const link of $$('.nav-link, .overview-link')) {
+      if (link.hash === '#' + activeId) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    }
+    if (window.innerWidth <= 900) {
+      if (activeId === 'brief') navigation.scrollLeft = 0;
+      else {
+        const current = $('.nav-link[aria-current="page"]');
+        const currentBox = current.getBoundingClientRect();
+        const navBox = navigation.getBoundingClientRect();
+        if (currentBox.left < navBox.left || currentBox.right > navBox.right) navigation.scrollLeft += currentBox.left - navBox.left - 10;
+      }
+    }
+    document.title = `${activeId === 'brief' ? 'The Builder’s Menu' : contentMap[activeId].title} — Working with Cam`;
+    if (focus) {
+      const title = $('#' + activeId + '-title');
+      title.focus({ preventScroll: true });
+      const mainTop = $('#main').getBoundingClientRect().top + window.scrollY;
+      const stickyHeight = $('.topbar').offsetHeight + (window.innerWidth <= 900 ? $('.sidebar').offsetHeight : 0);
+      window.scrollTo({ top: Math.max(0, mainTop - stickyHeight), behavior: 'instant' });
+    }
+    if (pendingSearchTarget) {
+      const targetId = pendingSearchTarget;
+      pendingSearchTarget = null;
+      revealResult(targetId);
+    }
+  }
+
+  window.addEventListener('hashchange', () => route(true));
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link?.hash === '#main') {
+      event.preventDefault();
+      $('#main').focus();
+      return;
+    }
+    if (!link || !panels.some(panel => '#' + panel.id === link.hash)) return;
+    if (link.hash === '#' + activeId) {
+      event.preventDefault();
+      route(true);
+    }
+  });
+
+  function openDialog(dialog) {
+    sourceFocus = document.activeElement;
+    dialog.showModal();
+  }
+  for (const dialog of dialogs) {
+    $('[data-close]', dialog).addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      if (event.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    });
+    dialog.addEventListener('close', () => {
+      if (sourceFocus?.isConnected && !sourceFocus.closest('[hidden]')) sourceFocus.focus({ preventScroll: true });
+    });
+  }
+
+  function showToast(message) {
+    clearTimeout(toastTimer);
+    $('#toast').textContent = message;
+    $('#toast').classList.add('visible');
+    toastTimer = setTimeout(() => $('#toast').classList.remove('visible'), 3200);
+  }
+
+  function openSources(ids = null, context = '') {
+    for (const note of $$('.source-note')) note.hidden = !!ids && !ids.includes(note.id.replace('source-', ''));
+    $('#source-filter-label').textContent = context ? `Showing sources for: ${context}` : 'All sources · checked for this edition';
+    $('#all-sources').hidden = !ids;
+    if (!sourceDialog.open) openDialog(sourceDialog);
+    sourceDialog.scrollTop = 0;
+  }
+  $('#open-sources').addEventListener('click', () => openSources());
+  $('#all-sources').addEventListener('click', () => openSources());
+  $$('[data-source]').forEach(button => button.addEventListener('click', () => openSources([button.dataset.source], button.textContent)));
+  $$('[data-sources]').forEach(button => button.addEventListener('click', () => {
+    const section = contentMap[button.dataset.sources];
+    openSources(section.sources, section.title);
+  }));
+
+  $$('[data-expand]').forEach(button => {
+    const details = $$('details', $('#' + button.dataset.expand));
+    const updateLabel = () => button.textContent = details.every(item => item.open) ? 'Collapse all detail' : 'Expand all detail';
+    button.addEventListener('click', () => {
+      const open = !details.every(item => item.open);
+      details.forEach(item => { item.open = open; });
+      updateLabel();
+    });
+    details.forEach(item => item.addEventListener('toggle', updateLabel));
+    updateLabel();
+  });
+
+  $$('[data-copy]').forEach(button => button.addEventListener('click', async () => {
+    const value = $('#' + button.dataset.copy).value;
+    button.disabled = true;
+    try {
+      if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
+      await navigator.clipboard.writeText(value);
+      showToast('Copied. Ready to paste.');
+    } catch {
+      $('#copy-fallback').value = value;
+      openDialog(copyDialog);
+      $('#copy-fallback').focus();
+      $('#copy-fallback').select();
+    } finally {
+      button.disabled = false;
+    }
+  }));
+  $('#select-copy').addEventListener('click', () => {
+    $('#copy-fallback').focus();
+    $('#copy-fallback').select();
+  });
+
+  const checks = $$('input[name="preparation"]');
+  const updateChecks = () => {
+    const checked = checks.filter(item => item.checked).length;
+    $('#checklist-status').textContent = `${checked} of ${checks.length} preparation items checked · no permission granted`;
+  };
+  const resetChecks = () => { checks.forEach(item => { item.checked = false; }); updateChecks(); };
+  checks.forEach(item => item.addEventListener('change', updateChecks));
+  $('#reset-checklist').addEventListener('click', resetChecks);
+  window.addEventListener('pageshow', resetChecks);
+
+  // Leaf blocks avoid repetitive hits from their parent disclosure containers.
+  const index = [];
+  for (const panel of $$('.chapter')) {
+    index.push({ section: panel.id, id: panel.id + '-title', title: contentMap[panel.id].title, text: $('.lede', panel).textContent });
+    for (const node of $$('[data-search-unit]', panel).filter(node => !node.querySelector('[data-search-unit]'))) {
+      const title = $('h3, h4', node)?.textContent || node.closest('details')?.querySelector('summary .disclosure-title')?.textContent || contentMap[panel.id].title;
+      const copy = node.cloneNode(true);
+      $$('[data-ui-only], button, .source-links', copy).forEach(element => element.remove());
+      const text = copy.textContent.replace(/\s+/g, ' ').trim();
+      index.push({ section: panel.id, id: node.id, title, text });
+    }
+  }
+  function appendHighlight(node, text, query) {
+    const at = text.toLocaleLowerCase().indexOf(query.toLocaleLowerCase());
+    if (at < 0) { node.textContent = text; return; }
+    node.append(document.createTextNode(text.slice(0, at)));
+    const mark = document.createElement('mark');
+    mark.textContent = text.slice(at, at + query.length);
+    node.append(mark, document.createTextNode(text.slice(at + query.length)));
+  }
+  function renderSearch() {
+    const query = searchInput.value.trim();
+    searchResults.replaceChildren();
+    if (!query) {
+      $('#search-status').textContent = 'Search the complete guide, including folded details.';
+      const hint = document.createElement('p');
+      hint.className = 'empty-search';
+      hint.textContent = 'Find a principle, a project, an approval boundary or a useful example.';
+      searchResults.append(hint);
+      return;
+    }
+    const words = query.toLocaleLowerCase().split(/\s+/);
+    const results = index.filter(item => words.every(word => (item.title + ' ' + item.text).toLocaleLowerCase().includes(word)));
+    $('#search-status').textContent = `${results.length} ${results.length === 1 ? 'result' : 'results'} for “${query}”`;
+    if (!results.length) {
+      const empty = document.createElement('p');
+      empty.className = 'empty-search';
+      empty.textContent = 'No matches. Try a shorter phrase, another word, or clear the search.';
+      searchResults.append(empty);
+      return;
+    }
+    for (const result of results) {
+      const link = document.createElement('a');
+      link.href = '#' + result.section;
+      link.className = 'search-result';
+      const part = document.createElement('span');
+      part.className = 'label';
+      part.textContent = contentMap[result.section].title;
+      const title = document.createElement('strong');
+      appendHighlight(title, result.title, query);
+      const snippet = document.createElement('p');
+      const matchAt = result.text.toLocaleLowerCase().indexOf(words[0]);
+      const start = Math.max(0, matchAt - 60);
+      const excerpt = (start ? '…' : '') + result.text.slice(start, start + 190) + (start + 190 < result.text.length ? '…' : '');
+      appendHighlight(snippet, excerpt, query);
+      link.append(part, title, snippet);
+      link.addEventListener('click', event => {
+        event.preventDefault();
+        sourceFocus = null;
+        searchDialog.close();
+        if (activeId === result.section) revealResult(result.id);
+        else { pendingSearchTarget = result.id; location.hash = result.section; }
+      });
+      searchResults.append(link);
+    }
+  }
+  function revealResult(id) {
+    const target = document.getElementById(id);
+    if (!target) return;
+    let parent = target.parentElement;
+    while (parent) { if (parent.tagName === 'DETAILS') parent.open = true; parent = parent.parentElement; }
+    if (target.tagName === 'DETAILS') target.open = true;
+    $$('.search-focus').forEach(node => node.classList.remove('search-focus'));
+    target.tabIndex = -1;
+    target.classList.add('search-focus');
+    requestAnimationFrame(() => {
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ block: 'start', behavior: reduced.matches ? 'instant' : 'smooth' });
+    });
+  }
+  function openSearch() {
+    openDialog(searchDialog);
+    renderSearch();
+    searchInput.focus();
+  }
+  $('#open-search').addEventListener('click', openSearch);
+  searchInput.addEventListener('input', renderSearch);
+  searchInput.addEventListener('keydown', event => {
+    if (event.key === 'Enter') { const first = $('.search-result'); if (first) { event.preventDefault(); first.click(); } }
+    if (event.key === 'Escape') { event.preventDefault(); searchDialog.close(); }
+  });
+  $('#clear-search').addEventListener('click', () => { searchInput.value = ''; renderSearch(); searchInput.focus(); });
+  document.addEventListener('keydown', event => {
+    const editable = event.target.closest('input, textarea, [contenteditable="true"]');
+    if (event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey && !editable && !dialogs.some(dialog => dialog.open)) {
+      event.preventDefault(); openSearch();
+    }
+  });
+  route();
+  document.body.classList.add('enhanced');
+})();
+</script>
+</body>
+</html>

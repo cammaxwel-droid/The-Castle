@@ -1,0 +1,1065 @@
+{
+  "status": "COMPLETE",
+  "completedSpins": 100000000,
+  "targetSpins": 100000000,
+  "elapsedSeconds": 1089.891,
+  "stats": {
+    "none": {
+      "spins": 100000000,
+      "stakeCents": 44999482900,
+      "awardsCents": 48305653494,
+      "profitableSpinGainCents": 23470651890,
+      "losingSpinLossCents": 20164481296,
+      "paidWins": 69214006,
+      "profitableSpins": 39848153,
+      "losingSpins": 60091738,
+      "breakEvenSpins": 60109,
+      "maxAwardCents": 25000000,
+      "maxNetGainCents": 24999000,
+      "sumSquaredAwardMultiple": 36123091201.74412,
+      "sumAwardMultiple": 107408906.41293804,
+      "overGrandCount": 0,
+      "atLeast60mAwardCount": 0,
+      "byBet": {
+        "1": {
+          "spins": 25002933,
+          "stakeCents": 2500293300,
+          "awardsCents": 2691319716,
+          "rtpPercent": 107.64016029639403
+        },
+        "2": {
+          "spins": 24997088,
+          "stakeCents": 4999417600,
+          "awardsCents": 5354936768,
+          "rtpPercent": 107.11121167393578
+        },
+        "5": {
+          "spins": 25000414,
+          "stakeCents": 12500207000,
+          "awardsCents": 13461628370,
+          "rtpPercent": 107.6912435930061
+        },
+        "10": {
+          "spins": 24999565,
+          "stakeCents": 24999565000,
+          "awardsCents": 26797768640,
+          "rtpPercent": 107.19293971715108
+        }
+      },
+      "rtpPercent": 107.34713019113381,
+      "netPlayerLossCents": -3306170594,
+      "averageStakeDollars": 4.49994829,
+      "averageGrossAwardDollarsPerPaidSpin": 4.8305653494000005,
+      "averagePositiveAwardDollars": 6.979173188443968,
+      "averageLosingSpinLossDollars": 3.3556162572631867,
+      "averageNetLossDollarsPerPaidSpin": -0.3306170594
+    },
+    "half": {
+      "spins": 100000000,
+      "stakeCents": 44999482900,
+      "awardsCents": 48248748927,
+      "profitableSpinGainCents": 25658799225,
+      "losingSpinLossCents": 22409533198,
+      "paidWins": 69214006,
+      "profitableSpins": 31158849,
+      "losingSpins": 68825051,
+      "breakEvenSpins": 16100,
+      "maxAwardCents": 37500000,
+      "maxNetGainCents": 37499000,
+      "sumSquaredAwardMultiple": 42027108879.36756,
+      "sumAwardMultiple": 107358129.69049461,
+      "overGrandCount": 26,
+      "atLeast60mAwardCount": 0,
+      "byBet": {
+        "1": {
+          "spins": 25002933,
+          "stakeCents": 2500293300,
+          "awardsCents": 2690980410,
+          "rtpPercent": 107.62658964850243
+        },
+        "2": {
+          "spins": 24997088,
+          "stakeCents": 4999417600,
+          "awardsCents": 5368113652,
+          "rtpPercent": 107.37478005438074
+        },
+        "5": {
+          "spins": 25000414,
+          "stakeCents": 12500207000,
+          "awardsCents": 13418102425,
+          "rtpPercent": 107.3430417992278
+        },
+        "10": {
+          "spins": 24999565,
+          "stakeCents": 24999565000,
+          "awardsCents": 26771552440,
+          "rtpPercent": 107.0880730924718
+        }
+      },
+      "rtpPercent": 107.22067414468,
+      "netPlayerLossCents": -3249266027,
+      "averageStakeDollars": 4.49994829,
+      "averageGrossAwardDollarsPerPaidSpin": 4.8248748927000005,
+      "averagePositiveAwardDollars": 6.970951649150318,
+      "averageLosingSpinLossDollars": 3.25601403448288,
+      "averageNetLossDollarsPerPaidSpin": -0.3249266027
+    },
+    "all": {
+      "spins": 100000000,
+      "stakeCents": 44999482900,
+      "awardsCents": 48191844360,
+      "profitableSpinGainCents": 33915612272,
+      "losingSpinLossCents": 30723250812,
+      "paidWins": 34610907,
+      "profitableSpins": 29009221,
+      "losingSpins": 70985330,
+      "breakEvenSpins": 5449,
+      "maxAwardCents": 50000000,
+      "maxNetGainCents": 49999000,
+      "sumSquaredAwardMultiple": 65992672158.20512,
+      "sumAwardMultiple": 107307352.92281295,
+      "overGrandCount": 26,
+      "atLeast60mAwardCount": 0,
+      "byBet": {
+        "1": {
+          "spins": 25002933,
+          "stakeCents": 2500293300,
+          "awardsCents": 2690641104,
+          "rtpPercent": 107.61301900061085
+        },
+        "2": {
+          "spins": 24997088,
+          "stakeCents": 4999417600,
+          "awardsCents": 5381290536,
+          "rtpPercent": 107.63834843482569
+        },
+        "5": {
+          "spins": 25000414,
+          "stakeCents": 12500207000,
+          "awardsCents": 13374576480,
+          "rtpPercent": 106.9948400054495
+        },
+        "10": {
+          "spins": 24999565,
+          "stakeCents": 24999565000,
+          "awardsCents": 26745336240,
+          "rtpPercent": 106.98320646779254
+        }
+      },
+      "rtpPercent": 107.0942180982262,
+      "netPlayerLossCents": -3192361460,
+      "averageStakeDollars": 4.49994829,
+      "averageGrossAwardDollarsPerPaidSpin": 4.819184436,
+      "averagePositiveAwardDollars": 13.923889472182859,
+      "averageLosingSpinLossDollars": 4.328112697651754,
+      "averageNetLossDollarsPerPaidSpin": -0.319236146
+    }
+  },
+  "components": {
+    "merges": 38090185044,
+    "scratch": 7380175100,
+    "catwalk": 1873169850,
+    "tower": 163223500,
+    "major": 188900000,
+    "openingGrand": 610000000
+  },
+  "featureCounts": {
+    "catScratch": 5289396,
+    "catwalk": 5479397,
+    "catTower": 217608
+  },
+  "jackpots": {
+    "mini": 572847,
+    "minor": 108334,
+    "major": 1641,
+    "grand": 57
+  },
+  "counts": {
+    "catwalkWithMatches": 4189702,
+    "catwalkZero": 1289695
+  },
+  "maxima": {
+    "none": {
+      "roundIndex": 6994385,
+      "bet": 10,
+      "awardCents": 25000000,
+      "baseAwardCents": 25000000,
+      "catSeed": 2371262083,
+      "bonusWords": [
+        1295764471,
+        3700178379,
+        380640471,
+        1812221527,
+        1959132494,
+        850170879
+      ],
+      "gambleDraw": 0.17111073713749647
+    },
+    "half": {
+      "roundIndex": 6994385,
+      "bet": 10,
+      "awardCents": 37500000,
+      "baseAwardCents": 25000000,
+      "catSeed": 2371262083,
+      "bonusWords": [
+        1295764471,
+        3700178379,
+        380640471,
+        1812221527,
+        1959132494,
+        850170879
+      ],
+      "gambleDraw": 0.17111073713749647
+    },
+    "all": {
+      "roundIndex": 6994385,
+      "bet": 10,
+      "awardCents": 50000000,
+      "baseAwardCents": 25000000,
+      "catSeed": 2371262083,
+      "bonusWords": [
+        1295764471,
+        3700178379,
+        380640471,
+        1812221527,
+        1959132494,
+        850170879
+      ],
+      "gambleDraw": 0.17111073713749647
+    }
+  },
+  "extremeSamples": [
+    {
+      "policy": "half",
+      "roundIndex": 116345,
+      "bet": 2,
+      "awardCents": 7500000,
+      "catSeed": 2203071574,
+      "bonusWords": [
+        2129731039,
+        3222472746,
+        698749846,
+        1717893274,
+        1132173463,
+        1680892799
+      ],
+      "gambleDraw": 0.18701730016618967
+    },
+    {
+      "policy": "all",
+      "roundIndex": 116345,
+      "bet": 2,
+      "awardCents": 10000000,
+      "catSeed": 2203071574,
+      "bonusWords": [
+        2129731039,
+        3222472746,
+        698749846,
+        1717893274,
+        1132173463,
+        1680892799
+      ],
+      "gambleDraw": 0.18701730016618967
+    },
+    {
+      "policy": "half",
+      "roundIndex": 1983373,
+      "bet": 2,
+      "awardCents": 7500000,
+      "catSeed": 2913409282,
+      "bonusWords": [
+        100278044,
+        1028588767,
+        662166682,
+        2226953240,
+        861460825,
+        3396859412
+      ],
+      "gambleDraw": 0.2532543495763093
+    },
+    {
+      "policy": "all",
+      "roundIndex": 1983373,
+      "bet": 2,
+      "awardCents": 10000000,
+      "catSeed": 2913409282,
+      "bonusWords": [
+        100278044,
+        1028588767,
+        662166682,
+        2226953240,
+        861460825,
+        3396859412
+      ],
+      "gambleDraw": 0.2532543495763093
+    },
+    {
+      "policy": "half",
+      "roundIndex": 6994385,
+      "bet": 10,
+      "awardCents": 37500000,
+      "catSeed": 2371262083,
+      "bonusWords": [
+        1295764471,
+        3700178379,
+        380640471,
+        1812221527,
+        1959132494,
+        850170879
+      ],
+      "gambleDraw": 0.17111073713749647
+    },
+    {
+      "policy": "all",
+      "roundIndex": 6994385,
+      "bet": 10,
+      "awardCents": 50000000,
+      "catSeed": 2371262083,
+      "bonusWords": [
+        1295764471,
+        3700178379,
+        380640471,
+        1812221527,
+        1959132494,
+        850170879
+      ],
+      "gambleDraw": 0.17111073713749647
+    },
+    {
+      "policy": "half",
+      "roundIndex": 16154652,
+      "bet": 1,
+      "awardCents": 3750000,
+      "catSeed": 2408752200,
+      "bonusWords": [
+        2947542707,
+        2525735144,
+        3757127854,
+        2844353824,
+        2024066595,
+        1955800648
+      ],
+      "gambleDraw": 0.4119509533047676
+    },
+    {
+      "policy": "all",
+      "roundIndex": 16154652,
+      "bet": 1,
+      "awardCents": 5000000,
+      "catSeed": 2408752200,
+      "bonusWords": [
+        2947542707,
+        2525735144,
+        3757127854,
+        2844353824,
+        2024066595,
+        1955800648
+      ],
+      "gambleDraw": 0.4119509533047676
+    },
+    {
+      "policy": "half",
+      "roundIndex": 16644625,
+      "bet": 1,
+      "awardCents": 3750000,
+      "catSeed": 419160271,
+      "bonusWords": [
+        2188818847,
+        129912836,
+        1774139479,
+        1826484908,
+        2896106290,
+        2526272718
+      ],
+      "gambleDraw": 0.06532849394716322
+    },
+    {
+      "policy": "all",
+      "roundIndex": 16644625,
+      "bet": 1,
+      "awardCents": 5000000,
+      "catSeed": 419160271,
+      "bonusWords": [
+        2188818847,
+        129912836,
+        1774139479,
+        1826484908,
+        2896106290,
+        2526272718
+      ],
+      "gambleDraw": 0.06532849394716322
+    },
+    {
+      "policy": "half",
+      "roundIndex": 23376106,
+      "bet": 5,
+      "awardCents": 18750000,
+      "catSeed": 1625284231,
+      "bonusWords": [
+        2643815576,
+        1729591093,
+        3175361554,
+        3890260699,
+        3524890734,
+        2727521294
+      ],
+      "gambleDraw": 0.05303046363405883
+    },
+    {
+      "policy": "all",
+      "roundIndex": 23376106,
+      "bet": 5,
+      "awardCents": 25000000,
+      "catSeed": 1625284231,
+      "bonusWords": [
+        2643815576,
+        1729591093,
+        3175361554,
+        3890260699,
+        3524890734,
+        2727521294
+      ],
+      "gambleDraw": 0.05303046363405883
+    },
+    {
+      "policy": "half",
+      "roundIndex": 24345433,
+      "bet": 2,
+      "awardCents": 7500000,
+      "catSeed": 2797692942,
+      "bonusWords": [
+        3054727410,
+        3436395382,
+        3976836478,
+        2194587371,
+        1906750811,
+        1916701692
+      ],
+      "gambleDraw": 0.30513834208250046
+    },
+    {
+      "policy": "all",
+      "roundIndex": 24345433,
+      "bet": 2,
+      "awardCents": 10000000,
+      "catSeed": 2797692942,
+      "bonusWords": [
+        3054727410,
+        3436395382,
+        3976836478,
+        2194587371,
+        1906750811,
+        1916701692
+      ],
+      "gambleDraw": 0.30513834208250046
+    },
+    {
+      "policy": "half",
+      "roundIndex": 24745068,
+      "bet": 2,
+      "awardCents": 7500000,
+      "catSeed": 4281916991,
+      "bonusWords": [
+        1457706100,
+        1980500249,
+        752682577,
+        2054963186,
+        3176250491,
+        932631670
+      ],
+      "gambleDraw": 0.03886279324069619
+    },
+    {
+      "policy": "all",
+      "roundIndex": 24745068,
+      "bet": 2,
+      "awardCents": 10000000,
+      "catSeed": 4281916991,
+      "bonusWords": [
+        1457706100,
+        1980500249,
+        752682577,
+        2054963186,
+        3176250491,
+        932631670
+      ],
+      "gambleDraw": 0.03886279324069619
+    },
+    {
+      "policy": "half",
+      "roundIndex": 28237837,
+      "bet": 10,
+      "awardCents": 37500000,
+      "catSeed": 1001909341,
+      "bonusWords": [
+        182649973,
+        1807707434,
+        1646892014,
+        2510444727,
+        544050285,
+        3113696322
+      ],
+      "gambleDraw": 0.008495988557115197
+    },
+    {
+      "policy": "all",
+      "roundIndex": 28237837,
+      "bet": 10,
+      "awardCents": 50000000,
+      "catSeed": 1001909341,
+      "bonusWords": [
+        182649973,
+        1807707434,
+        1646892014,
+        2510444727,
+        544050285,
+        3113696322
+      ],
+      "gambleDraw": 0.008495988557115197
+    },
+    {
+      "policy": "half",
+      "roundIndex": 29002961,
+      "bet": 1,
+      "awardCents": 3750000,
+      "catSeed": 2601178365,
+      "bonusWords": [
+        2804187869,
+        2839047446,
+        1717576744,
+        2116806797,
+        731981368,
+        799002496
+      ],
+      "gambleDraw": 0.18705063220113516
+    },
+    {
+      "policy": "all",
+      "roundIndex": 29002961,
+      "bet": 1,
+      "awardCents": 5000000,
+      "catSeed": 2601178365,
+      "bonusWords": [
+        2804187869,
+        2839047446,
+        1717576744,
+        2116806797,
+        731981368,
+        799002496
+      ],
+      "gambleDraw": 0.18705063220113516
+    },
+    {
+      "policy": "half",
+      "roundIndex": 33004390,
+      "bet": 5,
+      "awardCents": 18750000,
+      "catSeed": 1598414630,
+      "bonusWords": [
+        4229404323,
+        2947313009,
+        1087982266,
+        2686683734,
+        639345751,
+        1236903040
+      ],
+      "gambleDraw": 0.42269803094677627
+    },
+    {
+      "policy": "all",
+      "roundIndex": 33004390,
+      "bet": 5,
+      "awardCents": 25000000,
+      "catSeed": 1598414630,
+      "bonusWords": [
+        4229404323,
+        2947313009,
+        1087982266,
+        2686683734,
+        639345751,
+        1236903040
+      ],
+      "gambleDraw": 0.42269803094677627
+    },
+    {
+      "policy": "half",
+      "roundIndex": 33172063,
+      "bet": 2,
+      "awardCents": 7500000,
+      "catSeed": 3940460258,
+      "bonusWords": [
+        2590273439,
+        1064393176,
+        3176896142,
+        982762052,
+        486229343,
+        856019607
+      ],
+      "gambleDraw": 0.48804638790898025
+    },
+    {
+      "policy": "all",
+      "roundIndex": 33172063,
+      "bet": 2,
+      "awardCents": 10000000,
+      "catSeed": 3940460258,
+      "bonusWords": [
+        2590273439,
+        1064393176,
+        3176896142,
+        982762052,
+        486229343,
+        856019607
+      ],
+      "gambleDraw": 0.48804638790898025
+    },
+    {
+      "policy": "half",
+      "roundIndex": 33890455,
+      "bet": 5,
+      "awardCents": 18750000,
+      "catSeed": 686037220,
+      "bonusWords": [
+        2214102158,
+        2290248867,
+        1780495937,
+        2005985173,
+        1941925366,
+        1358812653
+      ],
+      "gambleDraw": 0.23614175943657756
+    },
+    {
+      "policy": "all",
+      "roundIndex": 33890455,
+      "bet": 5,
+      "awardCents": 25000000,
+      "catSeed": 686037220,
+      "bonusWords": [
+        2214102158,
+        2290248867,
+        1780495937,
+        2005985173,
+        1941925366,
+        1358812653
+      ],
+      "gambleDraw": 0.23614175943657756
+    },
+    {
+      "policy": "half",
+      "roundIndex": 46710856,
+      "bet": 10,
+      "awardCents": 37500000,
+      "catSeed": 3882305599,
+      "bonusWords": [
+        3187308715,
+        3226780751,
+        3325504697,
+        3794133903,
+        761145041,
+        2788030463
+      ],
+      "gambleDraw": 0.3559275125153363
+    },
+    {
+      "policy": "all",
+      "roundIndex": 46710856,
+      "bet": 10,
+      "awardCents": 50000000,
+      "catSeed": 3882305599,
+      "bonusWords": [
+        3187308715,
+        3226780751,
+        3325504697,
+        3794133903,
+        761145041,
+        2788030463
+      ],
+      "gambleDraw": 0.3559275125153363
+    },
+    {
+      "policy": "half",
+      "roundIndex": 48325406,
+      "bet": 5,
+      "awardCents": 18750000,
+      "catSeed": 3458093210,
+      "bonusWords": [
+        2089525710,
+        1257268148,
+        3442369993,
+        276115644,
+        334362665,
+        3357162278
+      ],
+      "gambleDraw": 0.2361934829968959
+    },
+    {
+      "policy": "all",
+      "roundIndex": 48325406,
+      "bet": 5,
+      "awardCents": 25000000,
+      "catSeed": 3458093210,
+      "bonusWords": [
+        2089525710,
+        1257268148,
+        3442369993,
+        276115644,
+        334362665,
+        3357162278
+      ],
+      "gambleDraw": 0.2361934829968959
+    },
+    {
+      "policy": "half",
+      "roundIndex": 56560377,
+      "bet": 1,
+      "awardCents": 3750000,
+      "catSeed": 3529917588,
+      "bonusWords": [
+        3762334585,
+        167850072,
+        2400572993,
+        2488055447,
+        2391087442,
+        2175687051
+      ],
+      "gambleDraw": 0.23935026908293366
+    },
+    {
+      "policy": "all",
+      "roundIndex": 56560377,
+      "bet": 1,
+      "awardCents": 5000000,
+      "catSeed": 3529917588,
+      "bonusWords": [
+        3762334585,
+        167850072,
+        2400572993,
+        2488055447,
+        2391087442,
+        2175687051
+      ],
+      "gambleDraw": 0.23935026908293366
+    },
+    {
+      "policy": "half",
+      "roundIndex": 62712139,
+      "bet": 1,
+      "awardCents": 3750000,
+      "catSeed": 2864017636,
+      "bonusWords": [
+        738965237,
+        3399230560,
+        279133426,
+        881530647,
+        373112091,
+        168415639
+      ],
+      "gambleDraw": 0.34347234666347504
+    },
+    {
+      "policy": "all",
+      "roundIndex": 62712139,
+      "bet": 1,
+      "awardCents": 5000000,
+      "catSeed": 2864017636,
+      "bonusWords": [
+        738965237,
+        3399230560,
+        279133426,
+        881530647,
+        373112091,
+        168415639
+      ],
+      "gambleDraw": 0.34347234666347504
+    },
+    {
+      "policy": "half",
+      "roundIndex": 64953179,
+      "bet": 2,
+      "awardCents": 7500000,
+      "catSeed": 1433392716,
+      "bonusWords": [
+        3301892325,
+        241578086,
+        2180475660,
+        3736455899,
+        2420014558,
+        491819737
+      ],
+      "gambleDraw": 0.22695492953062057
+    },
+    {
+      "policy": "all",
+      "roundIndex": 64953179,
+      "bet": 2,
+      "awardCents": 10000000,
+      "catSeed": 1433392716,
+      "bonusWords": [
+        3301892325,
+        241578086,
+        2180475660,
+        3736455899,
+        2420014558,
+        491819737
+      ],
+      "gambleDraw": 0.22695492953062057
+    },
+    {
+      "policy": "half",
+      "roundIndex": 71922103,
+      "bet": 1,
+      "awardCents": 3750000,
+      "catSeed": 1586615241,
+      "bonusWords": [
+        3433048589,
+        2075054869,
+        1436945344,
+        2191196256,
+        918116680,
+        2513455661
+      ],
+      "gambleDraw": 0.12351653445512056
+    },
+    {
+      "policy": "all",
+      "roundIndex": 71922103,
+      "bet": 1,
+      "awardCents": 5000000,
+      "catSeed": 1586615241,
+      "bonusWords": [
+        3433048589,
+        2075054869,
+        1436945344,
+        2191196256,
+        918116680,
+        2513455661
+      ],
+      "gambleDraw": 0.12351653445512056
+    },
+    {
+      "policy": "half",
+      "roundIndex": 74606357,
+      "bet": 2,
+      "awardCents": 7500000,
+      "catSeed": 1914492107,
+      "bonusWords": [
+        3930262298,
+        27637686,
+        2976131906,
+        507792791,
+        4045942633,
+        1132172573
+      ],
+      "gambleDraw": 0.4543821916449815
+    },
+    {
+      "policy": "all",
+      "roundIndex": 74606357,
+      "bet": 2,
+      "awardCents": 10000000,
+      "catSeed": 1914492107,
+      "bonusWords": [
+        3930262298,
+        27637686,
+        2976131906,
+        507792791,
+        4045942633,
+        1132172573
+      ],
+      "gambleDraw": 0.4543821916449815
+    },
+    {
+      "policy": "half",
+      "roundIndex": 76218900,
+      "bet": 2,
+      "awardCents": 7500000,
+      "catSeed": 3409267358,
+      "bonusWords": [
+        1862792636,
+        2635243730,
+        1443984086,
+        1070435437,
+        1735283758,
+        2427921089
+      ],
+      "gambleDraw": 0.05096581275574863
+    },
+    {
+      "policy": "all",
+      "roundIndex": 76218900,
+      "bet": 2,
+      "awardCents": 10000000,
+      "catSeed": 3409267358,
+      "bonusWords": [
+        1862792636,
+        2635243730,
+        1443984086,
+        1070435437,
+        1735283758,
+        2427921089
+      ],
+      "gambleDraw": 0.05096581275574863
+    },
+    {
+      "policy": "half",
+      "roundIndex": 81237395,
+      "bet": 1,
+      "awardCents": 3750000,
+      "catSeed": 3760817995,
+      "bonusWords": [
+        1901789821,
+        3470458919,
+        3247286869,
+        1011813899,
+        3429311238,
+        86551330
+      ],
+      "gambleDraw": 0.28933537122793496
+    },
+    {
+      "policy": "all",
+      "roundIndex": 81237395,
+      "bet": 1,
+      "awardCents": 5000000,
+      "catSeed": 3760817995,
+      "bonusWords": [
+        1901789821,
+        3470458919,
+        3247286869,
+        1011813899,
+        3429311238,
+        86551330
+      ],
+      "gambleDraw": 0.28933537122793496
+    },
+    {
+      "policy": "half",
+      "roundIndex": 85894656,
+      "bet": 10,
+      "awardCents": 37500000,
+      "catSeed": 3919075373,
+      "bonusWords": [
+        407974213,
+        3054770222,
+        2051557581,
+        2289325272,
+        3710499355,
+        3519716695
+      ],
+      "gambleDraw": 0.43059548595920205
+    },
+    {
+      "policy": "all",
+      "roundIndex": 85894656,
+      "bet": 10,
+      "awardCents": 50000000,
+      "catSeed": 3919075373,
+      "bonusWords": [
+        407974213,
+        3054770222,
+        2051557581,
+        2289325272,
+        3710499355,
+        3519716695
+      ],
+      "gambleDraw": 0.43059548595920205
+    },
+    {
+      "policy": "half",
+      "roundIndex": 97356543,
+      "bet": 5,
+      "awardCents": 18750000,
+      "catSeed": 2436016391,
+      "bonusWords": [
+        2459711536,
+        2567148966,
+        3940863901,
+        3971807758,
+        1376710365,
+        1081424391
+      ],
+      "gambleDraw": 0.4517370839603245
+    },
+    {
+      "policy": "all",
+      "roundIndex": 97356543,
+      "bet": 5,
+      "awardCents": 25000000,
+      "catSeed": 2436016391,
+      "bonusWords": [
+        2459711536,
+        2567148966,
+        3940863901,
+        3971807758,
+        1376710365,
+        1081424391
+      ],
+      "gambleDraw": 0.4517370839603245
+    },
+    {
+      "policy": "half",
+      "roundIndex": 97683284,
+      "bet": 10,
+      "awardCents": 37500000,
+      "catSeed": 3480585064,
+      "bonusWords": [
+        2442470587,
+        3239180232,
+        3154050399,
+        2776441216,
+        1156335596,
+        3886049407
+      ],
+      "gambleDraw": 0.4177657326217741
+    },
+    {
+      "policy": "all",
+      "roundIndex": 97683284,
+      "bet": 10,
+      "awardCents": 50000000,
+      "catSeed": 3480585064,
+      "bonusWords": [
+        2442470587,
+        3239180232,
+        3154050399,
+        2776441216,
+        1156335596,
+        3886049407
+      ],
+      "gambleDraw": 0.4177657326217741
+    },
+    {
+      "policy": "half",
+      "roundIndex": 98833322,
+      "bet": 1,
+      "awardCents": 3750000,
+      "catSeed": 1705535131,
+      "bonusWords": [
+        2982716723,
+        130702706,
+        4289098080,
+        3860834481,
+        2202737150,
+        2335552259
+      ],
+      "gambleDraw": 0.2796264933422208
+    },
+    {
+      "policy": "all",
+      "roundIndex": 98833322,
+      "bet": 1,
+      "awardCents": 5000000,
+      "catSeed": 1705535131,
+      "bonusWords": [
+        2982716723,
+        130702706,
+        4289098080,
+        3860834481,
+        2202737150,
+        2335552259
+      ],
+      "gambleDraw": 0.2796264933422208
+    }
+  ]
+}

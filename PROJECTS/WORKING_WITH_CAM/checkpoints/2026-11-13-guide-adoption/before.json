@@ -1,0 +1,102 @@
+[
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/AGENTS.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/AGENTS.md",
+    "sha256": "43da543e452cae9c552d60fe810b5e99dbe131a95d93e4d1f761348325b023be"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/START_HERE.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/START_HERE.md",
+    "sha256": "477e485ad7fc3fa56de973a5f0579ad8c1ea9696e73044f758478c085ed5aa2a"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/MATRIX.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/MATRIX.md",
+    "sha256": "a1cb2438abf4d40c5880d68868937b2d02bb10d00969305005fad7c42e6ebd7f"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/ARCHITECT/ARCHITECT.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/ARCHITECT/ARCHITECT.md",
+    "sha256": "e3fd9481c1c1a5e50b1ddff91317b235d3de66388b1fe606046b745e1a9c5eb7"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/BEZALEL/ROLE.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/BEZALEL/ROLE.md",
+    "sha256": "5ef3ed02dbd3e8a20f386b56b31cd96e124dceb7bd758272a431e07a70065682"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/MULCIBER/AGENTS.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/MULCIBER/AGENTS.md",
+    "sha256": "860f0804b1294d4c390ff8ea7678da82a3bc051e2451b398a23e3997e68d3f82"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/MULCIBER/ROLE.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/MULCIBER/ROLE.md",
+    "sha256": "8c1163e6f95c0a3adc5a9cb866c167b35cdc71b9b07257a6a542e0397b43e458"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/MATRIARCH/ROLE.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/MATRIARCH/ROLE.md",
+    "sha256": "b0eba396527fad9bafb42013f6038ce243e726fe802ec61537b24f38f8d7fad7"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/.agents/skills/agent-puller/SKILL.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/.agents/skills/agent-puller/SKILL.md",
+    "sha256": "bce84ba8539f2031c35d31b0729b81dc4c9e34627a2d60914138d63f3047663f"
+  },
+  {
+    "path": "C:/Users/cam2t/.codex/AGENTS.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/codex/AGENTS.md",
+    "sha256": "3a70b21b843c1e4678bbe6af7b32ebde071c1fa63c6e9fad59cf580aa3e8d38e"
+  },
+  {
+    "path": "C:/Users/cam2t/.codex/skills/agent-puller/SKILL.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/codex/skills/agent-puller/SKILL.md",
+    "sha256": "bce84ba8539f2031c35d31b0729b81dc4c9e34627a2d60914138d63f3047663f"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/src/content.json",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/package/src/content.json",
+    "sha256": "6d435f4c15de616d5bfbdd5bfe212447c7a2724d3da7a8e6568149bf349ce3c2"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/src/app.js",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/package/src/app.js",
+    "sha256": "479e9dc0fd799fc6bb2887583b61621b00f78ae273d749abfb85f2f2f7217a96"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/README.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/package/README.md",
+    "sha256": "e19fb7aaaa72b735d99f352fab26844e9cdfc4c9db1f781468bdeabb5c889e02"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/index.html",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/package/index.html",
+    "sha256": "d18b42617aa609c375b9a4b33cffadd76b39c6f9a14152f6506b2c6dd4d0b50f"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/package/BUILDER_GUIDE.md",
+    "sha256": "481fd991f70df635b77c695e17a941cb1bf14f3fff76fe72553a0019a2b61d26"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/verification/check_content.py",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/package/verification/check_content.py",
+    "sha256": "78cc3aa0f2703aecd0f1cb5e2bed79d692ee9afc8aba3e6d68c050f5c5f5b1b1"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/verification/content-checks.json",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/package/verification/content-checks.json",
+    "sha256": "255513a76d2d98ff3dc75569937ae860782b7f3796ec3624a89578b2153f90fd"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/verification/REPORT.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/package/verification/REPORT.md",
+    "sha256": "f1c621275f116483d0aaf8f1a0b4c75c61a3fdd4b747b837bf71523b67e65c54"
+  },
+  {
+    "path": "C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/verification/PREFERENCE_AUDIT.md",
+    "before": "checkpoints/2026-11-13-guide-adoption/before/package/verification/PREFERENCE_AUDIT.md",
+    "sha256": "0d0ecb780825b7a4dba7dc91def8822c5e17a45b0cddcc5c60269b432048f06a"
+  }
+]

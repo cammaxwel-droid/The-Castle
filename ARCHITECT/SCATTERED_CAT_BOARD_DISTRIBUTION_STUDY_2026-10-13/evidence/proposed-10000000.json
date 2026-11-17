@@ -1,0 +1,386 @@
+{
+  "status": "DESIGN_STAGE_SIMULATION_NOT_CERTIFIED",
+  "scenario": "proposed",
+  "source": {
+    "accepted": "C:\\Users\\cam2t\\Documents\\MATRIX\\PROJECTS\\SCATTERED_CAT\\game-v01\\builds\\cat-top25-grand-review-v01\\src",
+    "reviewConfig": "C:\\Users\\cam2t\\Documents\\MATRIX\\PROJECTS\\SCATTERED_CAT\\game-v01\\builds\\cat-top50-tower-design-review-v01\\src\\cat-test-config.js",
+    "script": "C:\\Users\\cam2t\\Documents\\MATRIX\\ARCHITECT\\SCATTERED_CAT_BOARD_DISTRIBUTION_STUDY_2026-10-13\\runner.cjs",
+    "sha256": {
+      "model": "3c3d505d9d809fe23deeadf0eed15edf71cf33573c707b991cbaa4ab65cc49d8",
+      "paytable": "a12bba7aabcba8e76470dd40883a19bf76cfc5749685bc70ee12c4d888b05f2e",
+      "bonus": "908c48f4e609b918ea8c4b47453acf3c9472dbfdf9a8c504e0a662c7320a8444",
+      "testConfig": "ffc157a7aec872ca4fd84baa801c21e4afbfc6ebfc6a3490ce0a4a69f20fccb1",
+      "runner": "99671d9427ec73a42dbc1f55294d53ed98fa41183facfef9921bf37a0247f534"
+    }
+  },
+  "paidSpins": 10000000,
+  "runtimeSeconds": 448.169,
+  "distribution": {
+    "opening": [
+      0.265,
+      0.265,
+      0.265,
+      0.205
+    ],
+    "refill": [
+      0.17,
+      0.17,
+      0.17,
+      0.17,
+      0.32
+    ],
+    "wildProbability": 0.01,
+    "pipePresent": false,
+    "yarn": false
+  },
+  "rng": {
+    "type": "retained AES-256-CTR outcome stream and separate bonus-IV namespace; accepted mulberry32 Cat and Split generators",
+    "outcomeKeyHex": "09fe0dbf88569976aac0c9e7eb300a9f6efbf3b659364074d31aee1cbea90d7d",
+    "firstPaidSpinIndex": 0,
+    "bytesPerSpin": 24,
+    "catSeedByteOffset": 16,
+    "bonusIvHighUint64": 1,
+    "splitSeedOffset": 0,
+    "scratchDrawOffset": 4,
+    "catwalkTargetOffset": 8,
+    "towerSelectedLevelDrawOffset": 12
+  },
+  "awardSchedule": {
+    "id": "cat-top50-tower-design-test-v01",
+    "label": "DESIGN TEST ONLY — provisional awards",
+    "scratch": {
+      "prizeTable": [
+        {
+          "tier": "zero",
+          "label": "No extra prize",
+          "weight": 5000,
+          "centsPerBet": 0
+        },
+        {
+          "tier": "half",
+          "label": "0.5x bet",
+          "weight": 3000,
+          "centsPerBet": 50
+        },
+        {
+          "tier": "one",
+          "label": "1x bet",
+          "weight": 1500,
+          "centsPerBet": 100
+        },
+        {
+          "tier": "two",
+          "label": "2x bet",
+          "weight": 400,
+          "centsPerBet": 200
+        },
+        {
+          "tier": "minor",
+          "label": "MINOR — provisional 25x bet",
+          "weight": 100,
+          "centsPerBet": 2500
+        }
+      ],
+      "patches": 3
+    },
+    "catwalk": {
+      "targetRanks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "centsPerMatchPerBet": 10
+    },
+    "tower": {
+      "prizeTable": [
+        {
+          "tier": "zero",
+          "label": "No extra prize",
+          "weight": 5000,
+          "centsPerBet": 0
+        },
+        {
+          "tier": "half",
+          "label": "0.5x bet",
+          "weight": 3000,
+          "centsPerBet": 50
+        },
+        {
+          "tier": "one",
+          "label": "1x bet",
+          "weight": 1500,
+          "centsPerBet": 100
+        },
+        {
+          "tier": "two",
+          "label": "2x bet",
+          "weight": 400,
+          "centsPerBet": 200
+        },
+        {
+          "tier": "minor",
+          "label": "MINOR — provisional 25x bet",
+          "weight": 100,
+          "centsPerBet": 2500
+        }
+      ],
+      "levels": 3,
+      "minConnectedCells": 6
+    },
+    "minor": {
+      "label": "MINOR",
+      "multiple": 25,
+      "centsPerBet": 2500,
+      "provisional": true
+    }
+  },
+  "policy": "All payouts before Gamble. Tower simulation selects level 1; every level has the same independent prize distribution. New awards are additional to ordinary merges. Jackpot opening replaces ordinary merge award. No changes to accepted source.",
+  "tally": {
+    "paidSpins": 10000000,
+    "openingMajor": 180,
+    "openingGrand": 6,
+    "split": 4725,
+    "scratch": 1377,
+    "catwalk": 19912,
+    "tower": 21817,
+    "splitGrand": 0,
+    "positiveScratch": 685,
+    "positiveCatwalk": 15678,
+    "positiveTower": 10841,
+    "minorScratch": 16,
+    "minorTower": 208,
+    "zeroPayoutSpins": 3079288,
+    "wildOpeningCells": 902728,
+    "openingRanks": [
+      902728,
+      23616815,
+      23612506,
+      23602605,
+      18265346,
+      0
+    ],
+    "mergeEvents": 13371316,
+    "routeIds": {
+      "R4-M17C": 1161,
+      "R4-M0FB": 283,
+      "R4-M1F4": 1117,
+      "R4-M1FE": 137,
+      "R4-M0FA": 1203,
+      "R4-M1BA": 1214,
+      "R4-M0F9": 888,
+      "R4-M17A": 1609,
+      "R4-M13B": 857,
+      "R4-M0DF": 169,
+      "R4-M05F": 723,
+      "R4-M1D9": 1136,
+      "R4-M1DA": 1337,
+      "R4-M179": 1051,
+      "R4-M0FC": 913,
+      "R4-M1F8": 1367,
+      "R4-M17B": 394,
+      "R4-M1FA": 513,
+      "R4-M1DB": 353,
+      "R4-M0FD": 204,
+      "R4-M17E": 419,
+      "R4-M1F2": 1293,
+      "R4-M1DE": 321,
+      "R4-M1F6": 323,
+      "R4-M07F": 179,
+      "R4-M1FC": 356,
+      "R4-M1BC": 909,
+      "R4-M19F": 188,
+      "R4-M1B9": 927,
+      "R4-M1BB": 313,
+      "R4-M13F": 210,
+      "R4-M1F3": 309,
+      "R4-M17F": 99,
+      "R4-M17D": 288,
+      "R4-M137": 744,
+      "R4-M0FE": 312,
+      "R4-M1DF": 81,
+      "R4-M1F9": 372,
+      "R4-M1D7": 196,
+      "R4-M0F7": 182,
+      "R4-M1BE": 280,
+      "R4-M1BD": 263,
+      "R4-M0BF": 168,
+      "R4-M1F7": 88,
+      "R4-M1FB": 125,
+      "R4-M1B7": 171,
+      "R4-M1FD": 103,
+      "R4-M1BF": 66,
+      "R4-M1FF": 35,
+      "R4-M0FF": 65
+    }
+  },
+  "componentsCentsAtBet1": {
+    "merges": 846313400,
+    "splitLocks": 35162400,
+    "scratch": 92150,
+    "catwalk": 288280,
+    "tower": 1342850,
+    "major": 4500000,
+    "openingGrand": 15000000,
+    "splitGrand": 0
+  },
+  "componentReturnPercent": {
+    "merges": 84.63134,
+    "splitLocks": 3.51624,
+    "scratch": 0.009215,
+    "catwalk": 0.028828,
+    "tower": 0.134285,
+    "major": 0.45,
+    "openingGrand": 1.5,
+    "splitGrand": 0
+  },
+  "returns": {
+    "$1": {
+      "wagerCents": 1000000000,
+      "sampledPayoutCents": 902699080,
+      "sampledReturnPercent": 90.269908,
+      "hybridPayoutCents": 902297160.9266499,
+      "hybridReturnPercent": 90.22971609266499
+    },
+    "$2": {
+      "wagerCents": 2000000000,
+      "sampledPayoutCents": 1805398160,
+      "sampledReturnPercent": 90.269908,
+      "hybridPayoutCents": 1804594321.8532999,
+      "hybridReturnPercent": 90.22971609266499
+    },
+    "$5": {
+      "wagerCents": 5000000000,
+      "sampledPayoutCents": 4513495400,
+      "sampledReturnPercent": 90.269908,
+      "hybridPayoutCents": 4511485804.633249,
+      "hybridReturnPercent": 90.22971609266499
+    },
+    "$10": {
+      "wagerCents": 10000000000,
+      "sampledPayoutCents": 9026990800,
+      "sampledReturnPercent": 90.269908,
+      "hybridPayoutCents": 9022971609.266499,
+      "hybridReturnPercent": 90.22971609266499
+    }
+  },
+  "rareModel": {
+    "pOpeningGrand": 5.841192257489083e-7,
+    "pOpeningMajor": 0.000017662446994510665,
+    "pAll18GivenSplit": 0.0000067291880888558225,
+    "pSplitObserved": 0.0004725,
+    "pSplitGrandPerPaidSpin": 3.179541371984376e-9,
+    "expectedOpeningGrandHits": 5.841192257489083,
+    "expectedMajorHits": 176.62446994510665,
+    "expectedSplitGrandHits": 0.03179541371984376,
+    "modeledRareCentsAtBet1": {
+      "major": 4415611.748627666,
+      "openingGrand": 14602980.643722707,
+      "splitGrand": 79488.53429960941
+    }
+  },
+  "nonRare100kBlockReturns": [
+    88.26278,
+    88.4485,
+    87.0723,
+    89.0344,
+    87.90934,
+    88.7667,
+    88.2396,
+    88.66404,
+    88.6954,
+    88.1963,
+    88.4973,
+    88.13496,
+    88.85696,
+    87.65508,
+    88.94066,
+    88.98006,
+    88.71012,
+    87.37836,
+    88.71266,
+    88.5133,
+    88.08362,
+    88.05902,
+    87.60184,
+    87.37152,
+    88.48434,
+    87.90088,
+    89.94192,
+    88.30216,
+    88.24846,
+    88.09382,
+    88.1535,
+    87.80902,
+    87.95394,
+    88.15716,
+    88.31606,
+    88.1358,
+    88.7551,
+    88.78518,
+    89.66976,
+    88.3794,
+    89.14704,
+    88.06924,
+    87.37446,
+    88.30582,
+    87.92048,
+    89.07618,
+    88.21034,
+    87.68748,
+    88.37458,
+    88.18372,
+    89.33104,
+    87.75922,
+    88.42428,
+    88.09112,
+    88.00464,
+    87.6501,
+    88.79484,
+    88.58324,
+    87.9536,
+    88.11314,
+    88.7957,
+    87.47244,
+    88.0087,
+    88.4394,
+    88.68856,
+    88.7344,
+    87.36144,
+    89.0571,
+    88.85752,
+    86.97746,
+    88.32992,
+    88.2326,
+    88.42162,
+    87.31896,
+    88.83546,
+    88.81502,
+    87.49196,
+    89.14036,
+    88.89166,
+    88.86524,
+    87.67298,
+    88.0039,
+    87.90646,
+    88.76706,
+    88.91704,
+    88.57292,
+    87.8933,
+    88.01078,
+    87.7268,
+    88.1194,
+    88.46726,
+    89.46308,
+    88.35784,
+    88.68918,
+    88.5615,
+    87.55156,
+    88.08914,
+    88.43074,
+    88.6971,
+    88.43136
+  ],
+  "nonRareApprox95HalfWidth": 0.10914339127298259,
+  "limitations": "Hybrid estimate combines observed nonrare return and idealized opening-jackpot probabilities plus observed Split frequency. It is not a certified exact RTP. The block half-width covers sampled nonrare outcomes only and excludes uncertainty in rare outcomes and Split frequency. All new payout weights are Builder provisional design-test values, not Cam-approved final mathematics. No browser or packaged visual testing."
+}

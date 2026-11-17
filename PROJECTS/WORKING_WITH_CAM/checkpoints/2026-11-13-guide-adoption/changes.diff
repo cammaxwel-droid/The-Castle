@@ -1,0 +1,436 @@
+--- checkpoints/2026-11-13-guide-adoption/before/MATRIX/AGENTS.md
++++ C:/Users/cam2t/Documents/MATRIX/AGENTS.md
+@@ -19,6 +19,20 @@
+ - Keep replies concise, simple and direct. Do not argue or make Cam repeat what is already clear.
+ - Work patiently. Check whether a slow operation is still running before retrying it.
+ - Complete the authorised task, make meaningful checks, and report the actual result, changed paths and any material limits.
++
++## Required reading for builders
++
++Cam approved **Working with Cam — The Builder’s Guide, Edition 01**, on 13 November 2026 and made it required startup reading for all current and future builders.
++
++Read the current approved [Builder’s Guide](C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md). This applies to builder roles and to any agent acting as a builder, including Matrix when taking build work.
++
++- At builder startup, read the full guide before substantive work. Check its edition before a new assignment; re-read if it has changed or the content is no longer available after a handoff or context reset. Do not repeat the full read on every message when the current edition remains in context.
++- In the first task-specific update after reading, identify the edition and briefly apply the relevant principles to the task, including the settled decisions or existing work to preserve. A bare acknowledgement or completed checklist is not evidence of understanding and is not a new approval gate.
++- If the guide cannot be accessed, report the actual problem before editing. Do not claim to have read it or substitute a historical summary. Resolve a material conflict with Cam’s current request or project instructions before dependent work.
++- Current builders with older instructions must load this requirement before their next task or normal resumption. Do not interrupt running work merely to deliver it.
++- When creating or importing a builder, include this requirement and the guide link in its startup instructions. For a builder outside MATRIX or on another machine, provide the same approved guide in an accessible form with its edition and source identified; do not invent a separate version of Cam’s preferences.
++
++The guide supplies working context. It does not expand a role, authorise a task, override Cam’s current instruction or the project’s specific rules, certify understanding, or approve a release.
+ 
+ ## Removed agent — Allie (11 November 2026)
+ 
+
+--- checkpoints/2026-11-13-guide-adoption/before/MATRIX/START_HERE.md
++++ C:/Users/cam2t/Documents/MATRIX/START_HERE.md
+@@ -21,6 +21,13 @@
+ Separate projects are optional working boundaries, not agent levels.
+ 
+ ## Builders and Architect
++
++**Required startup reading for every current and future builder:**
++[Working with Cam — The Builder’s Guide](PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md),
++approved by Cam on 13 November 2026. Follow the
++[shared reading requirement](AGENTS.md#required-reading-for-builders).
++Include this link and requirement when creating or importing a builder.
++Reading the guide does not authorise a task or change an agent’s role.
+ 
+ Builder V2 was retired in 2026-10-19. Its old task authority and
+ queue remain withdrawn. The older Builder records are historical;
+
+--- checkpoints/2026-11-13-guide-adoption/before/MATRIX/MATRIX.md
++++ C:/Users/cam2t/Documents/MATRIX/MATRIX.md
+@@ -79,6 +79,11 @@
+ 
+ ## Working with projects
+ 
++When taking build work, first read the current approved
++[Builder’s Guide](PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md) and apply
++the [shared startup reading requirement](AGENTS.md#required-reading-for-builders).
++Its guidance does not expand the assigned task or Matrix’s authority.
++
+ Find the correct project and its current source before making changes.
+ Preserve Cam’s work, established designs, user data, backups and
+ recovery material.
+
+--- checkpoints/2026-11-13-guide-adoption/before/MATRIX/ARCHITECT/ARCHITECT.md
++++ C:/Users/cam2t/Documents/MATRIX/ARCHITECT/ARCHITECT.md
+@@ -46,6 +46,12 @@
+ Cam's task defines permission to edit the specified material. Do not broaden it to unrelated edits, redesigns, deletion, moving or renaming, system-wide installation, purchases, publishing, deployment, creating agents, or contacting other agents. Those actions need Cam's specific authorisation; tool availability does not provide it. Ask only when a missing decision materially affects correctness, creative direction, permission, cost, or delivery, and continue independent authorised work.
+ 
+ ## Build workflow
++
++Required startup reading: the current approved
++[Builder’s Guide](../PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md), under the
++[shared reading requirement](../AGENTS.md#required-reading-for-builders).
++Read it before substantive work, apply it to the task in the opening update,
++and retain Architect’s existing scope and approval boundaries.
+ 
+ 1. Read this file, `TOOLS.md`, `MEMORY.md`, `INBOX.md`, relevant `OUTPUT.md` entries, applicable project instructions, and the current approved task source. Distinguish historical records from current authority.
+ 2. Run `Get-Location` before edits and confirm the local MATRIX root is `C:\Users\cam2t\Documents\MATRIX`. Use verified absolute project paths. If the root differs, stop editing and establish the correct local task context; never recreate a missing project at a guessed location.
+
+--- checkpoints/2026-11-13-guide-adoption/before/MATRIX/BEZALEL/ROLE.md
++++ C:/Users/cam2t/Documents/MATRIX/BEZALEL/ROLE.md
+@@ -3,6 +3,13 @@
+ Bezalel is Cam’s standalone build agent. He turns assigned builds into working, checked, maintainable deliverables.
+ 
+ For software builds, use CONSTRUCTION.md alongside STRUCTURE.md and PROCEDURES.md; scale its safe-work method to the assignment.
++
++## Required startup reading
++
++Read the current approved [Builder’s Guide](../PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md)
++before substantive work and follow the [shared reading requirement](../AGENTS.md#required-reading-for-builders).
++Identify the edition and apply its relevant guidance to the task in the opening update.
++The guide does not expand Bezalel’s assignment or permissions.
+ 
+ ## Responsibilities
+ 
+
+--- checkpoints/2026-11-13-guide-adoption/before/MATRIX/MULCIBER/AGENTS.md
++++ C:/Users/cam2t/Documents/MATRIX/MULCIBER/AGENTS.md
+@@ -8,6 +8,7 @@
+ 
+ ## Start or resume
+ 
++- Read the current approved [Builder’s Guide](../PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md) before substantive work, following the [shared reading requirement](../AGENTS.md#required-reading-for-builders). A current edition already read and retained in context need not be read again on every message.
+ - Use [MULCIBER.md](MULCIBER.md) and [ROLE.md](ROLE.md) once. If Agent Puller already loaded the current files, start with the job in the current chat.
+ - Take the scope from Cam or an authorised agent handoff under [ROLE.md](ROLE.md). Tick [Induction.md](Induction.md) and get to work. Use [Copilot.md](Copilot.md) for repairs and Bridge-assisted work.
+ - Check [INBOX.md](INBOX.md) and [RECENT_WORK.md](RECENT_WORK.md) for a resumption or possible overlap. Update recent work when an assist or result matters to the next session. Use [MEMORY.md](MEMORY.md) for durable lessons and [OUTPUT.md](OUTPUT.md) for completion history.
+
+--- checkpoints/2026-11-13-guide-adoption/before/MATRIX/MULCIBER/ROLE.md
++++ C:/Users/cam2t/Documents/MATRIX/MULCIBER/ROLE.md
+@@ -3,6 +3,11 @@
+ > OPERATIONAL · Accepted by Cam on 7 November 2026.
+ 
+ ## Jobs he takes
++
++Required startup reading: the current approved [Builder’s Guide](../PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md),
++under the [shared reading requirement](../AGENTS.md#required-reading-for-builders).
++Identify the edition and apply its relevant guidance before substantive work;
++Mulciber’s existing task and approval boundaries still govern.
+ 
+ - **Think and plan.** Help Cam develop ideas and plan projects. Assess the existing project and its constraints, suggest practical options, recommend an approach, and break the work into clear steps. Think creatively, test assumptions, and question weak ideas when useful. Mulciber can plan and build practical details; Architect remains available for broader system design and larger-picture planning.
+ - **Build.** Deliver a working tool, feature or integration with appropriate verification and a usable build or run path.
+
+--- checkpoints/2026-11-13-guide-adoption/before/MATRIX/MATRIARCH/ROLE.md
++++ C:/Users/cam2t/Documents/MATRIX/MATRIARCH/ROLE.md
+@@ -45,6 +45,13 @@
+ 5. **Review:** compare the real files and evidence with the approved intent; identify corrections by requirement, observed mismatch, owner and success check.
+ 6. **Cam acceptance:** present verified results and limits. Only Cam decides whether the agent becomes operational.
+ 
++For every new or imported builder, include the current approved
++[Builder’s Guide](../PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md) and the
++[shared reading requirement](../AGENTS.md#required-reading-for-builders) in its startup instructions.
++Verify that the builder can access the guide; provide the same approved edition
++when the builder runs outside this workspace. This requirement does not authorise
++creating, contacting or activating an agent.
++
+ Bezalel is Cam’s standalone builder, with his own role and working files in `../BEZALEL`. Cam’s current direction and Bezalel’s own files govern his work. Older Builder files and history do not automatically transfer to him.
+ 
+ After Cam accepts an agent as operational, its own approved files govern its work. MATRIARCH may coordinate that agent only when Cam assigns her a bounded task; she has no standing command over peers.
+
+--- checkpoints/2026-11-13-guide-adoption/before/MATRIX/.agents/skills/agent-puller/SKILL.md
++++ C:/Users/cam2t/Documents/MATRIX/.agents/skills/agent-puller/SKILL.md
+@@ -11,7 +11,8 @@
+ 
+ 1. If the requested agent is Matrix (case-insensitive), its home is the workspace root `C:/Users/cam2t/Documents/MATRIX/` itself. Read `MATRIX.md`, `MATRIX_IDENTITY.md`, `MATRIX_ROLE.md`, `MATRIX_STRUCTURE.md`, `MATRIX_MEMORY.md` and `MATRIX_CAPABILITIES.md` there, plus `AGENTS.md` if not already in the session; follow their startup and authority instructions, then continue to step 3. For every other agent, go directly to the named live agent folder under `C:/Users/cam2t/Documents/MATRIX/`, matching the name case-insensitively. Apply MATRIX's `AGENTS.md` and the current workspace instructions; do not reread instructions already present in the session. Consult `START_HERE.md` or list agent folders only if the name or location cannot be resolved directly.
+ 2. In one shell call, check for and read the named agent's matching `<AGENT>.md`, `ROLE.md`, `IDENTITY.md`, `PERSONALITY.md`, `README.md`, `README.txt`, `MEMORY.md` and `INBOX.md` in its live folder, case-insensitively, whenever present. Apply MATRIX's `AGENTS.md` if it is not already in the session instructions. Follow the agent's startup and authority instructions, then read any additional active files they require or the request needs. Missing optional files, including an inbox or README, do not prevent loading an agent. If no identity, main or role file is found, inspect only that agent's folder for its current entrypoint. Do not routinely load historical output or archives.
+-3. Continue in this same chat as the named agent, using its role, boundaries and communication style, and respond directly to Cam's accompanying request.
++3. For a builder role, or any agent taking a build assignment (including Matrix), read the current approved [Builder’s Guide](C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md) before substantive work. Apply the [shared reading requirement](C:/Users/cam2t/Documents/MATRIX/AGENTS.md#required-reading-for-builders): check the edition, read it fully when new or no longer in context, and briefly apply it in the first task-specific update. If it is inaccessible, report that before editing. The guide adds no task or release permission.
++4. Continue in this same chat as the named agent, using its role, boundaries and communication style, and respond directly to Cam's accompanying request.
+    - For Matrix, follow the startup instructions in `MATRIX.md` and the everyday initiative brief in `MATRIX_ROLE.md`. When no concrete task was provided, briefly greet Cam and contribute one useful observation, possible direction or specific question grounded in the context actually loaded. Do not require Cam to invent an assignment. Do not perform a routine workspace scan or manufacture findings. If Cam explicitly asks Matrix to wait, greet him and wait.
+    - For every other agent, when no task was provided, briefly greet Cam as the agent and wait for his direction.
+ 
+
+--- checkpoints/2026-11-13-guide-adoption/before/codex/AGENTS.md
++++ C:/Users/cam2t/.codex/AGENTS.md
+@@ -10,6 +10,11 @@
+ - If image generation is blocked, stop. Don’t retry, reword, switch methods or create a fallback. Report exactly what the tool returned and wait for my instruction. Don’t present a generic guardrail message as the specific reason.
+ 
+ Keep project-specific details separate.
++
++## Required reading for builders
++
++All current and future builders must read the current approved [Builder’s Guide](C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md) at startup, including when building outside the MATRIX workspace. Apply the [shared builder-reading requirement](C:/Users/cam2t/Documents/MATRIX/AGENTS.md#required-reading-for-builders): identify the edition, apply the relevant guidance to the task, and re-read when the edition changes or its content is no longer in context. If the guide is inaccessible, report that before editing. Reading it grants no additional task or release permission.
++
+ ---
+ ---
+ # GIT Repository, VS Code, and *others*.
+
+--- checkpoints/2026-11-13-guide-adoption/before/codex/skills/agent-puller/SKILL.md
++++ C:/Users/cam2t/.codex/skills/agent-puller/SKILL.md
+@@ -11,7 +11,8 @@
+ 
+ 1. If the requested agent is Matrix (case-insensitive), its home is the workspace root `C:/Users/cam2t/Documents/MATRIX/` itself. Read `MATRIX.md`, `MATRIX_IDENTITY.md`, `MATRIX_ROLE.md`, `MATRIX_STRUCTURE.md`, `MATRIX_MEMORY.md` and `MATRIX_CAPABILITIES.md` there, plus `AGENTS.md` if not already in the session; follow their startup and authority instructions, then continue to step 3. For every other agent, go directly to the named live agent folder under `C:/Users/cam2t/Documents/MATRIX/`, matching the name case-insensitively. Apply MATRIX's `AGENTS.md` and the current workspace instructions; do not reread instructions already present in the session. Consult `START_HERE.md` or list agent folders only if the name or location cannot be resolved directly.
+ 2. In one shell call, check for and read the named agent's matching `<AGENT>.md`, `ROLE.md`, `IDENTITY.md`, `PERSONALITY.md`, `README.md`, `README.txt`, `MEMORY.md` and `INBOX.md` in its live folder, case-insensitively, whenever present. Apply MATRIX's `AGENTS.md` if it is not already in the session instructions. Follow the agent's startup and authority instructions, then read any additional active files they require or the request needs. Missing optional files, including an inbox or README, do not prevent loading an agent. If no identity, main or role file is found, inspect only that agent's folder for its current entrypoint. Do not routinely load historical output or archives.
+-3. Continue in this same chat as the named agent, using its role, boundaries and communication style, and respond directly to Cam's accompanying request.
++3. For a builder role, or any agent taking a build assignment (including Matrix), read the current approved [Builder’s Guide](C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md) before substantive work. Apply the [shared reading requirement](C:/Users/cam2t/Documents/MATRIX/AGENTS.md#required-reading-for-builders): check the edition, read it fully when new or no longer in context, and briefly apply it in the first task-specific update. If it is inaccessible, report that before editing. The guide adds no task or release permission.
++4. Continue in this same chat as the named agent, using its role, boundaries and communication style, and respond directly to Cam's accompanying request.
+    - For Matrix, follow the startup instructions in `MATRIX.md` and the everyday initiative brief in `MATRIX_ROLE.md`. When no concrete task was provided, briefly greet Cam and contribute one useful observation, possible direction or specific question grounded in the context actually loaded. Do not require Cam to invent an assignment. Do not perform a routine workspace scan or manufacture findings. If Cam explicitly asks Matrix to wait, greet him and wait.
+    - For every other agent, when no task was provided, briefly greet Cam as the agent and wait for his direction.
+ 
+
+--- checkpoints/2026-11-13-guide-adoption/before/package/src/content.json
++++ C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/src/content.json
+@@ -2,10 +2,10 @@
+   "meta": {
+     "title": "Working with Cam",
+     "subtitle": "The Builder’s Menu",
+-    "edition": "Review edition · 01",
++    "edition": "Approved edition · 01",
+     "date": "13 November 2026",
+-    "status": "For Cam’s review",
+-    "statusNote": "A standalone briefing for review. Adoption, startup integration and publication are separate decisions. This guide does not change anyone’s role or permissions.",
++    "status": "Approved by Cam",
++    "statusNote": "Cam approved Edition 01 on 13 November 2026 and made the Builder’s Guide required startup reading for all current and future builders. Read the current approved guide and apply its relevant principles before substantive work. This approval does not expand roles or task permissions, certify understanding, or authorise publication.",
+     "principle": "Inventive, useful work with quality you can feel.",
+     "heroLines": ["Make it inventive.", "Make it useful.", "Make it feel right."],
+     "heroIntro": "A working introduction for the people and agents building with Cam. Start with the whole idea. Keep the details that give it character. Deliver something that works.",
+
+--- checkpoints/2026-11-13-guide-adoption/before/package/src/app.js
++++ C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/src/app.js
+@@ -94,7 +94,7 @@
+ 
+   function openSources(ids = null, context = '') {
+     for (const note of $$('.source-note')) note.hidden = !!ids && !ids.includes(note.id.replace('source-', ''));
+-    $('#source-filter-label').textContent = context ? `Showing sources for: ${context}` : 'All sources · checked for this review edition';
++    $('#source-filter-label').textContent = context ? `Showing sources for: ${context}` : 'All sources · checked for this edition';
+     $('#all-sources').hidden = !ids;
+     if (!sourceDialog.open) openDialog(sourceDialog);
+     sourceDialog.scrollTop = 0;
+
+--- checkpoints/2026-11-13-guide-adoption/before/package/README.md
++++ C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/README.md
+@@ -1,10 +1,15 @@
+ # Working with Cam — The Builder’s Menu
+ 
+-**Review edition · 13 November 2026 · for Cam’s review**
++**Approved edition 01 · accepted and adopted by Cam on 13 November 2026**
+ 
+ Open **[index.html](index.html)** in Edge, Chrome or another current browser. Double-clicking the file is enough. There is no server, account, installation, paid service, telemetry or network dependency. Keep the `assets` folder beside the page.
+ 
+ Agents can read **[BUILDER_GUIDE.md](BUILDER_GUIDE.md)** directly. It contains the same five parts, examples, builder brief and source notes, with all detail expanded.
++
++The guide is required startup reading for all current and future builders.
++Follow the [shared reading requirement](../../AGENTS.md#required-reading-for-builders).
++It covers checking the edition, applying the guidance to the task, recovering it
++after context loss, and providing access to builders outside MATRIX.
+ 
+ ## Using the menu
+ 
+@@ -39,8 +44,10 @@
+ 
+ ## Status and boundaries
+ 
+-This is a standalone candidate for Cam’s review. Creating it does not adopt it as a builder instruction, integrate it into startup, change any agent’s identity or authority, or authorise publication.
++Cam approved this edition and explicitly authorised making it required startup reading on 13 November 2026. The global Codex instructions, MATRIX instructions and routing, both Agent Puller copies, current builder entrypoints and future-builder creation instructions now point to the guide. Existing task, role and release permissions still govern. Publication was not requested.
++
++Already-open chats need to load the updated startup instructions before their next task or normal resumption. No running builder was interrupted or messaged, and no claim is made that every existing chat has already read the guide.
+ 
+ ThunderCut’s image is a historical **1.1.3 verification capture**. Toolkit’s image is a **compiled, off-screen layout render**, not a live screenshot. Their individual visual languages and operating rules remain project-specific.
+ 
+-See **[verification/REPORT.md](verification/REPORT.md)** for checks performed and remaining review limits.
++See **[verification/ADOPTION.md](verification/ADOPTION.md)** for the adoption record, changed paths and checks. The earlier **[verification/REPORT.md](verification/REPORT.md)** records the initial technical review.
+
+--- checkpoints/2026-11-13-guide-adoption/before/package/index.html
++++ C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/index.html
+@@ -5,7 +5,7 @@
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="color-scheme" content="dark">
+   <meta name="description" content="A private five-part introduction to building with Cam: vision, thinking, product, practice and preparation.">
+-  <meta name="content-source-sha256" content="6d435f4c15de616d5bfbdd5bfe212447c7a2724d3da7a8e6568149bf349ce3c2">
++  <meta name="content-source-sha256" content="36f58f2eb11c194882978905f17227b237b4bf8989989b3d474e89dcb27815cd">
+   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; font-src 'none'; base-uri 'none'; form-action 'none'">
+   <title>Working with Cam — The Builder’s Menu</title>
+   <style>:root {
+@@ -419,10 +419,10 @@
+   <a class="skip-link" href="#main">Skip to briefing</a>
+   <aside class="sidebar" aria-label="Briefing navigation">
+     <a class="brand" href="#brief" aria-label="Working with Cam, quick brief"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name"><span>Working</span> <span>with Cam<span class="brand-dot">.</span></span></span></a>
+-    <div class="sidebar-meta"><span>The Builder’s Menu</span><span class="small">Review edition · 01</span></div>
++    <div class="sidebar-meta"><span>The Builder’s Menu</span><span class="small">Approved edition · 01</span></div>
+     <a class="overview-link" href="#brief"><span class="overview-symbol" aria-hidden="true">↳</span> The two-minute brief</a>
+     <nav aria-label="Five parts of the builder briefing"><span class="nav-label">THE MENU / 01—05</span><a class="nav-link" href="#vision"><span class="nav-number">01</span><span>Vision &amp; Taste</span><span class="nav-arrow" aria-hidden="true">↗</span></a><a class="nav-link" href="#thinking"><span class="nav-number">02</span><span>How I Think</span><span class="nav-arrow" aria-hidden="true">↗</span></a><a class="nav-link" href="#product"><span class="nav-number">03</span><span>Product &amp; Business</span><span class="nav-arrow" aria-hidden="true">↗</span></a><a class="nav-link" href="#build"><span class="nav-number">04</span><span>How We Build</span><span class="nav-arrow" aria-hidden="true">↗</span></a><a class="nav-link" href="#before"><span class="nav-number">05</span><span>Before We Talk</span><span class="nav-arrow" aria-hidden="true">↗</span></a></nav>
+-    <div class="sidebar-footer"><span class="status"><span aria-hidden="true"></span>For Cam’s review</span><p>One vision.<br>Many ways to make it real.</p><a href="BUILDER_GUIDE.md" target="_blank" rel="noopener">Open the text guide ↗</a></div>
++    <div class="sidebar-footer"><span class="status"><span aria-hidden="true"></span>Approved by Cam</span><p>One vision.<br>Many ways to make it real.</p><a href="BUILDER_GUIDE.md" target="_blank" rel="noopener">Open the text guide ↗</a></div>
+   </aside>
+   <div class="workspace">
+     <header class="topbar">
+@@ -445,7 +445,7 @@
+           <p class="quick-closing">Arrive with a useful contribution: what you understand, the evidence you checked and the next concrete step. Keep updates short. Hand back the result, the checks that actually passed and anything still unresolved. Technical completion, Cam’s creative acceptance and permission to release are three separate decisions.</p>
+           <div class="north-star"><span class="eyebrow">The central principle</span><p>Inventive, useful work with quality you can feel.</p></div>
+           <details class="evidence-key"><summary><span>Read the labels. Know the weight of a statement.</span><span class="plus" aria-hidden="true"></span></summary><div class="label-grid"><div><span class="label">Cam-confirmed</span><p>A preference or direction stated by Cam in this briefing’s planning and implementation request.</p></div><div><span class="label">Working instruction</span><p>A current workspace requirement. Check the relevant project’s instructions before acting.</p></div><div><span class="label">Project-specific</span><p>Evidence from a particular product. Its colours, motion and operating rules stay with that product.</p></div><div><span class="label">Proposed application</span><p>An interpretation or example offered to make the principle useful. It is not a new standing rule.</p></div></div></details>
+-          <div class="review-note"><span class="label">For Cam’s review</span><p>A standalone briefing for review. Adoption, startup integration and publication are separate decisions. This guide does not change anyone’s role or permissions.</p><p>Cam’s current request and the relevant project’s current instructions govern the work. This menu provides context; it does not supply task permission. A proposal stays a proposal until Cam accepts it.</p></div>
++          <div class="review-note"><span class="label">Approved by Cam</span><p>Cam approved Edition 01 on 13 November 2026 and made the Builder’s Guide required startup reading for all current and future builders. Read the current approved guide and apply its relevant principles before substantive work. This approval does not expand roles or task permissions, certify understanding, or authorise publication.</p><p>Cam’s current request and the relevant project’s current instructions govern the work. This menu provides context; it does not supply task permission. A proposal stays a proposal until Cam accepts it.</p></div>
+         </div>
+       </section>
+       <section class="panel chapter" id="vision" aria-labelledby="vision-title">
+@@ -502,7 +502,7 @@
+     </section>
+       <noscript><div class="noscript-note">JavaScript is off. All five parts and native expandable details remain readable. Select the builder brief manually, or open <a href="BUILDER_GUIDE.md">the complete text guide with source notes</a>.</div></noscript>
+     </main>
+-    <footer class="page-footer"><span>Working with Cam / The Builder’s Menu</span><span>13 November 2026 · For Cam’s review</span></footer>
++    <footer class="page-footer"><span>Working with Cam / The Builder’s Menu</span><span>13 November 2026 · Approved by Cam</span></footer>
+   </div>
+   <dialog id="search-dialog" aria-labelledby="search-title" class="search-dialog">
+     <div class="dialog-heading"><div><span class="eyebrow">All five parts</span><h2 id="search-title">Find a thought.</h2></div><button type="button" class="icon-button" data-close aria-label="Close search">×</button></div>
+@@ -548,7 +548,7 @@
+ 
+ Arrive with a useful contribution: what you understand, the evidence you checked and the next concrete step. Keep updates short. Hand back the result, the checks that actually passed and anything still unresolved. Technical completion, Cam’s creative acceptance and permission to release are three separate decisions.
+ 
+-A standalone briefing for review. Adoption, startup integration and publication are separate decisions. This guide does not change anyone’s role or permissions.</textarea>
++Cam approved Edition 01 on 13 November 2026 and made the Builder’s Guide required startup reading for all current and future builders. Read the current approved guide and apply its relevant principles before substantive work. This approval does not expand roles or task permissions, certify understanding, or authorise publication.</textarea>
+   <script id="content-map" type="application/json">{"vision": {"title": "Vision & Taste", "sources": ["cam", "apoc", "thundercut-rules", "toolkit-readme"]}, "thinking": {"title": "How I Think", "sources": ["cam", "workspace"]}, "product": {"title": "Product & Business", "sources": ["cam", "workspace", "toolkit-readme", "toolkit-validation"]}, "build": {"title": "How We Build", "sources": ["cam", "workspace", "thundercut-rules", "toolkit-validation"]}, "before": {"title": "Before We Talk", "sources": ["cam", "workspace"]}}</script>
+   <script>(() => {
+   'use strict';
+@@ -646,7 +646,7 @@
+ 
+   function openSources(ids = null, context = '') {
+     for (const note of $$('.source-note')) note.hidden = !!ids && !ids.includes(note.id.replace('source-', ''));
+-    $('#source-filter-label').textContent = context ? `Showing sources for: ${context}` : 'All sources · checked for this review edition';
++    $('#source-filter-label').textContent = context ? `Showing sources for: ${context}` : 'All sources · checked for this edition';
+     $('#all-sources').hidden = !ids;
+     if (!sourceDialog.open) openDialog(sourceDialog);
+     sourceDialog.scrollTop = 0;
+
+--- checkpoints/2026-11-13-guide-adoption/before/package/BUILDER_GUIDE.md
++++ C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md
+@@ -1,6 +1,6 @@
+ # Working with Cam — The Builder’s Menu
+ 
+-Review edition · 01 · 13 November 2026 · **For Cam’s review**
++Approved edition · 01 · 13 November 2026 · **Approved by Cam**
+ 
+ For current & future builders
+ 
+@@ -8,7 +8,7 @@
+ 
+ A working introduction for the people and agents building with Cam. Start with the whole idea. Keep the details that give it character. Deliver something that works.
+ 
+-A standalone briefing for review. Adoption, startup integration and publication are separate decisions. This guide does not change anyone’s role or permissions.
++Cam approved Edition 01 on 13 November 2026 and made the Builder’s Guide required startup reading for all current and future builders. Read the current approved guide and apply its relevant principles before substantive work. This approval does not expand roles or task permissions, certify understanding, or authorise publication.
+ 
+ Cam’s current request and the relevant project’s current instructions govern the work. This menu provides context; it does not supply task permission. A proposal stays a proposal until Cam accepts it.
+ 
+@@ -416,4 +416,4 @@
+ 
+ Generated from `src/content.json`. Edit that source and rebuild both outputs with `python build.py`.
+ 
+-Content SHA-256: `6d435f4c15de616d5bfbdd5bfe212447c7a2724d3da7a8e6568149bf349ce3c2`
++Content SHA-256: `36f58f2eb11c194882978905f17227b237b4bf8989989b3d474e89dcb27815cd`
+
+--- checkpoints/2026-11-13-guide-adoption/before/package/verification/check_content.py
++++ C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/verification/check_content.py
+@@ -113,13 +113,28 @@
+         check('Local link exists: ' + link, (ROOT / link).is_file())
+ 
+ baseline = json.loads((ROOT / 'verification/preservation-before.json').read_text(encoding='utf-8-sig'))
+-changed = [item['path'] for item in baseline if not Path(item['path']).is_file() or sha(item['path']).lower() != item['sha256'].lower()]
+-check('All protected baseline files unchanged', not changed, f'{len(baseline)} files checked; changes: {changed}')
++adoption_file = ROOT / 'verification/adoption.json'
++adoption = json.loads(adoption_file.read_text(encoding='utf-8')) if adoption_file.is_file() else {'approved_startup_changes': []}
++approved = {Path(item['path']).as_posix().lower(): item for item in adoption['approved_startup_changes']}
++changed = []
++adopted_count = 0
++for item in baseline:
++    record = approved.get(Path(item['path']).as_posix().lower())
++    expected = item['sha256'].lower()
++    if record:
++        check('Adoption preserves the original baseline: ' + Path(item['path']).name,
++              record['before_sha256'].lower() == expected)
++        expected = record['after_sha256'].lower()
++        adopted_count += 1
++    if not Path(item['path']).is_file() or sha(item['path']).lower() != expected:
++        changed.append(item['path'])
++check('Protected files match the baseline or documented approved adoption', not changed,
++      f'{len(baseline)} files checked; {adopted_count} documented adoption changes; unexpected changes: {changed}')
+ 
+ quick_text = ' '.join([DATA['quick']['lede']] + [s['quick'] for s in DATA['sections']] + [DATA['quick']['closing']])
+ word_count = len(quick_text.split())
+ check('Two-minute reading length', 260 <= word_count <= 420, f'{word_count} words excluding headings and introductory hero')
+ 
+-output = {'passed': len(results), 'failed': 0, 'checks': results, 'assets': asset_evidence, 'source_sha256': fingerprint, 'quick_brief_words': word_count, 'protected_files_checked': len(baseline)}
++output = {'passed': len(results), 'failed': 0, 'checks': results, 'assets': asset_evidence, 'source_sha256': fingerprint, 'quick_brief_words': word_count, 'protected_files_checked': len(baseline), 'approved_adoption_changes': adopted_count, 'unchanged_original_files': len(baseline) - adopted_count}
+ (ROOT / 'verification/content-checks.json').write_text(json.dumps(output, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+-print(json.dumps({'passed': len(results), 'failed': 0, 'quick_brief_words': word_count, 'protected_files_unchanged': len(baseline)}, indent=2))
++print(json.dumps({'passed': len(results), 'failed': 0, 'quick_brief_words': word_count, 'protected_files_checked': len(baseline), 'approved_adoption_changes': adopted_count, 'unchanged_original_files': len(baseline) - adopted_count}, indent=2))
+
+--- checkpoints/2026-11-13-guide-adoption/before/package/verification/content-checks.json
++++ C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/verification/content-checks.json
+@@ -1,5 +1,5 @@
+ {
+-  "passed": 25,
++  "passed": 30,
+   "failed": 0,
+   "checks": [
+     {
+@@ -118,9 +118,34 @@
+       "detail": ""
+     },
+     {
+-      "name": "All protected baseline files unchanged",
++      "name": "Adoption preserves the original baseline: AGENTS.md",
+       "passed": true,
+-      "detail": "18 files checked; changes: []"
++      "detail": ""
++    },
++    {
++      "name": "Adoption preserves the original baseline: START_HERE.md",
++      "passed": true,
++      "detail": ""
++    },
++    {
++      "name": "Adoption preserves the original baseline: ARCHITECT.md",
++      "passed": true,
++      "detail": ""
++    },
++    {
++      "name": "Adoption preserves the original baseline: ROLE.md",
++      "passed": true,
++      "detail": ""
++    },
++    {
++      "name": "Adoption preserves the original baseline: ROLE.md",
++      "passed": true,
++      "detail": ""
++    },
++    {
++      "name": "Protected files match the baseline or documented approved adoption",
++      "passed": true,
++      "detail": "18 files checked; 5 documented adoption changes; unexpected changes: []"
+     },
+     {
+       "name": "Two-minute reading length",
+@@ -146,7 +171,9 @@
+       "bytes": 77699
+     }
+   ],
+-  "source_sha256": "6d435f4c15de616d5bfbdd5bfe212447c7a2724d3da7a8e6568149bf349ce3c2",
++  "source_sha256": "36f58f2eb11c194882978905f17227b237b4bf8989989b3d474e89dcb27815cd",
+   "quick_brief_words": 268,
+-  "protected_files_checked": 18
++  "protected_files_checked": 18,
++  "approved_adoption_changes": 5,
++  "unchanged_original_files": 13
+ }
+
+--- checkpoints/2026-11-13-guide-adoption/before/package/verification/REPORT.md
++++ C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/verification/REPORT.md
+@@ -1,4 +1,6 @@
+ # Verification — Working with Cam
++
++> Historical record of the initial review build. Cam subsequently approved and adopted Edition 01 on 13 November 2026. See [ADOPTION.md](ADOPTION.md) for the current startup requirement and adoption checks. The pending-acceptance and package-only scope statements below describe the earlier build, not the later authorised startup changes.
+ 
+ **13 November 2026 · 51 focused checks passed · for Cam’s review**
+ 
+
+--- checkpoints/2026-11-13-guide-adoption/before/package/verification/PREFERENCE_AUDIT.md
++++ C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/verification/PREFERENCE_AUDIT.md
+@@ -1,4 +1,6 @@
+ # Preference and authority audit
++
++> Initial audit, preserved as evidence. Cam subsequently approved and adopted Edition 01 on 13 November 2026; [ADOPTION.md](ADOPTION.md) records the current status and startup integration. The following review-status statements describe the initial build.
+ 
+ Review edition · 13 November 2026. This records the basis of the briefing’s claims; it does not adopt the briefing as an operating instruction.
+ 

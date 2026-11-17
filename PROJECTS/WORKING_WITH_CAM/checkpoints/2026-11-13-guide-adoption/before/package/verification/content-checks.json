@@ -1,0 +1,152 @@
+{
+  "passed": 25,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Exactly five core sections, in the agreed order",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unique HTML identifiers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Accessible labels resolve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Internal navigation targets resolve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No network resource dependencies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Content Security Policy blocks connections",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No runtime requests or persistent browser state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "All section, overview and evidence-label text appears in HTML",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "All section, overview and evidence-label text appears in Markdown",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "All five guide headings match the page",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HTML and Markdown share the content fingerprint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Rebuild is deterministic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Exactly two project images, each represented once",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ThunderCut: complete original image bytes retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ThunderCut: image dimensions recorded correctly",
+      "passed": true,
+      "detail": "(1920, 1080)"
+    },
+    {
+      "name": "ThunderCut: complete caption and teaching text in both outputs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Toolkit V5.1 Desktop: complete original image bytes retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Toolkit V5.1 Desktop: image dimensions recorded correctly",
+      "passed": true,
+      "detail": "(1280, 810)"
+    },
+    {
+      "name": "Toolkit V5.1 Desktop: complete caption and teaching text in both outputs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Local link exists: BUILDER_GUIDE.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Local link exists: assets/thundercut-1.1.3-reference.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Local link exists: assets/toolkit-layout-render.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Local link exists: BUILDER_GUIDE.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "All protected baseline files unchanged",
+      "passed": true,
+      "detail": "18 files checked; changes: []"
+    },
+    {
+      "name": "Two-minute reading length",
+      "passed": true,
+      "detail": "268 words excluding headings and introductory hero"
+    }
+  ],
+  "assets": [
+    {
+      "image": "assets/thundercut-1.1.3-reference.png",
+      "source": "C:\\Users\\cam2t\\Documents\\MATRIX\\PROJECTS\\THUNDERCUT\\verification-1.1.3-final-20261031\\full-motion-no-preference.png",
+      "sha256": "87b1b6004e83ee7256aaec84625efb206d69b92068b7a104a13b775b2efb1b1a",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1344026
+    },
+    {
+      "image": "assets/toolkit-layout-render.png",
+      "source": "C:\\Users\\cam2t\\Documents\\SOURCE\\WINDOWS 11\\Toolkit-V5.1-GitHub\\Toolkit-Desktop\\artifacts\\desktop-preview.png",
+      "sha256": "e16beb73a80890a429ba165da39549ff05353ebbd0d757d7b9d37fc177e69a00",
+      "width": 1280,
+      "height": 810,
+      "bytes": 77699
+    }
+  ],
+  "source_sha256": "6d435f4c15de616d5bfbdd5bfe212447c7a2724d3da7a8e6568149bf349ce3c2",
+  "quick_brief_words": 268,
+  "protected_files_checked": 18
+}

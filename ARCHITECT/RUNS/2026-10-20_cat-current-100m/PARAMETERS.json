@@ -1,0 +1,42 @@
+{
+  "build": "Scattered Cat 1.0.11-review.3",
+  "current": "C:\\Users\\cam2t\\Documents\\MATRIX\\PROJECTS\\SCATTERED_CAT\\game-v01\\builds\\cat-top50-visual-review-v03\\release",
+  "sourceHashes": {
+    "cat-review-config.js": "b94ae9062d0dfe8f1d91b9acaea6689a1cf802eeb0df9274477f9ba515aa4577",
+    "cat-model.js": "30b275366d59f893640a1124433b3888ce823111571107f26676f0e370e1aa1c",
+    "cat-paytable.js": "a12bba7aabcba8e76470dd40883a19bf76cfc5749685bc70ee12c4d888b05f2e",
+    "cat-bonus-model.js": "f3e33fa440818660d69ef190224184b9d8a92e99e9c0541d3993e7a93c614b1e",
+    "cat-round-model.js": "39ad4ac5cfc1f949375943f1c64a830825970cb470518faab5fafd10ee2b0f9b",
+    "gamble-model.js": "05fa4f89da048b6c3dd7588cb8384c5f900ff2f0b21bbf30c767f3bdb08a77bf"
+  },
+  "spins": 100000000,
+  "bets": [
+    1,
+    2,
+    5,
+    10
+  ],
+  "betPolicy": "Independent uniform choice among four supported bets",
+  "choicePolicy": "Always index 0; all three positions have the same committed prize distribution",
+  "policies": [
+    "No Gamble",
+    "One Half/Red Gamble on each eligible settled win",
+    "One All/Red Gamble on each eligible settled win"
+  ],
+  "coupling": "Same paid round, choice, bet and Gamble outcome across comparison policies",
+  "seed": {
+    "generator": "AES-256-CTR recorded input stream",
+    "keyHex": "6487ae7ed1443e7c044ebbe34aafadbb618dcec732200094ab907d8b95a81476",
+    "ivHex": "7eaa47f50447dd2b1283c633be83c86b",
+    "wordOrder": "bet, cat seed, six bonus words, Gamble word (even on zero award)"
+  },
+  "resources": {
+    "workers": 1,
+    "runtimeLimitMinutes": 60,
+    "progressIntervalSpins": 1000000
+  },
+  "scope": "Current payout baseline only. No Catwalk uplift, session stop, reseeding on low RTP, bankroll funding, player cash-outs or repeated Gamble. No hypothetical award is rejected. Totals are round-level, not one player session.",
+  "startedUTC": "2026-10-20T11:56:56.630Z",
+  "runtime": "v24.20.0",
+  "cpu": "Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz"
+}

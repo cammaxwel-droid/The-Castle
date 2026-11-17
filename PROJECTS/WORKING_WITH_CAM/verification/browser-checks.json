@@ -1,0 +1,141 @@
+{
+  "browser": "System Microsoft Edge, headless, isolated context",
+  "file": "file:///C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/index.html",
+  "passed": 26,
+  "failed": 0,
+  "clipboard": "API success and denied/unavailable paths exercised with controlled stubs; OS clipboard intentionally untouched.",
+  "checks": [
+    {
+      "name": "Local file opens with no server or network",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "All five navigation destinations, current states and heading focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser back and forward restore the section",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Deep linking and a malformed hash remain usable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Individual and all-detail controls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Both reference images decode with the correct dimensions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Search is case-insensitive and opens folded detail",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Search empty, no-match, clear and special-text states",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Keyboard search shortcut, Tab, Enter and focus return",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Source notes, filtering and Escape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Successful clipboard API path receives the exact brief (stub, no OS clipboard changes)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Denied clipboard shows exact selectable fallback; selection and focus return work",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unavailable clipboard uses the same fallback for quick brief",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Checklist resets and never implies approval",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Keyboard navigation and visible focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Readable text and action colour contrasts",
+      "passed": true,
+      "detail": "Minimum text ratio across the theme: 6.32:1"
+    },
+    {
+      "name": "Reduced motion disables transitions, animation and smooth scroll",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Default motion is restrained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive layout at 1366 × 768",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive layout at 1024 × 680",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive layout at 390 × 844",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Responsive layout at 320 × 640",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "200% text enlargement at narrow width",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "200% zoom-equivalent reflow (683 CSS pixels on a 1366px screen)",
+      "passed": true,
+      "detail": "CSS viewport reflow verified; not a manual browser-chrome zoom operation."
+    },
+    {
+      "name": "Without JavaScript the complete five parts and brief remain readable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No browser errors or attempted network requests",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "network": []
+}

@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-13",
+  "edition": "01",
+  "approval": "Yes, I approve this edition. Make the Builder’s Guide required reading in the startup instructions for all my current and future builders.",
+  "approved_review_source_sha256": "6d435f4c15de616d5bfbdd5bfe212447c7a2724d3da7a8e6568149bf349ce3c2",
+  "substantive_approved_content_unchanged": true,
+  "approved_startup_changes": [
+    {
+      "path": "C:/Users/cam2t/Documents/MATRIX/AGENTS.md",
+      "before_sha256": "43da543e452cae9c552d60fe810b5e99dbe131a95d93e4d1f761348325b023be",
+      "after_sha256": "99296b68a0e624f08633f4ee813bec65a236321841a8db6f4b1d785688daf374",
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/AGENTS.md"
+    },
+    {
+      "path": "C:/Users/cam2t/Documents/MATRIX/START_HERE.md",
+      "before_sha256": "477e485ad7fc3fa56de973a5f0579ad8c1ea9696e73044f758478c085ed5aa2a",
+      "after_sha256": "7dd9b79fa1032855e7896cc807b27211df828962bb2378a10c867bd82ff8a0f8",
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/START_HERE.md"
+    },
+    {
+      "path": "C:/Users/cam2t/Documents/MATRIX/MATRIX.md",
+      "before_sha256": "a1cb2438abf4d40c5880d68868937b2d02bb10d00969305005fad7c42e6ebd7f",
+      "after_sha256": "9f8e4168ef37aae08a08ea9d3f304d4ad0bcbb5995b7cb287ca6c893ef7c07de",
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/MATRIX.md"
+    },
+    {
+      "path": "C:/Users/cam2t/Documents/MATRIX/ARCHITECT/ARCHITECT.md",
+      "before_sha256": "e3fd9481c1c1a5e50b1ddff91317b235d3de66388b1fe606046b745e1a9c5eb7",
+      "after_sha256": "c1b91adf2a4bc2a8bccbdb855c1a1a4b748feb73763013051e0fcab772a124e3",
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/ARCHITECT/ARCHITECT.md"
+    },
+    {
+      "path": "C:/Users/cam2t/Documents/MATRIX/BEZALEL/ROLE.md",
+      "before_sha256": "5ef3ed02dbd3e8a20f386b56b31cd96e124dceb7bd758272a431e07a70065682",
+      "after_sha256": "8fc7703f2a9f810f248dd7f1d3b8f92b127ccda52621b058adde37881d887581",
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/BEZALEL/ROLE.md"
+    },
+    {
+      "path": "C:/Users/cam2t/Documents/MATRIX/MULCIBER/AGENTS.md",
+      "before_sha256": "860f0804b1294d4c390ff8ea7678da82a3bc051e2451b398a23e3997e68d3f82",
+      "after_sha256": "ce0898545016586554cef196c441b735e530bb7dbcf920a509a0a80e62e6a488",
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/MULCIBER/AGENTS.md"
+    },
+    {
+      "path": "C:/Users/cam2t/Documents/MATRIX/MULCIBER/ROLE.md",
+      "before_sha256": "8c1163e6f95c0a3adc5a9cb866c167b35cdc71b9b07257a6a542e0397b43e458",
+      "after_sha256": "4d1a0826a9a9342b3a7eb4d317b2da73a5351ef6cbc53b48700ca95ff3f0f873",
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/MULCIBER/ROLE.md"
+    },
+    {
+      "path": "C:/Users/cam2t/Documents/MATRIX/MATRIARCH/ROLE.md",
+      "before_sha256": "b0eba396527fad9bafb42013f6038ce243e726fe802ec61537b24f38f8d7fad7",
+      "after_sha256": "c5da1e369a8900401112e65492ba058c87b67dd84506d6463bc672b09052f315",
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/MATRIARCH/ROLE.md"
+    },
+    {
+      "path": "C:/Users/cam2t/Documents/MATRIX/.agents/skills/agent-puller.skill.zip",
+      "before_sha256": "bce84ba8539f2031c35d31b0729b81dc4c9e34627a2d60914138d63f3047663f",
+      "after_sha256": "272612f6b0092b0df001732ac709763e3f25c1a8f2496d45005074545ae364c4",
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/.agents/skills/agent-puller/SKILL.md"
+    },
+    {
+      "path": "C:/Users/cam2t/.codex/AGENTS.md",
+      "before_sha256": "3a70b21b843c1e4678bbe6af7b32ebde071c1fa63c6e9fad59cf580aa3e8d38e",
+      "after_sha256": "5ee843b1348602391ecc1ce54a6b54d683cd1e34995fc42f11aa955eb352419f",
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/codex/AGENTS.md"
+    },
+    {
+      "path": "C:/Users/cam2t/.codex/skills/agent-puller.skill/SKILL.md",
+      "before_sha256": "bce84ba8539f2031c35d31b0729b81dc4c9e34627a2d60914138d63f3047663f",
+      "after_sha256": "272612f6b0092b0df001732ac709763e3f25c1a8f2496d45005074545ae364c4",
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/codex/skills/agent-puller/SKILL.md"
+    }
+  ],
+  "limits": "Startup requirements are installed in local files. No running builder was interrupted or contacted; this does not establish that every already-open chat has reread them."
+}

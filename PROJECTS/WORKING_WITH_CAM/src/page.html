@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="A private five-part introduction to building with Cam: vision, thinking, product, practice and preparation.">
+  <meta name="content-source-sha256" content="{{SOURCE_HASH}}">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; font-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>{{TITLE}} — {{SUBTITLE}}</title>
+  <style>{{CSS}}</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to briefing</a>
+  <aside class="sidebar" aria-label="Briefing navigation">
+    <a class="brand" href="#brief" aria-label="Working with Cam, quick brief"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name"><span>Working</span> <span>with Cam<span class="brand-dot">.</span></span></span></a>
+    <div class="sidebar-meta"><span>{{SUBTITLE}}</span><span class="small">{{EDITION}}</span></div>
+    <a class="overview-link" href="#brief"><span class="overview-symbol" aria-hidden="true">↳</span> The two-minute brief</a>
+    <nav aria-label="Five parts of the builder briefing"><span class="nav-label">THE MENU / 01—05</span>{{NAV}}</nav>
+    <div class="sidebar-footer"><span class="status"><span aria-hidden="true"></span>{{STATUS}}</span><p>One vision.<br>Many ways to make it real.</p><a href="BUILDER_GUIDE.md" target="_blank" rel="noopener">Open the text guide ↗</a></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <span class="topbar-caption">A briefing, before the building.</span>
+      <button type="button" class="search-trigger" id="open-search" data-ui-only aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><span>Search the guide</span><kbd>/</kbd></button>
+      <button type="button" class="source-trigger text-button" id="open-sources" data-ui-only aria-haspopup="dialog">Source notes ↗</button>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="panel overview" id="brief" aria-labelledby="brief-title">
+        <header class="hero">
+          <div class="hero-top"><span class="eyebrow">{{AUDIENCE}}</span><span class="edition-tag">PRIVATE / LOCAL</span></div>
+          <h1 id="brief-title" tabindex="-1">{{HERO_LINES}}</h1>
+          <div class="hero-bottom"><p>{{HERO_INTRO}}</p><a href="#vision" class="button primary">Explore the five parts <span aria-hidden="true">↗</span></a></div>
+          <div class="construction" aria-hidden="true"><span></span><span></span><span></span></div>
+        </header>
+        <div class="overview-body">
+          <div class="section-heading"><div><span class="eyebrow">Start here / approx. 2 minutes</span><h2>{{QUICK_TITLE}}</h2></div><button type="button" class="text-button" data-copy="quick-copy" data-ui-only>Copy quick brief ↗</button></div>
+          <p class="quick-lede">{{QUICK_LEDE}}</p>
+          <div class="quick-list">{{QUICK_ITEMS}}</div>
+          <p class="quick-closing">{{QUICK_CLOSING}}</p>
+          <div class="north-star"><span class="eyebrow">The central principle</span><p>{{PRINCIPLE}}</p></div>
+          <details class="evidence-key"><summary><span>Read the labels. Know the weight of a statement.</span><span class="plus" aria-hidden="true"></span></summary><div class="label-grid">{{LABELS}}</div></details>
+          <div class="review-note"><span class="label">{{STATUS}}</span><p>{{STATUS_NOTE}}</p><p>{{SOURCE_POLICY}}</p></div>
+        </div>
+      </section>
+      {{SECTIONS}}
+      <noscript><div class="noscript-note">JavaScript is off. All five parts and native expandable details remain readable. Select the builder brief manually, or open <a href="BUILDER_GUIDE.md">the complete text guide with source notes</a>.</div></noscript>
+    </main>
+    <footer class="page-footer"><span>{{TITLE}} / {{SUBTITLE}}</span><span>{{DATE}} · {{STATUS}}</span></footer>
+  </div>
+  <dialog id="search-dialog" aria-labelledby="search-title" class="search-dialog">
+    <div class="dialog-heading"><div><span class="eyebrow">All five parts</span><h2 id="search-title">Find a thought.</h2></div><button type="button" class="icon-button" data-close aria-label="Close search">×</button></div>
+    <div class="search-field"><label class="sr-only" for="guide-search">Search the guide</label><input type="search" id="guide-search" placeholder="Try quality, approvals, A-POC…" autocomplete="off" spellcheck="false"><button type="button" id="clear-search" class="text-button">Clear</button></div>
+    <p id="search-status" class="small" role="status" aria-live="polite">Search the complete guide, including folded details.</p>
+    <div id="search-results" class="search-results"></div>
+    <p class="dialog-hint">Tab through results. Enter opens a section. Esc closes search.</p>
+  </dialog>
+  <dialog id="sources-dialog" aria-labelledby="sources-title" class="sources-dialog">
+    <div class="dialog-heading"><div><span class="eyebrow">Evidence & authority</span><h2 id="sources-title">Source notes.</h2></div><button type="button" class="icon-button" data-close aria-label="Close source notes">×</button></div>
+    <p>{{SOURCE_POLICY}}</p><p class="small">Local links refer to Cam’s existing files. The A-POC link opens an external website only if selected. This briefing needs no network connection.</p>
+    <p id="source-filter-label" class="source-filter small"></p>
+    <button type="button" id="all-sources" class="text-button">Show all sources</button>
+    <div id="source-list">{{SOURCE_NOTES}}</div>
+  </dialog>
+  <dialog id="copy-dialog" aria-labelledby="copy-title" class="copy-dialog">
+    <div class="dialog-heading"><div><span class="eyebrow">Manual copy</span><h2 id="copy-title">Your text, ready to take.</h2></div><button type="button" class="icon-button" data-close aria-label="Close copy text">×</button></div>
+    <p id="copy-reason">Automatic copying is unavailable in this browser. Select the text below and press Ctrl+C (Command+C on Mac).</p>
+    <label class="sr-only" for="copy-fallback">Text ready to copy</label><textarea id="copy-fallback" readonly spellcheck="false"></textarea>
+    <button type="button" id="select-copy" class="button primary">Select all text</button>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <textarea id="quick-copy" hidden readonly>{{SUMMARY_TEXT}}</textarea>
+  <script id="content-map" type="application/json">{{CONTENT_MAP}}</script>
+  <script>{{JS}}</script>
+</body>
+</html>
