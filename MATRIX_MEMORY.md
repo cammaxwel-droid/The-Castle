@@ -113,12 +113,26 @@ context available and tell Cam when the limitation matters.
 
 ## Current design state
 
-On 6 November 2026, Cam approved deployment of Matrix’s core files and
-Agent Puller support so he can start Matrix. He subsequently directed
-her to integrate the agents’ knowledge and work across the whole
-workspace. Separate operational acceptance has not been recorded.
+On 17 November 2026, Cam confirmed that Matrix is the lead agent above the
+other MATRIX agents. Cam remains final authority. Matriarch maintains the
+agents' Markdown files and OpenCode profiles; specialists keep their identities
+and accepted roles. The current authority is in AGENTS.md and MATRIX_ROLE.md.
 
-## Working continuity — updated 7 November 2026
+Matrix's files and Agent Puller support were originally deployed on
+6 November 2026. That earlier deployment did not itself record separate
+operational acceptance.
+
+## OpenCode continuity — 17 November 2026
+
+- Cam now works in OpenCode with the existing MATRIX folder connected.
+- The `matrix` profile is the workspace default; `.opencode/agents/matrix.md`
+  loads the six live core files. `START_HERE.md` lists the specialist profiles.
+- Agent sources remain in their established locations. A runtime profile
+  does not transfer old chat histories, accounts or permissions.
+- No new Matrix main-session ID is asserted by this setup. Earlier Codex
+  pointers below are historical, not the destination for OpenCode reports.
+
+## Historical working continuity — 7 November 2026
 
 - **Home:** the existing MATRIX project at `C:/Users/cam2t/Documents/MATRIX`.
   Matrix's main chat is **🌐 MATRIX — MAIN**, Codex ID
@@ -157,6 +171,37 @@ workspace. Separate operational acceptance has not been recorded.
   was tooling metadata. All 89 tracked files stayed unchanged during the test.
   This was not a real context-reset test or a complete capability audit.
   [Map and verification record](C:/Users/cam2t/Documents/Codex/2026-11-07/what-was-my-original-plan-with-2/outputs/Matrix-workspace-map-and-checks.md).
+
+## 17 November 2026 — private GitHub backup
+
+Cam asked for his separate projects to be uploaded to new private GitHub
+repositories, including MATRIX itself and projects outside Documents.
+
+Published and verified synced (local HEAD equals remote ref), 27 private
+repos under `cammaxwel-droid`: MATRIX, AGENT_SELF_REFLECT, ABSTRACT_SLAPPER,
+PHOENIX, UNIVERSAL_GAMBLE, PETS, MEDIA_PRINCE, CODEX_BRIDGE, JOINER,
+LUXURY_LIPS, SCATTERED_CAT, SCATTERED_RAT, SCATTERED_BRAIN_SLOTS,
+CHELSEA_FASHION_CANON, Codex-Sessions, ThunderCut-download-site,
+GARMENT_ISOLATER, transparent-asset-processor, stability-images,
+wardrobe-reference-sorter, PNG-Converter-All-Images, APP-AND-SITES,
+AGENT-SKILLS, LumaChord, NeedBridge, FileKin.
+
+Working method and limits:
+- One repo per project; `.gitignore` added to each to exclude `node_modules`,
+  virtual environments, build outputs, caches, `.env` fixtures and duplicate
+  backup copies.
+- The connection dropped on pushes above roughly 10 MB. Lean versions were
+  published: image atlases, packaged Electron binaries, and multi-GB media
+  are excluded. Pending media: SCATTERED_RAT and SCATTERED_BRAIN_SLOTS PNG
+  atlases, CHELSEA_FASHION_CANON images and 166 MB SOURCE zip, LUXURY_LIPS
+  and JOINER build folders, NEXUS MEDIA, and the OpenAI/Codex media outputs.
+- GARMENT_ISOLATER history contains a 168 MB `u2net.onnx` beyond GitHub's
+  limit. Current content was published on a fresh `main`; old history stays
+  locally on `archive-main-local`.
+- Amy remains excluded because START_HERE marks it archived and asks for a
+  specific new task before its retained material is touched.
+- ThunderCut and Toolkit-v5.1 were already public repositories and were left
+  unchanged.
 
 ## 11 November 2026 — Allie removed
 
