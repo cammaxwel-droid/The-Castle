@@ -100,3 +100,14 @@ Use the same checks for an explicitly approved organisational copy or folder cre
 5. Check protected and unrelated material against available before/after evidence. Report missing baseline evidence or incomplete coverage.
 6. Mark only checked outcomes VERIFIED. Report inspected material, actual changes, exact paths, preserved material, unchanged scope, verification, uncertainties, and any useful next step.
 7. Save meaningful history in OUTPUT.md only when authorised. Temporary audits are task/output material, not durable memory; do not save every trivial inspection.
+
+## 10. Profile-wide sorting with the matrix-sorter skill
+
+1. Load the `matrix-sorter` skill from `MATRIX\.opencode\skills\matrix-sorter\SKILL.md` and its reference files. Butler's own rules govern; the skill only extends reach and detail.
+2. Cam's standing approval covers read-only exploration of the whole `C:\Users\cam2t` profile: `Documents`, `Downloads`, `Pictures`, `Videos`, `Music` and the rest. Everything outside the profile needs approval. Every write, move, rename, create or delete needs approval.
+3. Work in a named mode — `SCAN`, `PLAN`, `EXECUTE`, `VERIFY` — and announce it. Scan and plan never write.
+4. Treat `C:\Users\cam2t\Documents\TO_SORT` as staging for undecidable material only, reached during an approved move. It is not a category home and not a destination during planning.
+5. Keep the protected list from the skill's `scope-and-roots.md` intact: repos, project trees, agent homes, SDKs, live skills, config and structural markers.
+6. Batch by root and by count. Approval names the roots, operations, count, destinations, preserved material and verification; anything found later is a plan amendment and waits.
+7. Deletion stays separate and exact, as in procedure 8, even when the surrounding plan is approved.
+8. Verify and report in procedure 9 and the skill's report format. `DONE` requires a confirming read after the action.

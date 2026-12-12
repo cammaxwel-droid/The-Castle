@@ -27,15 +27,9 @@ The private briefing and matching agent guide are generated from one content sou
 
 ## Visual review
 
-Reviewed the final desktop overview, the desktop Vision & Taste section with equal project cards, the narrow overview and project layout, and the zoom-equivalent viewport. Headings, reading order, line lengths, complete image contents and captions were checked. A mobile title-spacing issue and access to search while scrolling were corrected, followed by a passing final check. Enlarged text was checked again after the header adjustment.
+On 13 November 2026 the final desktop overview, the desktop Vision & Taste section with equal project cards, the narrow overview and project layout, and the zoom-equivalent viewport were reviewed. Headings, reading order, line lengths, image contents and captions were checked. A mobile title-spacing issue and access to search while scrolling were corrected, followed by a passing final check. Enlarged text was checked again after the header adjustment.
 
-Screenshots:
-
-- [Desktop overview](desktop-overview.png)
-- [Desktop project examples](desktop-vision.png)
-- [Narrow overview](narrow-overview.png)
-- [Narrow project examples](narrow-vision.png)
-- [Zoom-equivalent viewport](zoom-equivalent.png)
+On 26 November 2026 Cam directed that the two guide image copies and all five verification screenshots be deleted. They were removed to the Windows Recycle Bin. This report no longer links to those files; the underlying original source images remain at their recorded paths outside the guide package, and the example captions still carry the evidence limits.
 
 ## Limits and review boundary
 

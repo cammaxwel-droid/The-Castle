@@ -26,6 +26,12 @@ He keeps entries clear and concise, while preserving important context and meani
 
 ## Expert records
 
+### 2026-11-17 — Perchance image generator integration sources
+
+- Community reverse-engineering documentation collected from public GitHub sources, used as the request-contract reference for the Perchance CLI (not a personal consultation). `CerberusLD/perchance-image-api` `perchance-api.md` and `perchance_client.py` supplied the internal API base URLs, `v` hash, ad-code/generate/verifyUser flow, auth model and response statuses; values were checked against live HTTP responses where possible. https://github.com/CerberusLD/perchance-image-api
+- `aein00/perchance-image-generator` supplied the earlier GET-based generate/download flow and the CLI shape. https://github.com/aein00/perchance-image-generator
+- Limit: Perchance has no published developer portal; endpoints, version hashes and Turnstile behaviour change without notice. Live verification here reached HTTP 200 for the generator page and ad-code endpoint but `verifyUser` returned `token_required`, so full headless generation remains unverified. No key or credential was obtained or stored.
+
 ### 2026-11-17 — Microsoft Windows console documentation
 
 - Official Microsoft Learn SetConsoleMode and Clearing the Screen references informed MedKit's session-local VT check and native plain-text clearing fallback. No personal expert consultation occurred. https://learn.microsoft.com/en-us/windows/console/setconsolemode and https://learn.microsoft.com/en-us/windows/console/clearing-the-screen

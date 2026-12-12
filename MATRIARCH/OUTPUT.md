@@ -86,4 +86,176 @@ Added concise BIT_PET and UNIVERSAL_GAMBLE sections to MATRIX_STATUS.md. Bit's e
 
 ## 11 November 2026 — agent availability correction
 
-**Agent status correction — 11 November 2026:** Cam has deleted Allie; she is no longer an available MATRIX agent. References below are historical attribution, retained source text or asset names, not current routing or authority. Do not contact, delegate to, depend on, wait for approval from, or restore Allie. No role or approval transfers automatically. Existing work, provenance and asset protections remain in force.
+**Agent status correction - 11 November 2026:** Cam has deleted Allie; she is no longer an available MATRIX agent. References below are historical attribution, retained source text or asset names, not current routing or authority. Do not contact, delegate to, depend on, wait for approval from, or restore Allie. No role or approval transfers automatically. Existing work, provenance and asset protections remain in force.
+
+## 17 November 2026 — OpenCode hierarchy and agent-file maintenance
+
+Cam confirmed that Matrix is the lead agent above the other MATRIX agents
+and that Matriarch maintains their Markdown files for OpenCode. The current
+hierarchy is **Cam → Matrix → specialist agents**. Cam remains final authority
+and may work directly with any specialist.
+
+Reconciled the owning hierarchy and maintenance sources; changed the workspace
+default from `matriarch` to `matrix`; added profiles for Matrix and the nine
+other specialists alongside the existing Matriarch profile. The profiles are
+selectable primary agents that load live sources, not new agent identities or
+background workers. Updated stale current host/reporting guidance and retired
+Builder routing found in the reviewed specialist entry files.
+
+### Changed paths
+
+All paths below are relative to `C:/Users/cam2t/Documents/MATRIX`.
+
+Workspace authority, routing and configuration:
+
+- `AGENTS.md`
+- `MATRIX.md`
+- `MATRIX_IDENTITY.md`
+- `MATRIX_ROLE.md`
+- `MATRIX_MEMORY.md`
+- `MATRIX_CAPABILITIES.md`
+- `START_HERE.md`
+- `MATRIX_STATUS.md`
+- `opencode.jsonc`
+
+Matriarch's role and continuity:
+
+- `MATRIARCH/ROLE.md`
+- `MATRIARCH/STRUCTURE.md`
+- `MATRIARCH/MEMORY.md`
+- `MATRIARCH/INBOX.md`
+- `MATRIARCH/OUTPUT.md`
+
+Targeted specialist corrections:
+
+- `AUTHOR/AUTHOR.md`
+- `BUTLER/BUTLER.md`
+- `EXECUTIONER/EXECUTIONER.md`
+- `LIBRARIAN/LIBRARIAN.md`
+- `MULCIBER/MULCIBER.md`
+- `MULCIBER/README.md`
+
+OpenCode entry profiles:
+
+- `.opencode/agents/matrix.md`
+- `.opencode/agents/matriarch.md`
+- `.opencode/agents/architect.md`
+- `.opencode/agents/author.md`
+- `.opencode/agents/bezalel.md`
+- `.opencode/agents/butler.md`
+- `.opencode/agents/executioner.md`
+- `.opencode/agents/librarian.md`
+- `.opencode/agents/mulciber.md`
+- `.opencode/agents/nexus.md`
+- `.opencode/agents/tutor.md`
+
+### Verification
+
+- Compared the profile roster with the root Matrix sources and ten existing
+  specialist folders: eleven matching profiles.
+- Checked native profile frontmatter and source references: all primary;
+  64 references resolve to 49 existing files. Profiles contain no pinned
+  model or runtime-permission overrides.
+- Queried the live OpenCode `/api/agent` endpoint with the MATRIX location:
+  all eleven profiles were registered as primary with live-source loaders.
+- Queried `/api/config` at that location: the default is `matrix`, with no
+  remaining `matriarch` default in the returned configuration.
+- Queried this session: `ses_e17779747ffeIjAvxuarX3r1d1` remains `matriarch`
+  in `C:/Users/cam2t/Documents/MATRIX`.
+- Reviewed the source diff and ran `git diff --check`: passed.
+
+These checks establish configuration, registration, source availability and
+the recorded hierarchy. They are not fresh-session behavioural tests,
+independent agent acceptance tests or proof of all specialist capabilities.
+No project build, corpus-wide historical audit or runtime delegation test
+was part of this maintenance pass. Previous deployment and task records
+remain historical. The next task comes from Cam.
+
+## 17 November 2026 — project READMEs and exact INDEX.md check
+
+Cam requested that the READMEs reflect the present folder layout under
+`C:/Users/cam2t/Documents/MATRIX/PROJECTS`, then asked for all `index.md`
+files there to be deleted.
+
+The metadata survey found eight project folders. Added a project-wide map
+and the six missing project-root READMEs; updated ThunderCut, the Builder's
+Guide package README and four Luxury Lips source READMEs. Corrected the
+capability map's missing INDEX.md pointers and no-longer-present project paths.
+Package, backup and checkpoint documents remain historical records; the new
+root READMEs call out stale packaged navigation where relevant.
+
+### Exact changed paths
+
+Relative to `C:/Users/cam2t/Documents/MATRIX`:
+
+**Added**
+
+- `PROJECTS/README.md`
+- `PROJECTS/Amy/README.md`
+- `PROJECTS/CHELSEA_FASHION_CANON/README.md`
+- `PROJECTS/LUXURY_LIPS/README.md`
+- `PROJECTS/SCATTERED_BRAIN_SLOTS/README.md`
+- `PROJECTS/SCATTERED_CAT/README.md`
+- `PROJECTS/SCATTERED_RAT/README.md`
+
+**Updated**
+
+- `PROJECTS/THUNDERCUT/README.md`
+- `PROJECTS/WORKING_WITH_CAM/README.md`
+- `PROJECTS/LUXURY_LIPS/demo-v01/README.md`
+- `PROJECTS/LUXURY_LIPS/demo-v02/README.md`
+- `PROJECTS/LUXURY_LIPS/demo-v03/README.md`
+- `PROJECTS/LUXURY_LIPS/demo-v04/README.md`
+- `MATRIX_CAPABILITIES.md`
+- `MATRIARCH/INBOX.md`
+- `MATRIARCH/OUTPUT.md`
+
+### Deletion outcome
+
+No files named exactly `index.md` (case-insensitive) were present in the
+inspected project-owned tree, before or after this pass. No delete command
+was run. `CHELSEA_FASHION_CANON/INDEX.md` and `LUXURY_LIPS/INDEX.md` were
+already absent and marked deleted by their repositories at the initial check.
+Their deletion is not claimed as work performed here.
+
+Twenty managed directories (`.git`, dependency/cache directories) and one
+dependency link were not traversed. The result does not claim that third-party
+or managed internals contain no index files. Filenames such as
+`AMY_SIGNATURE_OUTFIT_INDEX.md` are not the requested exact `index.md` name.
+
+### Checks, findings and limits
+
+- Thirteen new/updated READMEs checked; all 95 local Markdown links resolve.
+- Eight top-level project folders match the README map.
+- Root game READMEs match the actual package metadata: Brain 1.1.0, Cat
+  1.0.11-review.3, Rat 1.1.0 and ThunderCut source 1.1.6.
+- Before/after metadata comparison found exactly seven added and six changed
+  files within the inspected project tree, all intended READMEs, with no
+  removed files. All 85 observed `index.html` files remain. This is not a
+  full byte-hash audit.
+- Scoped Git whitespace checks passed. ThunderCut's source repository
+  remained clean. Existing unrelated workspace and repository changes were
+  retained, including the pre-existing INDEX.md deletions.
+- Luxury Lips `demo-v02`, `demo-v03` and `demo-v04` packaging scripts require
+  the missing `SCATTERED_RAT/game-v01/rv4` runtime. The READMEs now identify
+  this blocker instead of presenting those recipes as ready to run.
+- No gameplay, packaging, installation, remote-link or asset-content audit
+  was performed. No replacement runtime, project relocation or new acceptance
+  was inferred from this documentation task.
+
+### Recovery and evidence
+
+Before editing, copied and SHA-256-checked the six existing READMEs being
+changed plus the current capability map at:
+
+`C:/Users/cam2t/AppData/Local/Temp/opencode/matriarch-project-readmes-20261117-before/`
+
+Temporary local evidence:
+
+- `C:/Users/cam2t/AppData/Local/Temp/opencode/matriarch-project-readmes-20261117-shallow.jsonl`
+- `C:/Users/cam2t/AppData/Local/Temp/opencode/matriarch-project-readmes-20261117-full.jsonl`
+- `C:/Users/cam2t/AppData/Local/Temp/opencode/matriarch-project-readmes-20261117-after.jsonl`
+- `C:/Users/cam2t/AppData/Local/Temp/opencode/matriarch-project-readmes-20261117-verify.py`
+- `C:/Users/cam2t/AppData/Local/Temp/opencode/matriarch-project-readmes-20261117-verification.json`
+
+The temporary evidence is a task checkpoint, not a new project authority.

@@ -12,6 +12,112 @@ Keep proposal, approved design, prototype, simulation result, certified mathemat
 
 ## COMPLETED OUTPUTS
 
+## LOST PACK — DESIGN v0.4: NAMING, FRAME PRESETS, PACKAGING — 2026-11-21
+
+- **TASK / AUTHORITY:** Cam canonically renamed the app **Lost Pack** (files
+  `Lost_Pack`) and added: image centring with eight adjustable frame presets;
+  carbon-black and AMOLED-black accents/trim; very dark brown lettering; the
+  licensed `lost-eye.ico` for the app and one-time installer; an embedded
+  right-click uninstaller with no icon; a single self-contained EXE with no
+  third-party runtime or separate Microsoft app; and a no-AI dependency that
+  still defends from AI. He also asked for the builder pass count, codemem
+  status, CLI route, model/MCPs and machine access.
+- **DESIGN:** MarkD.md v0.4 records a table-driven preset design (one constant
+  table, one fit/apply function, one ratio-lock branch; no theme engine),
+  contain-fit centring with transparent click-blocking padding, pixel presets
+  scaled to the work area without resampling the source, and exact `370:610`.
+  Packaging uses a portable-first `Lost_Pack.exe` (Desktop or any folder), a
+  one-time per-user setup wizard with the supplied icon, a scoped classic
+  right-click uninstall verb (normally under Windows 11
+  **Show more options**), and `--uninstall` embedded in the same EXE. The
+  first-level menu remains an optional `IExplorerCommand`/package-identity step.
+  Runtime is Windows system APIs plus installed drivers only; no Photos, Media
+  Player, WebView2, .NET, Python, FFmpeg or external player. The AI posture is
+  local-only operation plus hostile-media hardening, explicitly not a promise
+  to stop external screen capture.
+- **ESTIMATE:** ten implementation passes for the defined product plus up to two
+  correction passes. Listening enhancement and video export are separate
+  extension passes because their outcomes are still undefined. One builder can
+  work in the OpenCode CLI; the Markdown files are the durable handoff.
+- **FILES CHANGED:** Lost_Soul `Mark.Md`, `MarkD.md` (v0.4), `AGENTS.md`,
+  `PRODUCT.md`; this output record and `ARCHITECT/INBOX.md`.
+- **VERIFICATION:** icon inspected read-only with Pillow — valid ICO, seven
+  frames 16–256, RGBA alpha, transparent margins, yellow duck/orange bill, no
+  edge contact, SHA-256 `842274938047266DD0758F79BD1CB011FAC719AB55CC415B3C7EC845AC03E331`;
+  original preserved. Document checks cover exact preset labels, naming,
+  packaging, palette, AI limits and the 10-pass estimate. The earlier
+  transparency/input approach and Lost_Eye source/hash baseline remain
+  documented; no runtime claim is made.
+- **LIMITS:** no application code, EXE, installer, shortcut, registry verb,
+  uninstaller test, media processing or memory-tool writes. Runtime acceptance
+  checks remain PENDING. The right-click `AppliesTo` query and console-host
+  behavior still need machine proof. Audio/export outcomes remain open.
+- **NEXT:** review MarkD.md v0.4 and the three open decisions (D7 right-click
+  placement, D8 AI-defence meaning, D9 one versus several previews), then
+  authorise the native transparency/input proof.
+
+## LOST_SOUL — PALETTE CORRECTION AND LOST_EYE REUSE REVIEW — 2026-11-20
+
+- **TASK / AUTHORITY:** Cam endorsed the command-centre layout/functional
+  route, specified coral/medium sunset orange/white/glossy hot-pink red, and
+  asked whether his Lost_Eye 0.3.4 app could provide video loading.
+- **FINDING:** located the exact candidate and EXE under
+  `C:\Users\cam2t\...Local_Repositories\Lost_Eye-compact-ui-candidate`.
+  File/product version is 0.3.4; EXE SHA-256 matches its build record and
+  all eight recorded source/build inputs match current files. Exact paths,
+  hashes and code evidence are owned by `PROJECTS/Lost_Soul/MarkD.md`.
+- **DESIGN:** source-level reuse of the native C++/D3D11/Media Foundation
+  playback core through a small adapter is feasible in principle. Lost_Soul
+  must supply its composition renderer and terminal transport interface;
+  the current EXE exposes file handoff, and its renderer is opaque.
+  Volume/mute does not fulfill listening enhancement; no export pipeline was
+  found. Those outcomes remain to define.
+- **FILES CHANGED:** Lost_Soul `Mark.Md`, `MarkD.md` (v0.2), `AGENTS.md`,
+  `PRODUCT.md`, plus this output record and the current Architect inbox.
+- **VERIFICATION / LIMITS:** source/read-only build-hash inspection and
+  document consistency checks. Historical playback reports were not treated
+  as new runtime evidence. No Lost_Eye edit, launch, installation or rebuild;
+  no Lost_Soul application code or memory-tool writes. The source worktree's
+  Git pointer was unavailable; filesystem/build-record evidence was retained.
+- **NEXT:** review the updated adapter plan; start implementation with the
+  existing native alpha/input/topmost proof, followed by the image and video
+  slices. Exact rendered palette/gloss and all runtime checks remain pending.
+
+## LOST_SOUL — FIRST DESIGN DELIVERY — 2026-11-20
+
+- **TASK / APPROVED SCOPE:** Cam requested a design and bounded implementation
+  plan for a local Windows media viewer before building. Cam explicitly named
+  the new project folder `PROJECTS/Lost_Soul`.
+- **CONFIRMED ANSWERS:** literal terminal; image-only viewing opacity;
+  audio means listening enhancement; video optimization means playback and
+  exported files; codemem retrieval without new records.
+- **ARTIFACTS:** `PROJECTS/Lost_Soul/Mark.Md` (brief, decisions, proposed parable);
+  `MarkD.md` (layout, interaction, native architecture, staged plan and
+  acceptance checks); `AGENTS.md` (practical guidance and retention rule);
+  `PRODUCT.md` (small tooling/source index). The project map and this task's
+  inbox/output entries were updated.
+- **DESIGN:** paired real terminal and native transparent preview; opaque
+  control surfaces keep white/black choices outside the transparent image
+  plane. Proposed non-layered DirectComposition HWND separates visual alpha
+  from input coverage. WIC source-to-crop PNG export preserves originals.
+- **EVIDENCE:** live Architect sources, applicable instructions and Builder's
+  Guide Edition 01 read. Named OpenCode session
+  `ses_e0d1dfe29ffeGiA4XkqL3ZkH6X` and codemem #11 actually retrieved; both
+  establish inspection-pending references only. Microsoft documentation
+  supports the proposed mechanism and identifies layered-window alpha hit-test
+  risk. No reference media was content-inspected or used to assert taste.
+- **VERIFICATION:** required text/headings, the seven requested core acceptance
+  areas, file presence and local document links checked. Design helper context
+  ran with the installed cached binary and no download. Runtime tests remain
+  pending; no code, executable, shortcut, media processing or memory-tool
+  writes were produced. Global memory configuration was not changed.
+- **RESULT / NEXT:** REVIEW PROPOSAL, awaiting Cam's review. Initial format
+  coverage, visual execution/parable and specific audio/video targets remain
+  open. After design/build authorisation, begin with the bounded native
+  transparency/input/topmost proof; do not infer release approval.
+
+## EARLIER OUTPUTS — RETAINED HISTORY
+
 None yet (initial historical placeholder; superseded by the dated records below).
 
 ## BUILDER CAPABILITY EXTENSION — 2026-09-21
@@ -651,3 +757,23 @@ Installer is unsigned. A fresh-PC install/upgrade/uninstall was not run; current
 ## 11 November 2026 — agent availability correction
 
 **Agent status correction — 11 November 2026:** Cam has deleted Allie; she is no longer an available MATRIX agent. References below are historical attribution, retained source text or asset names, not current routing or authority. Do not contact, delegate to, depend on, wait for approval from, or restore Allie. No role or approval transfers automatically. Existing work, provenance and asset protections remain in force.
+
+## psycho-launcher audit fixes - phases 1-4 - 2026-11-29
+
+**TASK.** Cam authorised the read-only audit findings on PROJECTS/psycho-launcher to be implemented through phase four. Audit itself was read-only; this entry records the build.
+
+**APPROVED SCOPE.** Cam's instruction: "go ahead and dont stop untill phase four is finished". Settled decisions carried in: ANTIGRAVITY stays the tab/platform name while the kit path is ANTCUT; AUTO-PSYCHO scripts stay in Documents\BACKUPS\opencode-app; no move of the kit or scripts; canon and archive remain read-only.
+
+**ACTIONS TAKEN.** Recovery checkpoint tagged pre-audit-fixes-2026-11-29 at 4bcdd41 (working tree was clean; the four "uncommitted" files named in the brief were already committed as 4bcdd41, one commit above 88bb88c). Fixed IPC argument casing, the stale SDK path, the wrong preview directory, canon/archive write containment, exit-time process cleanup, cross-SDK env bleed, concurrent preview/run, and the log buffer.
+
+**FILES OR SYSTEMS CHANGED.** src-tauri/src/lib.rs; src/main.ts; src/styles.css; src-tauri/tauri.conf.json; src-tauri/capabilities/default.json; src-tauri/Cargo.toml (+Cargo.lock); README.md. No other project or MATRIX files touched.
+
+**TESTS / VERIFICATION.** PASS: cargo check clean; cargo test 6/6 (including the live-kit test that proves the ANTCUT path, 14 fragments and reference index resolve); npm run build (tsc + vite) clean; cargo build --release succeeded; ANTCUT dry-run of the exact argv the Rust now emits, exit 0, typed model targets shown as gemini-4-hydrogen [text] and gemini-3.1-flash-lite-image [image], no API call. Not run: the GUI window, so CSP and assetProtocol scope are unexercised at runtime.
+
+**UNRESOLVED ISSUES.** Deployed exe at C:/Users/cam2t/Pictures/AUTO-PSYCHO/psycho-launcher.exe is still the 26 Nov build (4616704 bytes) and was deliberately not overwritten; the new release exe is 4489216 bytes at src-tauri/target/release. Changes are uncommitted. Left as accepted-by-Cam: duplicate identical copies of creative-studio.mjs and auto-director.mjs (BACKUPS and SOURCE), app_dir defaulting to the BACKUPS folder, panic = abort, the 60-image listing cap, and the unused @tauri-apps/plugin-opener npm package (Rust plugin, capability and init removed).
+
+**RESULT.** Completed with one specified verification gap (no GUI runtime check of CSP/asset scope). Technical completion only; Cam's acceptance and any deployment remain separate decisions.
+
+**Addendum - 2026-11-29.** Cam authorised both follow-ups. Committed as e403785 in PROJECTS/psycho-launcher (8 files; working tree clean). Deployed exe replaced: C:/Users/cam2t/Pictures/AUTO-PSYCHO/psycho-launcher.exe is now the 29 Nov build, 4489216 bytes, SHA256 5D4615EF...1FAC1D, verified identical to src-tauri/target/release and boot-tested in place (launched, alive after 8s, closed cleanly, no stray processes). The build artifact was copied, not moved, so target/release still holds it. Cam accepted the remaining list as-is. Not pushed to origin.
+
+**Correction - 2026-11-29.** The first deployment was wrong and the entry above overstated it. `cargo build --release` alone does not enable the `custom-protocol` feature, so `tauri-build` emitted `cfg(dev)` and the binary loaded `build.devUrl` (http://localhost:1420) instead of the bundled frontend. Cam saw "localhost refused to connect". The audit fixes in e403785 were unaffected; only the build method was wrong. Rebuilt with `npm run tauri -- build --no-bundle`, which enables the feature. Deployed copy is now 4491776 bytes, LastWrite 29 Nov 08:13, SHA256 FA0DAA22448DB7E8FCB5D0399520792AE7D8436141456B7AA45EE69EAE84F527, hash-identical to target/release. Verified production mode by listening on 127.0.0.1:1420 during launch: no connection attempt, app alive, closed cleanly, no stray processes. Treat `cargo build --release` as insufficient for this project; use the Tauri CLI.

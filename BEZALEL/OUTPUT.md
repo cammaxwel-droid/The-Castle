@@ -28,6 +28,19 @@ Preserve useful previous entries when adding new work. Never record passwords, A
 
 ## Output records
 
+### 2026-11-18 — Lost Mind Studio 6 updated in place
+
+- The stable desktop launcher now opens Studio 6. It keeps the native click-through canvas, old project compatibility and Review 5 PowerToys move repair. Added a Layers panel, reversible photo edits, arrangements, folder import, missing-photo relinking and save-before-discard. Ocean accents stay on the controls. Cam's supplied icon and the Lost Eye-style personal-source licence are in the project.
+- Verification: 107 automated checks passed, plus a launcher test from a clean 24-file copy. The full original tree (71 files) is backed up and byte-verified. [Run report, backup and cleanup targets](../EXECUTIONER/RUNS/2026-11-18_lost-mind-studio6/REPORT.md). Physical PowerToys input and Cam's visual review remain untested. Cleanup awaits Cam's decision.
+
+### 2026-11-17 — Perchance attachment CLI delivered (Bezalel's reply recorded)
+
+- Cam's request: build a CLI for this session to attach to perchance.org's free image generator, create "insanely realistic" visuals from prompts the agent decides, and edit/refine them. Builder's Guide Edition 01 applied: kept the build small and CLI-first, preserved QWEN's existing in-progress imagegen files and all unrelated work, kept one editing owner, and used patient bounded checks.
+- Delivered at `C:\Users\cam2t\Documents\QWEN\03_IMAGE_GENERATION\perchance-cli\`: `perchance_cli.py` (suggest, themes, attach, generate, refine, rate, history), `prompts.py` (eight themed seed sets with optical/sensor realism language and add/remove/replace edits), `README.md`, and `tests/test_perchance_cli.py`. Standard library only; no dependency install, no stored credentials, no browser automation.
+- Design: a Perchance `userKey` from an already-open browser session is the attachment point (env var or flag, never written to manifests). The CLI uses the documented internal API contract (ad code -> generate -> poll -> data-URL/proxy download), writes image plus JSON manifest under `out/`, and `refine` keeps parent links and edit lists so results can be developed iteratively.
+- Checks: 15 unittest checks passed offline with a fake transport covering request fields, queue polling, both download forms, manifest/key hygiene, refine parent links, rating, and CLI dry runs. `--version`, `suggest --json` and `attach --check` smoke checks passed.
+- Live boundary reported honestly: with the CLI's browser User-Agent, the generator page and ad-code endpoint returned HTTP 200 with a valid 64-hex ad code; `verifyUser` with that code returned `{"status":"failed_verification","reason":"token_required"}` (Turnstile), and the Official Image API v1 returned an HTML page to plain HTTP. No live image generated, no retries or method switches, no install, no spend, no publication, no commit, no other-agent contact. Await Cam's review and a fresh browser session key for live use.
+
 ### 2026-11-17 — MedKit console/navigation repair candidate
 
 - Received the Architect handoff; Bezalel became the sole editing owner for the bounded repair. Builder's Guide Edition 01 applied. Original MedKit 0.3.3, PATH.md, Toolkit and persistent Windows settings preserved.

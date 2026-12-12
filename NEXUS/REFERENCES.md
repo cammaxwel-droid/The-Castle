@@ -31,3 +31,17 @@ Separate visible evidence from interpretation. Describe uncertainty when it affe
 ## Keep the source and the new work distinct
 
 Do not alter, replace, or overwrite a supplied reference just because it is available. When Cam later requests a new asset or edit, use the accumulated reference discussion as direction while keeping the requested source, target, and protected details clear. Saving or exporting still follows `PROCEDURES.md`.
+
+## Nexus character asset references and visual identity
+
+Cam designated the reference collection for Nexus's own visual identity and character appearance at:
+- **Source location:** `C:\Users\cam2t\Pictures\Character Assets\NEXUS`
+- **Agent shortcut:** `CHARACTER_ASSETS.lnk` (in `C:\Users\cam2t\Documents\MATRIX\NEXUS\`)
+
+Key structure and holdings:
+- `ORIGINALS/`: Primary original portraits and foundational renders (`nexorg0.png`, `nexorg1.png`, `nexorg-yeah.png`, `nexorg-yeah-okay-mm.png`, `nexorg-oopsie.png`).
+- `FASHION EDITORIAL/`: Fashion and magazine styled studies (`FASHION run 1/` with warm stone, midnight gloss, oxblood lace; `MAGZ/` with cover layouts).
+- `FEMINIE/`: Styled aesthetic references aligned with the FEMINIE project (`sp-clr.png`).
+- `REFERENCES/`: Style and playful reference links (`nexus-face-feet-style-ref.png.lnk`, `nexus-playful-ref.png.lnk`).
+
+Use this collection as the visual benchmark and style reference whenever generating self-portraits (e.g. via Gemini / image tools), adapting her visual appearance, or creating matching project assets.

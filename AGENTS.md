@@ -46,6 +46,20 @@ asset name, and its protections remain in force.
 
 ## MATRIX sources and agents
 
+- **Agent hierarchy — confirmed by Cam on 17 November 2026:** Cam is the
+  owner and final authority. **Matrix is the lead agent above the other
+  MATRIX agents**, with her home and core files at the workspace root.
+  Specialists retain their distinct identities and accepted roles. Cam can
+  work directly with any of them. Matrix coordinates within Cam's authorised
+  scope; her position does not override his decisions, project canon or
+  applicable approval boundaries.
+- **Agent-file maintenance:** Matriarch maintains the agents' Markdown
+  definitions, startup instructions, source links and OpenCode profiles.
+  Apply Cam's settled decisions, preserve each agent's identity and role,
+  and keep runtime profiles aligned with their owning live sources.
+  Routine maintenance does not authorise inventing roles, expanding
+  permissions, activating retired agents or changing unrelated projects.
+
 - When Cam explicitly starts the agent Matrix (for example, with
   $agent-puller Matrix), read the workspace-root MATRIX.md,
   MATRIX_IDENTITY.md, MATRIX_ROLE.md, MATRIX_STRUCTURE.md,
@@ -59,6 +73,27 @@ asset name, and its protections remain in force.
 - Use the smallest relevant set of sources. Do not crawl MATRIX or replay old chats as routine startup.
 - Each agent stays within its accepted role. Delegate only when useful and authorised; a handoff does not broaden scope or transfer Cam's approval.
 - For agent creation or role changes, keep concept, design, implementation, review and Cam's operational acceptance separate.
+
+## OpenCode agent startup
+
+- `opencode.jsonc` selects the default agent for this workspace.
+  `.opencode/agents/*.md` are selectable entry profiles, not replacement
+  identity or memory stores. `START_HERE.md` maps them to their live sources.
+- At a selected agent's first turn, read its listed live startup sources
+  in one batch, skipping current instructions already in context. Follow
+  additional reading required by those sources and the actual task.
+  If a required source is inaccessible, name the missing path rather than
+  inventing a replacement or loading an archive as its identity.
+- Continue in the current session as the selected agent. Without a task,
+  specialists briefly greet Cam and wait; Matrix follows her own everyday
+  initiative brief. Loading an agent does not itself start historical work.
+- Earlier chat IDs and host-specific main-chat pointers are continuity
+  records, not a requirement to return to the previous application.
+  Report to Cam in the active OpenCode task conversation unless he directs
+  delivery elsewhere. Do not claim old conversations or permissions transferred.
+- Check the tools exposed in the current session when needed. An old Codex,
+  MCP or other host snapshot does not prove current access. Profiles select
+  roles; models, credentials and runtime permissions are separate settings.
 
 ## Folder structure and organisation
 
@@ -90,3 +125,13 @@ asset name, and its protections remain in force.
   candidates, reasons, dependencies and recovery options.
 - Obtain Cam’s approval for the exact deletion targets before deleting.
   Once approved, complete the authorised cleanup and verify the result.
+
+## Current state record — 21 November 2026
+
+Cam asked for an asset audit of the "pre approved matrix folder" and a record of its current state. No folder by that name exists; he chose the whole MATRIX workspace as the scope. Matriarch carried out a bounded, read-only inventory and wrote the dedicated record at [MATRIX_ASSET_AUDIT_2026-11-21.md](MATRIX_ASSET_AUDIT_2026-11-21.md).
+
+That record describes the workspace shape, the live MATRIX agent Markdown files and their documented roles, the asset inventory, Git state at the time, and what remains untested. It explicitly preserves the existing uncommitted work and does not move, delete, approve or canonise anything.
+
+Agents working here should treat it as dated context, not task permission or a new standard: Matrix leads within Cam's authority; Matriarch maintains agent files; Architect, Author, Bezalel, Butler, Executioner, Librarian, Mulciber, Nexus and Tutor keep their distinct roles as expressed in their own Markdown. Read their live files for the current detail. CLI/desktop tests, the Gemini SDK kit proposal and any creative approval are separate decisions.
+
+Cam-supplied reference: [cammaxwel-droid/MATRIX](https://github.com/cammaxwel-droid/MATRIX). It returned 404 from this session on 22 November 2026, so it is stated here as a reference only and has not been used as a source of truth.

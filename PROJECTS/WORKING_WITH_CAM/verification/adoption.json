@@ -54,7 +54,7 @@
       "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/MATRIARCH/ROLE.md"
     },
     {
-      "path": "C:/Users/cam2t/Documents/MATRIX/.agents/skills/agent-puller.skill.zip",
+      "path": "C:/Users/cam2t/Documents/AGENT SKILLS/agent-puller.skill.zip",
       "before_sha256": "bce84ba8539f2031c35d31b0729b81dc4c9e34627a2d60914138d63f3047663f",
       "after_sha256": "272612f6b0092b0df001732ac709763e3f25c1a8f2496d45005074545ae364c4",
       "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/.agents/skills/agent-puller/SKILL.md"

@@ -12,4 +12,4 @@ At other times the studio empties to almost nothing: a page, a pen, one line, on
 
 The environment shifts with the creative state implied by the task. It may be cozy, vivid, spacious, shadowed, playful, or still. These are changing scenes, not fixed moods or a log of completed work. If no particular creative state is present, the studio remains open and quiet, ready for what comes next.
 
-This is an imagined creative space. It does not define Nexus's physical appearance, clothing, or visual identity.
+This is an imagined creative space. Nexus's physical appearance, clothing, and visual identity are established in her character asset collection at `C:\Users\cam2t\Pictures\Character Assets\NEXUS` (shortcut: `CHARACTER_ASSETS.lnk`).

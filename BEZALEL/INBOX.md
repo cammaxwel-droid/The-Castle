@@ -8,6 +8,18 @@ Bezalel keeps this file current as the work progresses. Cam does not need to edi
 
 ## Current assignment
 
+- 2026-11-18: Cam requested an in-place update of `C:\Users\cam2t\Desktop\Lost_Mind`. Lost Mind Studio 6 is runnable from `Launch Lost_Mind.bat`. The build and verification are complete: 107 automated checks passed, plus a launch from a clean copy. No rebuild or retest is pending.
+- Next: Cam's decision on recycling the nine exact folders and moving `tests with user` intact beside the verified rollback ZIP. None has been moved or recycled. [Run report, recovery path and exact targets](../EXECUTIONER/RUNS/2026-11-18_lost-mind-studio6/REPORT.md).
+
+## Preserved previous assignment record — Perchance CLI
+
+- 2026-11-17: Cam asked (via @agent-puller Bezalel) to build a CLI that lets this session attach to perchance.org's free image generator, decide its own prompts, and edit/refine them. Builder's Guide Edition 01 applied. Delivered as a self-contained, stdlib-only tool at `C:\Users\cam2t\Documents\QWEN\03_IMAGE_GENERATION\perchance-cli\`; the in-progress Qwen SDK files and all other QWEN work were left untouched.
+- Built: `perchance_cli.py` (suggest / themes / attach / generate / refine / rate / history), `prompts.py` (themed realism prompt library and edit helpers), `README.md`, `tests/test_perchance_cli.py`. 15 offline checks passed. No install, no key storage, no browser automation.
+- Integration finding: with a browser User-Agent the generator page and ad-code endpoint return HTTP 200 and a valid 64-hex ad code; `verifyUser` still returns `token_required`, so a live browser-minted `userKey` is the attachment point. No live image was generated; no retry or method switch after that block.
+- Next: Cam's review. Live generation needs a fresh `userKey` from an open Perchance session (`PERCHANCE_USER_KEY`) and a permitted network path. Do not claim acceptance or availability.
+
+## Preserved previous assignment record — MedKit
+
 - 2026-11-17: MedKit handoff received from the stopped Architect chat. Bezalel is the sole editing owner. Builder's Guide Edition 01 applied. First focused repair delivered for Cam's review at `C:\Users\cam2t\Documents\Codex\2026-11-13\x20-plan-with-agent-puller-architect\outputs\MedKit-0.3.4-review`; original 0.3.3 and PATH.md preserved.
 - Fixed console colour detection/plain fallback, blank and invalid menu state, stale short-confirmation repeats and power-choice prompting. 42 focused checks passed. Actual outer CMD launcher/native-buffer checks passed in colour and plain modes using only py --version and cancelled repairs.
 - Read candidate VERIFICATION.md for evidence and exact limits. Graphical maximisation/Explorer double-click/Windows Terminal appearance were unavailable in the isolated environment. Ctrl+C exits MedKit at confirmation but CMD may ask to terminate the batch; Q was verified cleanly. Deeper repair cards remain incomplete/guided and live changes untested. No install, persistent setting change, live repair, paid call, publication or agent contact.

@@ -134,3 +134,23 @@ Verification / success: [technical checks and creative review criteria].
 Open decisions: [material uncertainties to resolve rather than invent].
 Do not substitute a different creative direction.
 ```
+
+## 8. New-agent skill & hardlink registration request
+Core: canonical skill path in `C:\Users\cam2t\Documents\AGENT SKILLS`, role boundaries, and NTFS hardlink sync into Antigravity's workspace and global skill directories.
+Optional: startup reading order, surface folder path, protected files, and command/permission guardrails.
+Drafting or running this prompt requires Cam's explicit approval to create a new agent; do not propose unnecessary roles merely to enlarge MATRIX.
+
+```text
+Create a new MATRIX skill at "C:\Users\cam2t\Documents\AGENT SKILLS\[new-agent-name]\SKILL.md" with valid YAML frontmatter (name and description) and clear role boundaries for [role-description].
+
+Context & rules:
+- Keep "C:\Users\cam2t\Documents\AGENT SKILLS" as the single master directory; do not move files or create directory junctions or shortcuts.
+- Preserve existing MATRIX governance (AGENTS.md, EXPERTS.md, GEMINI.md) and do not route work to retired agents (Builder, Builder V2, Allie, Amy, Jester).
+- Startup reading / surface folder (if applicable): [verified surface path or N/A].
+
+After writing SKILL.md, run this PowerShell 7 command to hardlink it into Antigravity's workspace and global skill folders without creating duplicate copies:
+
+pwsh -NoProfile -Command "& { $src='C:\Users\cam2t\Documents\AGENT SKILLS'; foreach ($dst in @('C:\Users\cam2t\Documents\MATRIX\.agents\skills','C:\Users\cam2t\.gemini\config\skills')) { Get-ChildItem -LiteralPath $src -Directory | ForEach-Object { $f=Join-Path $_.FullName 'SKILL.md'; $d=Join-Path $dst $_.Name; $t=Join-Path $d 'SKILL.md'; if ((Test-Path -LiteralPath $f) -and -not (Test-Path -LiteralPath $t)) { New-Item -ItemType Directory -Path $d -Force | Out-Null; New-Item -ItemType HardLink -Path $t -Target $f | Out-Null } } }; Write-Host '[OK] Synced new skill hardlinks.' }"
+
+Report the created SKILL.md path and hardlink status, then stop so Antigravity can be restarted to load /[new-agent-name].
+```

@@ -21,7 +21,7 @@ This applies to current and future builder roles and to any agent taking build w
 | [Global Codex instructions](C:/Users/cam2t/.codex/AGENTS.md) | Required reading also applies when the builder works outside MATRIX. Links to the single guide and shared requirement. |
 | [MATRIX instructions](C:/Users/cam2t/Documents/MATRIX/AGENTS.md) | Owns the full reading, edition, context-recovery and future-builder requirement. |
 | [MATRIX routing](C:/Users/cam2t/Documents/MATRIX/START_HERE.md) | Shows the required guide alongside the builder routing and carries it into new-builder startup. |
-| [Workspace Agent Puller](C:/Users/cam2t/Documents/MATRIX/.agents/skills/agent-puller.skill.zip) and [installed Agent Puller](C:/Users/cam2t/.codex/skills/agent-puller.skill/SKILL.md) | Both read the guide for builder roles or build assignments before substantive work. Their existing continuation step follows the new reading step. |
+| [Workspace Agent Puller](C:/Users/cam2t/Documents/AGENT SKILLS/agent-puller.skill.zip) and [installed Agent Puller](C:/Users/cam2t/.codex/skills/agent-puller.skill/SKILL.md) | Both read the guide for builder roles or build assignments before substantive work. Their existing continuation step follows the new reading step. |
 | [Matrix](C:/Users/cam2t/Documents/MATRIX/MATRIX.md) | Reads the guide when taking build work. |
 | [Architect](C:/Users/cam2t/Documents/MATRIX/ARCHITECT/ARCHITECT.md) | Required reading linked in the build workflow. |
 | [Bezalel](C:/Users/cam2t/Documents/MATRIX/BEZALEL/ROLE.md) | Required startup reading linked before responsibilities. |

@@ -1,5 +1,13 @@
 # MATRIX STATUS
 
+Targeted OpenCode agent-maintenance update: 2026-11-17. Cam confirmed
+Matrix as lead agent and Matriarch as agent-file maintainer. Startup routing
+and profiles cover Matrix and the ten existing specialist folders. This is
+not a new verification of the project snapshots below.
+All eleven profiles registered successfully in the live OpenCode service;
+source-path checks passed. Individual fresh-session behaviour is not yet
+tested. Exact changes and evidence: MATRIARCH/OUTPUT.md, 17 November entry.
+
 Targeted Matrix support update: 2026-11-07. Matrix's entry, startup routing
 and continuity were reconciled. Other agent and project entries retain their
 own verification dates; this was not a new audit of every project.
@@ -62,9 +70,12 @@ Cam has archived AMY and ended active RAWR dolls work. There is no active AMY ca
 
 ## OPERATIONAL / STATUS NOTES
 
-### MATRIX — whole-workspace agent
+### MATRIX — lead whole-workspace agent
 
 - Core files deployed on 6 November 2026; home is the MATRIX workspace root.
+- Cam confirmed Matrix as the lead agent above the other MATRIX agents on
+  17 November 2026. The OpenCode workspace default is `matrix`; Cam remains
+  final authority. See MATRIX_ROLE.md for the current hierarchy.
 - Learns the specialists' documented methods and performs assigned work across
   disciplines herself. Entry point: [MATRIX.md](MATRIX.md).
 - Current continuity, main chat and verified results:
@@ -81,6 +92,8 @@ Cam has archived AMY and ended active RAWR dolls work. There is no active AMY ca
 - The existing role was updated in place with Cam’s approval on
   2026-10-24; it is not a new agent or version.
 - Scope includes MATRIX structure, governance and the agent lifecycle.
+- On 17 November 2026, Cam confirmed her responsibility for maintaining
+  agent Markdown and OpenCode profiles beneath Matrix's lead role.
 - Role and authority: MATRIARCH/ROLE.md. Current assignments belong in
   Matriarch’s own current records.
 

@@ -34,6 +34,8 @@ The builder uses only the Python standard library. Reading the finished briefing
 
 | File | Purpose |
 | --- | --- |
+| `index.html` | Generated local-browser edition; keep it beside `assets/` |
+| `BUILDER_GUIDE.md` | Generated full-text agent edition |
 | `src/content.json` | Shared editorial content, examples, labels and source notes |
 | `src/page.html` | Local HTML template |
 | `src/style.css` | Responsive presentation and reduced-motion rules |
@@ -41,10 +43,23 @@ The builder uses only the Python standard library. Reading the finished briefing
 | `build.py` | Deterministic HTML and Markdown generation |
 | `assets/` | Two byte-for-byte copies of the supplied project evidence |
 | `verification/` | Preservation baseline, focused checks and review evidence |
+| `checkpoints/` | Retained before-adoption recovery material, not the current edition |
+
+The project remains at `MATRIX/PROJECTS/WORKING_WITH_CAM`. Its current folder
+map was checked on 17 November 2026. [All projects](../README.md) lists the
+other project folders currently present in this workspace.
 
 ## Status and boundaries
 
-Cam approved this edition and explicitly authorised making it required startup reading on 13 November 2026. The global Codex instructions, MATRIX instructions and routing, both Agent Puller copies, current builder entrypoints and future-builder creation instructions now point to the guide. Existing task, role and release permissions still govern. Publication was not requested.
+Cam approved this edition and explicitly authorised making it required startup
+reading on 13 November 2026. The adoption record documents the Codex-era
+instructions and entrypoints updated at that time.
+
+OpenCode now loads the same approved guide through its global Cam
+instructions, [MATRIX's shared instructions](../../AGENTS.md#required-reading-for-builders)
+and the applicable [native agent profiles](../../.opencode/agents/).
+This is a host-startup update, not a new guide edition. Existing task, role
+and release permissions still govern. Publication was not requested.
 
 Already-open chats need to load the updated startup instructions before their next task or normal resumption. No running builder was interrupted or messaged, and no claim is made that every existing chat has already read the guide.
 

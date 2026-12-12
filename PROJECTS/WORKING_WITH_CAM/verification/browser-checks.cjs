@@ -50,7 +50,6 @@ function luminance(hex) {
     assert.equal(await page.locator('.nav-link').count(), 5);
     assert.equal(network.length, 0);
   });
-  await page.screenshot({ path: path.join(__dirname, 'desktop-overview.png'), fullPage: true });
   await check('All five navigation destinations, current states and heading focus', async () => {
     for (const section of content.sections) {
       await navigate(page, section.id);
@@ -85,16 +84,13 @@ function luminance(hex) {
     await page.locator('[data-expand="vision"]').click();
     assert.equal(await page.locator('#vision details[open]').count(), 0);
   });
-  await check('Both reference images decode with the correct dimensions', async () => {
+  await check('Both example texts render with no local image copies', async () => {
     for (const item of content.examples) {
-      const img = page.locator(`img[src="${item.image}"]`);
-      await img.scrollIntoViewIfNeeded();
-      const decoded = await img.evaluate(async element => { await element.decode(); return [element.naturalWidth, element.naturalHeight, getComputedStyle(element).objectFit]; });
-      assert.deepEqual(decoded, [item.width, item.height, 'contain']);
+      assert.ok(await page.locator('article.project-card').filter({ hasText: item.title }).count() >= 1);
     }
+    assert.equal(await page.locator('article.project-card img').count(), 0);
   });
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
-  await page.screenshot({ path: path.join(__dirname, 'desktop-vision.png'), fullPage: true });
   await check('Search is case-insensitive and opens folded detail', async () => {
     await page.locator('#open-search').click();
     await page.locator('#guide-search').fill('TRANSFORMATION');
@@ -243,10 +239,8 @@ function luminance(hex) {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.locator('.overview-link').click();
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
-  await page.screenshot({ path: path.join(__dirname, 'narrow-overview.png'), fullPage: true });
   await navigate(page, 'vision');
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
-  await page.screenshot({ path: path.join(__dirname, 'narrow-vision.png'), fullPage: true });
   await check('200% text enlargement at narrow width', async () => {
     await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
     try {
@@ -258,7 +252,6 @@ function luminance(hex) {
   await check('200% zoom-equivalent reflow (683 CSS pixels on a 1366px screen)', async () => {
     await page.setViewportSize({ width: 683, height: 384 });
     for (const section of content.sections) { await navigate(page, section.id); await noOverflow(page); }
-    await page.screenshot({ path: path.join(__dirname, 'zoom-equivalent.png') });
     return 'CSS viewport reflow verified; not a manual browser-chrome zoom operation.';
   });
   await check('Without JavaScript the complete five parts and brief remain readable', async () => {

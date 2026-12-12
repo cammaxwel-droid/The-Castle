@@ -32,12 +32,18 @@ def heading(block: dict, level: int = 3) -> str:
     return f'<h{level}>{esc(block["title"])}</h{level}>' if block.get("title") else ""
 
 
+def figure_html(item: dict) -> str:
+    if not item.get("image"):
+        return f'<p class="image-caption">{esc(item["caption"])}</p>'
+    return f'''<figure><a href="{esc(item['image'])}" target="_blank" rel="noopener" aria-label="Open original-size {esc(item['title'])} reference image"><img src="{esc(item['image'])}" width="{item['width']}" height="{item['height']}" loading="lazy" alt="{esc(item['alt'])}"><span class="image-link">View full image ↗</span></a><figcaption>{esc(item['caption'])}</figcaption></figure>'''
+
+
 def examples_html() -> str:
     cards = []
     for item in DATA["examples"]:
         cards.append(f'''<article class="project-card {esc(item['id'])}">
           <div class="project-heading"><span class="label">Project-specific</span><h4>{esc(item['title'])}</h4><p>{esc(item['role'])}</p></div>
-          <figure><a href="{esc(item['image'])}" target="_blank" rel="noopener" aria-label="Open original-size {esc(item['title'])} reference image"><img src="{esc(item['image'])}" width="{item['width']}" height="{item['height']}" loading="lazy" alt="{esc(item['alt'])}"><span class="image-link">View full image ↗</span></a><figcaption>{esc(item['caption'])}</figcaption></figure>
+          {figure_html(item)}
           <div class="project-copy"><p>{esc(item['body'])}</p><h5>What to take from it</h5><p>{esc(item['lesson'])}</p><h5>Keep with this project</h5><p>{esc(item['boundary'])}</p>{source_links(item['sources'])}</div>
         </article>''')
     return '<div class="project-grid">' + ''.join(cards) + '</div>'
@@ -142,7 +148,8 @@ def blocks_markdown(blocks: list[dict], level: int = 3) -> str:
         elif kind == "examples":
             out.append(block["intro"] + '\n')
             for item in DATA["examples"]:
-                out.extend([f'{"#" * min(level + 1, 6)} {item["title"]} — {item["role"]}\n', f'![{item["alt"]}]({item["image"]})\n', item["caption"] + '\n', item["body"] + '\n', '**What to take from it:** ' + item["lesson"] + '\n', '**Keep with this project:** ' + item["boundary"] + '\n', 'Sources: ' + ', '.join(f'[{SOURCES[key]["title"]}](#source-{key})' for key in item["sources"]) + '.\n'])
+                figure = f'![{item["alt"]}]({item["image"]})\n' if item.get("image") else ''
+                out.extend([f'{"#" * min(level + 1, 6)} {item["title"]} — {item["role"]}\n', figure, item["caption"] + '\n', item["body"] + '\n', '**What to take from it:** ' + item["lesson"] + '\n', '**Keep with this project:** ' + item["boundary"] + '\n', 'Sources: ' + ', '.join(f'[{SOURCES[key]["title"]}](#source-{key})' for key in item["sources"]) + '.\n'])
         elif kind == "checklist":
             out.append(block["note"] + '\n')
             out.extend(f'- [ ] **{item["title"]}** — {item["body"]}' for item in block["items"])

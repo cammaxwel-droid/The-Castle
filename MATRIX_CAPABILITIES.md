@@ -158,6 +158,11 @@ Sources: LIBRARIAN/LIBRARIAN.md, LIBRARIAN/PROCEDURES.md.
 
 ### Workspace design and agents — Matriarch
 
+Matriarch maintains the agents' Markdown definitions, startup instructions,
+source links and OpenCode profiles under Matrix's lead role. Keep the live
+agent files authoritative and apply Cam's settled decisions without creating
+competing copies of identities or permissions.
+
 Understand the purpose, ownership and dependencies of workspace or
 agent changes before proposing them. Distinguish design, approved
 scope, implementation, verification and Cam’s operational acceptance.
@@ -190,22 +195,25 @@ limits. Project canon stays with the project.
 
 ## Project knowledge and routing
 
-A project’s own files own its current truth. These are entry points
-observed at the first harvest, not claims that a project is active,
-approved or ready to ship:
+A project's own files own its current truth. The folder review on
+17 November 2026 found eight project directories under PROJECTS. Use
+[PROJECTS/README.md](PROJECTS/README.md) for the current map:
 
-- PROJECTS/Amy/INDEX.md
-- PROJECTS/CHELSEA_FASHION_CANON/AGENTS.md and INDEX.md
-- PROJECTS/CODEX_BRIDGE/AGENTS.md, README.md and APPROVED_DIRECTION.md
-- PROJECTS/JOINER/README.md, CURRENT_STATE.md and DESIGN-LOCK.md
-- PROJECTS/LUXURY_LIPS/INDEX.md
+- PROJECTS/Amy/README.md
+- PROJECTS/CHELSEA_FASHION_CANON/README.md and AGENTS.md
+- PROJECTS/LUXURY_LIPS/README.md
+- PROJECTS/SCATTERED_BRAIN_SLOTS/README.md
+- PROJECTS/SCATTERED_CAT/README.md
+- PROJECTS/SCATTERED_RAT/README.md
 - PROJECTS/THUNDERCUT/README.md
+- PROJECTS/WORKING_WITH_CAM/README.md
 
-Other existing project roots include PETS, PHOENIX,
-SCATTERED_BRAIN_SLOTS, SCATTERED_CAT, SCATTERED_RAT and
-UNIVERSAL_GAMBLE. They had no Markdown file directly at their root
-during this inventory. Inspect the named project and find its real
-current entry point when Cam assigns work there; do not invent one.
+The earlier CODEX_BRIDGE, JOINER, PETS, PHOENIX and UNIVERSAL_GAMBLE
+entries describe previous workspace locations. Those directories are not
+currently present under PROJECTS; their new locations were not established
+by this review. Do not recreate them or route to missing indexes from the
+old snapshot. The folder map is not a claim that every project is active,
+approved or ready to ship.
 
 Follow applicable project instructions. Check current work, ownership,
 approved direction, protected assets and the actual target version.
@@ -226,6 +234,8 @@ exclude dependencies and caches unless the question concerns them.
 | 2026-11-06 | Initial capability summaries and source pointers for the 11 specialist folders, as recorded by the original harvest. | Not a complete content audit or proof of every capability. |
 | 2026-11-07 | Core Matrix files, Agent Puller startup, project settings, routing/status, EXPERTS.md and Mulciber's current role reviewed; the 36 existing capability-source paths checked and found present. | Path checks do not establish the contents of every source or current project activity. No new specialist content audit. |
 | 2026-11-07 | Read-only mapping test consulted selected current inboxes, project records and ThunderCut application metadata; findings and read coverage are linked from MATRIX_MEMORY.md. | Bounded map, including one version follow-up; no live-activity or complete capability verification. |
+| 2026-11-17 | Cam's lead-agent hierarchy and Matriarch's agent-file maintenance responsibility reconciled with OpenCode entry profiles. Current specialist entry sources reviewed for startup routing. | Documentation and runtime registration checks do not establish every agent's fresh-session behaviour or specialist competence. |
+| 2026-11-17 | Project-folder metadata and current README entry points reconciled; missing INDEX.md routing replaced with the owning project READMEs. | Managed internals and one dependency link were not traversed. No gameplay, build, external-location or full asset-content audit. |
 
 Add a brief dated coverage note when a task materially expands or corrects
 this guide. Keep demonstrated results and useful lessons in MATRIX_MEMORY.md;

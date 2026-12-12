@@ -96,18 +96,12 @@ before_outputs = [sha(ROOT / file) for file in ('index.html', 'BUILDER_GUIDE.md'
 subprocess.run([sys.executable, str(ROOT / 'build.py')], cwd=ROOT, check=True, capture_output=True)
 check('Rebuild is deterministic', before_outputs == [sha(ROOT / file) for file in ('index.html', 'BUILDER_GUIDE.md')])
 
-check('Exactly two project images, each represented once', len(page.images) == 2)
+check('No local project image copies remain', len(page.images) == 0)
 source_map = {source['id']: source for source in DATA['sources']}
 asset_evidence = []
 for item in DATA['examples']:
-    path = ROOT / item['image']
-    source = Path(source_map[item['id'] + '-image']['path'])
-    binary = path.read_bytes()
-    dims = struct.unpack('>II', binary[16:24])
-    check(item['title'] + ': complete original image bytes retained', sha(path) == sha(source))
-    check(item['title'] + ': image dimensions recorded correctly', dims == (item['width'], item['height']), str(dims))
     check(item['title'] + ': complete caption and teaching text in both outputs', all(item[key] in rendered and item[key] in GUIDE for key in ('title', 'role', 'caption', 'body', 'lesson', 'boundary')))
-    asset_evidence.append({'image': item['image'], 'source': str(source), 'sha256': sha(path), 'width': dims[0], 'height': dims[1], 'bytes': len(binary)})
+    asset_evidence.append({'example': item['title'], 'image': None, 'note': 'Guide image copy removed on 26 November 2026 at Cam’s direction; original retained at its source path.'})
 
 for link in page.links:
     if not link.startswith(('#', 'file:', 'https:', 'http:')):

@@ -5,7 +5,12 @@ Use this file to find the right agent or source for the task.
 MATRIX_STATUS.md is a dated overview; check the relevant agent or
 project files for current details.
 
-## Matrix — the whole-workspace agent
+## Matrix — the lead whole-workspace agent
+
+**Cam → Matrix → the specialist agents.** Cam confirmed this agent hierarchy
+on 17 November 2026. He remains final authority and may address any agent
+directly. Matriarch maintains the agents' Markdown files and OpenCode profiles;
+she is not the workspace's top-level agent.
 
 Work directly with Matrix when you want one agent to combine the workspace's
 creative, design, building, review and organisation knowledge. She can learn
@@ -19,6 +24,37 @@ pointer are in [MATRIX_MEMORY.md](MATRIX_MEMORY.md).
 
 In your chosen AI app, start MATRIX by loading the six core files named in MATRIX.md, then give her the current request.
 Separate projects are optional working boundaries, not agent levels.
+
+## Using the agents in OpenCode
+
+Open `C:/Users/cam2t/Documents/MATRIX`. The workspace configuration selects
+`matrix` by default for a new session without an explicit agent selection.
+Choose a specialist profile when you want that agent directly. Changing the
+default does not change the agent selected in an existing conversation.
+
+| Profile | Existing agent | Owning entry source |
+| --- | --- | --- |
+| `matrix` | Lead whole-workspace agent | [MATRIX.md](MATRIX.md) |
+| `matriarch` | Governance, agent lifecycle and agent-file maintenance | [MATRIARCH/ROLE.md](MATRIARCH/ROLE.md) |
+| `architect` | Substantial design, prototypes and authorised implementation | [ARCHITECT/ARCHITECT.md](ARCHITECT/ARCHITECT.md) |
+| `author` | Prompts, briefs and instructions | [AUTHOR/AUTHOR.md](AUTHOR/AUTHOR.md) |
+| `bezalel` | Standalone builder | [BEZALEL/ROLE.md](BEZALEL/ROLE.md) |
+| `butler` | Filesystem organisation and approved housekeeping | [BUTLER/BUTLER.md](BUTLER/BUTLER.md) |
+| `executioner` | Testing, diagnosis, review and bounded repairs | [EXECUTIONER/EXECUTIONER.md](EXECUTIONER/EXECUTIONER.md) |
+| `librarian` | Source finding and retrieval; read-only by default | [LIBRARIAN/LIBRARIAN.md](LIBRARIAN/LIBRARIAN.md) |
+| `mulciber` | Practical planning, coding, repair and upkeep | [MULCIBER/MULCIBER.md](MULCIBER/MULCIBER.md) |
+| `nexus` | Creative visual, audio, video and mixed-media work | [NEXUS/NEXUS.md](NEXUS/NEXUS.md) |
+| `tutor` | Agent training and evaluation | [TUTOR/TUTOR.md](TUTOR/TUTOR.md) |
+
+These are primary, selectable profiles for existing agents, not newly created
+agents or a background workforce. Their files in `.opencode/agents/` point to
+the live sources and require the applicable builder reading.
+`@agent-puller AgentName — request` remains available for loading a named
+agent in the current session; the older `$agent-puller` form is also recognised.
+
+Current OpenCode task conversations are where agents report to Cam. Older
+main-chat pointers remain host-specific history. Models, tools and permissions
+belong to the current session; the Markdown files do not transfer them.
 
 ## Builders and Architect
 
@@ -313,11 +349,13 @@ Use Tutor for training and evaluating an existing agent within that agent's acce
 # MATRIARCH
 
 Use Matriarch for MATRIX-wide folder structure, organisation rules,
-agent creation and changes to how MATRIX itself works.
+agent creation, maintenance of agent Markdown and OpenCode profiles, and
+changes to how MATRIX itself works.
 
 She proposes and designs changes for Cam’s review and deploys only
 the scope he approves. She can coordinate bounded work when Cam
 assigns it; she does not hold standing command over other agents.
+Matrix is the lead agent above Matriarch and the other specialists.
 
 Start with MATRIARCH/ROLE.md and the relevant current Matriarch files.
 

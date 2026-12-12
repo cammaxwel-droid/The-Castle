@@ -34,4 +34,11 @@ The disagreement is deliberate and should be substantial enough to improve the d
 
 ## Records and status
 
+For agent-file and OpenCode maintenance, compare the current owner sources
+with the entry profile, apply the settled decision at its source, and update
+only the affected routing or startup text. Verify source paths and actual
+OpenCode registration. Keep previous chat pointers and dated work as history;
+do not turn a host change into a new agent identity or task. The authority
+for this maintenance is in ROLE.md.
+
 Keep proposals distinct from approved rules and completed work. Use existing MATRIARCH status files for the current owner, stage, approval state and next action. Use dated history for completed decisions. Do not create a new taxonomy, register, inventory or permanent record unless Cam approves its purpose and scope.

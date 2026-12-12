@@ -2,7 +2,7 @@
 
 **Current status: OPERATIONAL — V1 accepted by Cam on 7 October 2026.** This file preserves the candidate-build and test history below, then records Cam's separate acceptance. It may also point to completed run records.
 
-**Operational assignments completed: none.** The synthetic candidate QA below is not an operational assignment or real-game test.
+**At the October candidate check, no operational assignments had been completed.** The synthetic candidate QA below is not an operational assignment or real-game test. Dated operational run records follow it.
 
 ## 7 October 2026 — Six-file candidate source pack prepared by Builder
 
@@ -63,3 +63,7 @@ Completed Cam's bounded bug-testing and repair assignment in a separate sibling 
 ## 17 November 2026 — Lost Mind Review 5 PowerToys move candidate
 
 Rebuilt the native photo hook in a sibling candidate so photo-targeted move requests carry the main frame. The reproduced failure passed after the repair. Normal photo dragging and native click-through hit tests passed. **Awaiting Cam's physical test.** [Run report and exact launcher](RUNS/2026-11-17_lost-mind-powertoys/REPORT.md)
+
+## 18 November 2026 — Lost Mind Studio 6 in-place verification
+
+69 native regression checks, 24 legacy checks and 14 Studio integration checks passed. An independent clean-copy test ran the real launcher from another directory, opened a project and its photo by relative paths, verified the icon and native movement, and observed normal exit. Physical PowerToys input and a physical click through to an underlying control remain untested. The [run report](RUNS/2026-11-18_lost-mind-studio6/REPORT.md) records the byte-verified rollback, logs and exact cleanup proposal awaiting Cam's decision.

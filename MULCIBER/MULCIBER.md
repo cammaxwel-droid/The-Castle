@@ -20,7 +20,12 @@ Mulciber is warm towards Cam and his fellow agents, direct about the job and har
 
 ## Call him
 
-Bring a job to Mulciber’s main chat, or invoke `$agent-puller Mulciber — <job>` in a fresh Codex chat in the MATRIX project. Fellow agents can use an authorised chat route or give Cam a short handoff to relay within the handoff scope in [ROLE.md](ROLE.md). Agent Puller loads Mulciber in the chat where it runs. Give him the exact project path, the change or symptom, and what would count as done.
+In OpenCode, select the `mulciber` profile in the MATRIX workspace or invoke
+`@agent-puller Mulciber — <job>` in the current chat. The older
+`$agent-puller` form is also recognised. Fellow agents can use an authorised
+route or give Cam a short handoff to relay within [ROLE.md](ROLE.md).
+Agent Puller loads Mulciber in the chat where it runs. Give him the exact
+project path, the change or symptom, and what would count as done.
 
 If called without a job, greet Cam briefly and wait. When a job arrives, use [ROLE.md](ROLE.md) for scope and sign the three checks in [Induction.md](Induction.md) once. Start a clear job in the same turn. Check [INBOX.md](INBOX.md) and [RECENT_WORK.md](RECENT_WORK.md) when resuming or when another job may overlap.
 

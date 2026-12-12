@@ -12,6 +12,43 @@ This file records Architect's current task queue. Architect's identity and merge
 
 ## Current task
 
+### Lost Pack (project Lost_Soul) — design v0.4 / implementation review — 2026-11-21
+
+Cam requested a robust Desktop-accessible Windows media viewer and a plan
+before implementation. Review documents are prepared in
+`PROJECTS/Lost_Soul/Mark.Md` and `PROJECTS/Lost_Soul/MarkD.md`, with project
+`AGENTS.md` and a small `PRODUCT.md` tooling index. Cam confirmed the folder,
+literal terminal, image-only viewing opacity, listening-enhancement meaning,
+video playback/export optimization and retrieval-only codemem.
+
+**DIRECTION ENDORSED; DESIGN v0.4 UNDER REVIEW.** The product is canonically
+**Lost Pack**, with file/package stem **`Lost_Pack`**. Cam fixed image centring
+and eight frame presets (`16:9`, `9:16`, `1:1`, `4:3`, `3:4`,
+`2160px:1440px`, `2160px:2160px`, `370:610`), carbon/AMOLED accents and trim,
+very dark brown lettering, the licensed `lost-eye.ico` for the app/installer,
+an embedded right-click uninstaller with no icon, a single self-contained EXE
+with no third-party runtime or separate Microsoft app, and a no-AI dependency
+that still defends from AI. The palette keeps coral, medium sunset orange,
+white and dark glossy red `#D90429`.
+
+Cam nominated Lost_Eye 0.3.4 for video loading. The exact candidate under
+`C:\Users\cam2t\...Local_Repositories\Lost_Eye-compact-ui-candidate` was
+inspected: the named EXE and 8/8 current source/build inputs match its build
+record. MarkD.md v0.4 recommends a source-level adapter compiled into
+`Lost_Pack.exe`, while Lost Pack owns the transparent/input-blocking renderer.
+The icon was inspected read-only: seven frames, RGBA alpha, no edge clipping.
+
+Next implementation slice: native transparency/topmost/no-click-through proof,
+then the image/frame-preset slice, crop/save, compiled video adapter and
+packaging. Runtime checks remain pending; no application build, shortcut,
+installer, uninstaller registration or media processing ran.
+Listening-enhancement and video-export outcomes remain open. The earlier
+reference session and memory #11 establish inspection-pending locations,
+not verified taste. No memory-tool writes or global memory configuration
+changes were made.
+
+### Earlier integration checkpoint — retained
+
 **Completed documentation integration — 2026-10-19:** Cam directed integration of Builder's Markdown capabilities into the existing Architect and confirmed **both Builder V1 and Builder V2** as sources. The merged instructions are in `ARCHITECT.md` and `TOOLS.md`; continuity and MATRIX routing are updated and checked. The task is documentation integration, not a game/app/media build or revival of either Builder's old queue. See the dated `OUTPUT.md` record for verification and recovery paths.
 
 **Current build assignment:** None created by this integration. Continue only work Cam currently assigns. Architect can now directly complete authorised builds without a separate Builder agent. Builder V2 remains retired; the original Builder files are historical.
@@ -112,3 +149,11 @@ Cam approved 1.1.3-review.1 and explicitly requested full motion only, final cre
 PASS: typecheck, all 18 existing tests, 121 protected declarations, 36 non-presentation actions, final packaged renderer under both motion preferences, exact diagnostic debit/settlement, actual packaged EXE smoke, canonical native icon checks and full installer/renderer integrity. No maths, RNG, payout, feature, artwork, sound or personal-save changes. Other games untouched. Evidence: PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/RELEASE.md. Source branch: release/full-motion-1.1.3.
 
 Installer is unsigned. A fresh-PC install/upgrade/uninstall was not run; current desktop installations and shortcuts were not replaced. Existing installed game, original checkpoint and the immediately approved review package are retained. GitHub upload did not occur; the preceding repository-access blocker has not been resolved. The requested local installer is complete; no further game design changes are authorized by this completion.
+
+## psycho-launcher audit fixes - 2026-11-29
+
+**COMPLETE (technical) - awaiting Cam's review.** Phases 1-4 of the psycho-launcher audit implemented in PROJECTS/psycho-launcher. ANTIGRAVITY tab kept as the platform name; SDK path corrected to SDKs\ANTCUT; scripts and kit not moved, per Cam. PASS: cargo check, cargo test 6/6, npm run build, cargo build --release, and an ANTCUT --dry-run of the exact emitted argv (no API call). Uncommitted. Verification gap: CSP and assetProtocol scope not exercised in a running window. The deployed exe in Pictures\AUTO-PSYCHO was not replaced; that is Cam's call. Recovery point: tag pre-audit-fixes-2026-11-29 at 4bcdd41.
+
+**Addendum - 2026-11-29.** Cam authorised both follow-ups. Committed as e403785 in PROJECTS/psycho-launcher (8 files; working tree clean). Deployed exe replaced: C:/Users/cam2t/Pictures/AUTO-PSYCHO/psycho-launcher.exe is now the 29 Nov build, 4489216 bytes, SHA256 5D4615EF...1FAC1D, verified identical to src-tauri/target/release and boot-tested in place (launched, alive after 8s, closed cleanly, no stray processes). The build artifact was copied, not moved, so target/release still holds it. Cam accepted the remaining list as-is. Not pushed to origin.
+
+**Correction - 2026-11-29.** The first deployment was wrong and the entry above overstated it. `cargo build --release` alone does not enable the `custom-protocol` feature, so `tauri-build` emitted `cfg(dev)` and the binary loaded `build.devUrl` (http://localhost:1420) instead of the bundled frontend. Cam saw "localhost refused to connect". The audit fixes in e403785 were unaffected; only the build method was wrong. Rebuilt with `npm run tauri -- build --no-bundle`, which enables the feature. Deployed copy is now 4491776 bytes, LastWrite 29 Nov 08:13, SHA256 FA0DAA22448DB7E8FCB5D0399520792AE7D8436141456B7AA45EE69EAE84F527, hash-identical to target/release. Verified production mode by listening on 127.0.0.1:1420 during launch: no connection attempt, app alive, closed cleanly, no stray processes. Treat `cargo build --release` as insufficient for this project; use the Tauri CLI.

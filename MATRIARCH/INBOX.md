@@ -2,6 +2,51 @@
 
 **Status:** OPERATIONAL.
 
+## Current project-documentation pass — 17 November 2026
+
+- Cam requested README updates for the changed `MATRIX/PROJECTS` folder,
+  followed by deletion of files named `index.md`.
+- Complete: added seven READMEs, updated six, and repaired the project
+  entry-point map in MATRIX_CAPABILITIES.md. Start at
+  [PROJECTS/README.md](../PROJECTS/README.md).
+- Verified all eight project entries, four game-version metadata references
+  and 95 local Markdown links. Before/after metadata shows only the thirteen
+  intended README changes within the inspected project tree; all 85 observed
+  `index.html` files remain.
+- No exact `index.md` files were present in the inspected project-owned tree,
+  so no deletion was performed. Chelsea and Luxury Lips already had deleted
+  INDEX.md files in their Git working trees before this task. Twenty managed
+  internal directories and one dependency link were not traversed.
+- Found and documented a separate build blocker: Luxury Lips' desktop
+  packaging scripts refer to the absent `SCATTERED_RAT/game-v01/rv4`.
+  No runtime replacement or build was attempted.
+- Exact paths, recovery copies and verification limits are recorded in the
+  corresponding project-README entry in [OUTPUT.md](OUTPUT.md).
+- Await Cam's next direction; this completed documentation pass does not
+  resume any project implementation.
+
+## OpenCode setup — 17 November 2026
+
+- Cam connected the existing MATRIX folder in OpenCode and confirmed that
+  Matrix is the lead agent above the others. Matriarch maintains their
+  Markdown files and OpenCode profiles under her current ROLE.md.
+- This Matriarch conversation is
+  `ses_e17779747ffeIjAvxuarX3r1d1`, in
+  `C:/Users/cam2t/Documents/MATRIX`. It remains Matriarch's maintenance
+  conversation; making Matrix the workspace default does not replace it.
+- Assignment: reconcile the hierarchy and live agent startup guidance for
+  OpenCode, register the existing agent profiles, and verify the result.
+- Stage: complete; live registration and source-path checks passed.
+- Verified: all eleven profiles registered as primary; workspace default
+  `matrix`; this session still `matriarch` in MATRIX; 64 profile source
+  references resolve to 49 existing files. Git whitespace checks passed.
+- Individual fresh-session behavioural tests remain unperformed. Exact
+  changed paths, checks and scope limits are in the 17 November entry in
+  [OUTPUT.md](OUTPUT.md). Await Cam's next direction rather than starting
+  projects from older inbox records.
+- Earlier host-specific main-chat pointers below are historical for this
+  OpenCode setup. They do not transfer full conversations or resume old tasks.
+
 ## Current direction — 11 November 2026
 
 - Cam deleted Allie and authorised the MATRIX Markdown reconciliation.
@@ -9,11 +54,12 @@
 - Preserve historical attribution and protected assets. Do not restore her or transfer her role.
 - Verification and exact changed paths: ALLIE_RETIREMENT_2026-11-11.md.
 
-## Current main chat — 2026-11-10
+## Historical main chat — 2026-11-10
 
 - Cam explicitly requested a fresh MATRIARCH main chat in the existing local MATRIX project.
 - Current main chat: **MATRIARCH — Main**, thread `01a1c577-1bcf-7ee3-9337-d46daf6d4809`, host `local`.
-- This is the current conversation pointer; earlier chat references below are historical. Existing chats and their histories are preserved.
+- This was the main-chat pointer on that host at that date. The OpenCode
+  conversation is recorded above; existing chats and histories are preserved.
 - Startup loads MATRIARCH's live identity, role and working instructions. This creates a main conversation for the existing operational agent, not a new agent or role revision.
 - The new chat receives a bounded Media Prince 0.4.2 checkpoint. Project facts remain in `../PROJECTS/MEDIA_PRINCE/AGENTS.md`, `README.md` and `VERIFICATION.md`. Proposed collection covers and other app ideas are not implementation assignments.
 - Current assignment after startup: wait for Cam's next direction. Do not resume historical tasks or change app/governance files from this conversation setup alone.

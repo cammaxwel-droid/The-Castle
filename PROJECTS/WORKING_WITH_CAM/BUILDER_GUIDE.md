@@ -66,7 +66,6 @@ These are Cam’s selected examples, with equal importance. Read each for the pr
 
 #### ThunderCut — Expression with a job to do
 
-![ThunderCut game capture with brightly framed reels, lawnmower symbols and prominent collect and gamble controls.](assets/thundercut-1.1.3-reference.png)
 
 Historical 1.1.3 verification capture · 31 October 2026. A still image, not evidence of live motion or the current 1.1.6 release.
 
@@ -80,7 +79,6 @@ Sources: [Cam’s answers and approved implementation plan](#source-cam), [Thund
 
 #### Toolkit V5.1 Desktop — Clarity with deliberate control
 
-![Toolkit Desktop off-screen layout render with search, command categories, command details and output areas in a dark mint and amber interface.](assets/toolkit-layout-render.png)
 
 Compiled, off-screen WPF layout render. It excludes the native title bar and does not demonstrate live command execution.
 
@@ -249,7 +247,15 @@ Stop and report exactly what the tool returned. Wait for Cam’s instruction. Do
 - **Creative acceptance** — Cam decides whether the result expresses the intended idea and feels right. Automated checks and a polished preview cannot make that decision for him.
 - **Release approval** — Installation, publication, distribution or adoption requires the relevant authorisation. A completed candidate or accepted design does not automatically grant it.
 
-Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current MATRIX workspace instructions](#source-workspace), [ThunderCut — preserve Cam’s game](#source-thundercut-rules), [Toolkit Desktop — validation record](#source-toolkit-validation).
+### Current-state note — 21 November 2026
+
+*Recorded state, not approval*
+
+Matriarch carried out a bounded, read-only asset audit of the whole MATRIX workspace and recorded the result in MATRIX_ASSET_AUDIT_2026-11-21.md. That record names the live agent Markdown files and their documented roles, the asset inventory and the current Git state; it was revised on 22 November. It preserves existing uncommitted work and leaves visual inspection, canon approval, CLI/desktop tests and the Gemini SDK kit unresolved. A GitHub reference supplied by Cam is noted but returned 404 and is not a source of truth. This note records state; it does not change Edition 01 or grant permission.
+
+Sources: [MATRIX asset audit and current-state record](#source-matrix-asset-audit-2026-11-21), [Current MATRIX workspace instructions](#source-workspace), [cammaxwel-droid/MATRIX (Cam-supplied reference)](#source-matrix-github).
+
+Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current MATRIX workspace instructions](#source-workspace), [ThunderCut — preserve Cam’s game](#source-thundercut-rules), [Toolkit Desktop — validation record](#source-toolkit-validation), [MATRIX asset audit and current-state record](#source-matrix-asset-audit-2026-11-21), [cammaxwel-droid/MATRIX (Cam-supplied reference)](#source-matrix-github).
 
 ## 05 / Before We Talk
 
@@ -412,8 +418,28 @@ Existing 1280 × 810 compiled off-screen render, copied byte-for-byte. It exclud
 
 [C:/Users/cam2t/Documents/SOURCE/WINDOWS 11/Toolkit-V5.1-GitHub/Toolkit-Desktop/artifacts/desktop-preview.png](<C:/Users/cam2t/Documents/SOURCE/WINDOWS 11/Toolkit-V5.1-GitHub/Toolkit-Desktop/artifacts/desktop-preview.png>)
 
+<a id="source-matrix-asset-audit-2026-11-21"></a>
+
+### MATRIX asset audit and current-state record
+
+*Dated read-only record, not approval*
+
+Bounded inventory of the whole MATRIX workspace recorded on 21 November and revised on 22 November 2026: workspace shape, live agent Markdown files and roles, asset counts, Git state and explicit untested limits. A 16-file metadata pass was run; its per-file detail was removed at Cam's 22 November instruction. Visual inspection and canon approval were not performed.
+
+[C:/Users/cam2t/Documents/MATRIX/MATRIX_ASSET_AUDIT_2026-11-21.md](<C:/Users/cam2t/Documents/MATRIX/MATRIX_ASSET_AUDIT_2026-11-21.md>)
+
+<a id="source-matrix-github"></a>
+
+### cammaxwel-droid/MATRIX (Cam-supplied reference)
+
+*Reference, not verified*
+
+Supplied by Cam on 22 November 2026. Returned 404 from this session, so it is recorded as a reference only and was not used as a source of truth.
+
+[Official source](https://github.com/cammaxwel-droid/MATRIX)
+
 ---
 
 Generated from `src/content.json`. Edit that source and rebuild both outputs with `python build.py`.
 
-Content SHA-256: `36f58f2eb11c194882978905f17227b237b4bf8989989b3d474e89dcb27815cd`
+Content SHA-256: `2b2195f8fa7c3d0d877404ee0f16c77c7316bda00f3038cf3eba8fed59af62da`
