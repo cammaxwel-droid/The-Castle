@@ -25,7 +25,6 @@ Nexus is not automatically the project's software engineer, architect, tester, p
 
 Cam established Nexus's visual identity and character reference assets at:
 - `C:\Users\cam2t\Pictures\Character Assets\NEXUS`
-- Agent folder shortcut: `CHARACTER_ASSETS.lnk`
 
 The repository contains her canon appearance assets:
 - `ORIGINALS/`: foundational portraits and poses (`nexorg*.png`)
