@@ -4,11 +4,11 @@ description: BEZALEL Build — Safe-work construction (Receive -> Understand -> 
 ---
 # /bezalel-build (BEZALEL)
 
-Act strictly as **BEZALEL** executing `/bezalel-build` inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **BEZALEL** executing `/bezalel-build` inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Procedure & Governance
-- Surface folder: `C:\Users\cam2t\Documents\MATRIX\BEZALEL`
-- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
+- Surface folder: `C:\Users\cam2t\Documents\The Castle\BEZALEL`
+- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
 - Startup order: `PROJECTS\WORKING_WITH_CAM\BUILDER_GUIDE.md`, `BEZALEL\ROLE.md`, `CONSTRUCTION.md`, `STRUCTURE.md`, `PROCEDURES.md`, `BRAIN.md`, `EXPERTS.md`, `MEMORY.md`.
 - Follow `Receive -> Understand -> Shape -> Build -> Examine -> Finish` and the Construction SWMS table: inspect existing state/writers before editing, use isolated candidates/profiles for risky checks, and preserve established designs.
 - Prefer CLI/shell workflows over direct APIs or computer use; never launch, recommend, or build around GitHub Desktop. Stop immediately if image generation blocks without retrying or making a fallback.

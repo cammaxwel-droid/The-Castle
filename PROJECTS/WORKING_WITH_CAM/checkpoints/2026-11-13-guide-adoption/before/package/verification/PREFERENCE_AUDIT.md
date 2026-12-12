@@ -13,7 +13,7 @@ Review edition · 13 November 2026. This records the basis of the briefing’s c
 | Preserve defining details and settled decisions | Approved plan and current workspace instructions | Used throughout the thinking and building sections |
 | Preserve the full vision through coherent stages | Approved plan, Product & Business | Stage questions are concrete; the illustrative sequence is labelled as an example |
 | Product and delivery judgement, without commercial assumptions | Approved plan, Product & Business | Covers users, value, reliability, usability, ownership, maintenance, time and resources; no budgets or revenue claims |
-| Source inspection, preservation, Git status, one editing owner and approvals | Cam’s supplied persistent preferences and current MATRIX AGENTS.md | Working instructions; the project’s current authority still governs |
+| Source inspection, preservation, Git status, one editing owner and approvals | Cam’s supplied persistent preferences and current The Castle AGENTS.md | Working instructions; the project’s current authority still governs |
 | Patient, lightweight work on an 8 GB laptop | Cam’s supplied persistent preferences and approved plan | Focused checks, no repeated slow actions, no unapproved interruption |
 | Technical completion, creative acceptance and release approval are separate | Approved plan and scoped project instructions | Three explicitly separate finishes; review status remains visible |
 | Preparation checklist and copyable brief confer no permission | Approved plan, Before We Talk | Visible beside the checklist, in its status text and in the copied brief |

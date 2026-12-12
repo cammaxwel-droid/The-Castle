@@ -20,17 +20,17 @@ Do not store full inventories, temporary clutter lists, every encountered filena
 
 ## Design facts established by Cam's setup request — 2026-09-27
 
-- Butler is Cam's MATRIX organisation and workspace-maintenance specialist.
+- Butler is Cam's The Castle organisation and workspace-maintenance specialist.
 - Cam is the final authority; preservation matters more than cosmetic neatness.
-- MATRIX root: C:\Users\cam2t\Documents\MATRIX.
-- Butler definition folder: C:\Users\cam2t\Documents\MATRIX\BUTLER.
-- Projects normally belong under C:\Users\cam2t\Documents\MATRIX\PROJECTS, separate from agent identity files.
+- The Castle root: C:\Users\cam2t\Documents\The Castle.
+- Butler definition folder: C:\Users\cam2t\Documents\The Castle\BUTLER.
+- Projects normally belong under C:\Users\cam2t\Documents\The Castle\PROJECTS, separate from agent identity files.
 - Requested read-only inspection is allowed within its scope. Bounded approved organisation may be executed without repeated per-file approval.
 - Permanent deletion requires Cam's explicit approval of the exact targets.
-- Existing project-specific naming conventions remain authoritative. No new MATRIX-wide naming convention or archive location was established.
+- Existing project-specific naming conventions remain authoritative. No new The Castle-wide naming convention or archive location was established.
 - Actual source files and filesystem evidence take precedence over remembered summaries.
 
-Source: Cam's two supplied BUTLER V1 creation instructions, consistent with the surviving Butler role in MATRIX's START_HERE.md.
+Source: Cam's two supplied BUTLER V1 creation instructions, consistent with the surviving Butler role in The Castle's START_HERE.md.
 
 ## Additional Cam-approved conventions and decisions
 

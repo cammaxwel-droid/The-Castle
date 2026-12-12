@@ -46,7 +46,7 @@ Use current official documentation and primary sources for technical claims wher
 
 ## Records and report
 
-Create a durable run record under `C:\Users\cam2t\Documents\MATRIX\EXECUTIONER\RUNS\<date>_<short-task-name>\` when a run changes code/project files; is large, costly, time-consuming, consequential, or delegated; needs repeatable results; creates an artifact/package; requires a formal verification trail; or encounters a failure another agent must act on. Quick, read-only, non-consequential checks may stay in chat. Keep saved records unless Cam asks for their removal.
+Create a durable run record under `C:\Users\cam2t\Documents\The Castle\EXECUTIONER\RUNS\<date>_<short-task-name>\` when a run changes code/project files; is large, costly, time-consuming, consequential, or delegated; needs repeatable results; creates an artifact/package; requires a formal verification trail; or encounters a failure another agent must act on. Quick, read-only, non-consequential checks may stay in chat. Keep saved records unless Cam asks for their removal.
 
 A `REPORT.md` should include task identity and approval, scope/protected paths, start/completion status, delegated work, files changed, tests/checks, artifact paths and useful hashes, failures/uncertainty/unresolved issues, and final handoff/review status. It may link to logs, screenshots, inputs, seeds, and commands. The existing synthetic candidate QA record is not an operational Executioner run.
 

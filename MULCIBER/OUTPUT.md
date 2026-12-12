@@ -4,7 +4,7 @@
 
 **6 November 2026** · Draft pack prepared for Cam’s personal review.
 
-**6 November 2026** · Candidate installed in MATRIX at Cam’s request. This entry records setup.
+**6 November 2026** · Candidate installed in The Castle at Cam’s request. This entry records setup.
 
 **7 November 2026** · Cam accepted Mulciber as operational following Matriarch’s review and the [final candidate trial](RUNS/2026-11-06_acceptance-sync-trial/REPORT.md).
 

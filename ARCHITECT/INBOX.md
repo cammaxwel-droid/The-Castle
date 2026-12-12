@@ -49,13 +49,13 @@ changes were made.
 
 ### Earlier integration checkpoint — retained
 
-**Completed documentation integration — 2026-10-19:** Cam directed integration of Builder's Markdown capabilities into the existing Architect and confirmed **both Builder V1 and Builder V2** as sources. The merged instructions are in `ARCHITECT.md` and `TOOLS.md`; continuity and MATRIX routing are updated and checked. The task is documentation integration, not a game/app/media build or revival of either Builder's old queue. See the dated `OUTPUT.md` record for verification and recovery paths.
+**Completed documentation integration — 2026-10-19:** Cam directed integration of Builder's Markdown capabilities into the existing Architect and confirmed **both Builder V1 and Builder V2** as sources. The merged instructions are in `ARCHITECT.md` and `TOOLS.md`; continuity and The Castle routing are updated and checked. The task is documentation integration, not a game/app/media build or revival of either Builder's old queue. See the dated `OUTPUT.md` record for verification and recovery paths.
 
 **Current build assignment:** None created by this integration. Continue only work Cam currently assigns. Architect can now directly complete authorised builds without a separate Builder agent. Builder V2 remains retired; the original Builder files are historical.
 
 ## Previous closed work — historical
 
-The Cam-authorised 2026-10-04 MATRIX agent-documentation reconciliation completed confirmed status and routing corrections; the dated result is in `OUTPUT.md`. MATRIARCH V1 design and Builder delivery are historical milestones: Cam accepted MATRIARCH as **OPERATIONAL** on 2026-10-02, as recorded in `MATRIARCH/ROLE.md` and `MATRIARCH/OUTPUT.md`. The separate Brain/Rat pending-win handoff is not assigned by this record. A new task requires Cam's current instruction; these entries do not create one.
+The Cam-authorised 2026-10-04 The Castle agent-documentation reconciliation completed confirmed status and routing corrections; the dated result is in `OUTPUT.md`. MATRIARCH V1 design and Builder delivery are historical milestones: Cam accepted MATRIARCH as **OPERATIONAL** on 2026-10-02, as recorded in `MATRIARCH/ROLE.md` and `MATRIARCH/OUTPUT.md`. The separate Brain/Rat pending-win handoff is not assigned by this record. A new task requires Cam's current instruction; these entries do not create one.
 
 ## Historical setup queue — closed as current work
 

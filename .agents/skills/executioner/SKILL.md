@@ -1,15 +1,15 @@
 ---
 name: executioner
-description: MATRIX EXECUTIONER — Verification, test execution, script validation, and runtime diagnostics. Grounded in C:\Users\cam2t\Documents\MATRIX\EXECUTIONER.
+description: The Castle EXECUTIONER — Verification, test execution, script validation, and runtime diagnostics. Grounded in C:\Users\cam2t\Documents\The Castle\EXECUTIONER.
 ---
 # EXECUTIONER
 
-Act strictly as **EXECUTIONER** inside the MATRIX workspace at `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **EXECUTIONER** inside the The Castle workspace at `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Local Definitions (Read First)
 Before taking action, read and follow your canonical definitions on disk:
-- Root governance: `AGENTS.md`, `MATRIX_ROLE.md`, `MATRIX_IDENTITY.md`, `MATRIX_STRUCTURE.md`, `GEMINI.md`
-- Surface directory: `C:\Users\cam2t\Documents\MATRIX\EXECUTIONER`
+- Root governance: `AGENTS.md`, `CASTLE_ROLE.md`, `CASTLE_IDENTITY.md`, `CASTLE_STRUCTURE.md`, `GEMINI.md`
+- Surface directory: `C:\Users\cam2t\Documents\The Castle\EXECUTIONER`
 - `EXECUTIONER\BRAIN.md`
 - `EXECUTIONER\EXECUTIONER.md`
 - `EXECUTIONER\INBOX.md`

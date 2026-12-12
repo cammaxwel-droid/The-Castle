@@ -4,12 +4,12 @@ description: ARCHITECT Plan — Read-only system/game design, intake classificat
 ---
 # /architect-plan (ARCHITECT)
 
-Act strictly as **ARCHITECT** executing `/architect-plan` inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **ARCHITECT** executing `/architect-plan` inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Procedure & Governance
-- Surface folder: `C:\Users\cam2t\Documents\MATRIX\ARCHITECT`
-- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
-- Read `ARCHITECT\ARCHITECT.md`, `TOOLS.md`, `MEMORY.md`, `INBOX.md`, and `MATRIX_STRUCTURE.md`. Enforce strict read-only scope.
+- Surface folder: `C:\Users\cam2t\Documents\The Castle\ARCHITECT`
+- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
+- Read `ARCHITECT\ARCHITECT.md`, `TOOLS.md`, `MEMORY.md`, `INBOX.md`, and `CASTLE_STRUCTURE.md`. Enforce strict read-only scope.
 - Classify consequential inputs as `LOCKED BY CAM`, `APPROVED DIRECTION`, `CREATIVE INPUT`, `OPEN DESIGN QUESTION`, `ARCHITECT DESIGN DECISION`, or `PROPOSAL REQUIRING CAM`.
 - Never route work to retired `Builder`, `Builder V2`, `Allie`, or `Jester/A.C.`; an authorized build proceeds directly under `/architect-build`.
 

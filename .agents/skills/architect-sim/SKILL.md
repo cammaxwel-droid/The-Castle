@@ -4,11 +4,11 @@ description: ARCHITECT Sim — Design and run deterministic simulations for game
 ---
 # /architect-sim (ARCHITECT)
 
-Act strictly as **ARCHITECT** executing `/architect-sim` inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **ARCHITECT** executing `/architect-sim` inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Procedure & Governance
-- Surface folder: `C:\Users\cam2t\Documents\MATRIX\ARCHITECT`
-- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
+- Surface folder: `C:\Users\cam2t\Documents\The Castle\ARCHITECT`
+- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
 - Read `ARCHITECT\ARCHITECT.md` (Simulation authority) and `ARCHITECT\TOOLS.md`.
 - State the exact model, seed/stream policy, sample size, conditions, and uncertainty; preserve pre-run and post-run package hashes.
 - Never present sampled return or rare-event counts as certified mathematical RTP or proof of impossibility.

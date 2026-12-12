@@ -9,7 +9,7 @@ Agents can read **[BUILDER_GUIDE.md](BUILDER_GUIDE.md)** directly. It contains t
 The guide is required startup reading for all current and future builders.
 Follow the [shared reading requirement](../../AGENTS.md#required-reading-for-builders).
 It covers checking the edition, applying the guidance to the task, recovering it
-after context loss, and providing access to builders outside MATRIX.
+after context loss, and providing access to builders outside The Castle.
 
 ## Using the menu
 
@@ -26,7 +26,7 @@ after context loss, and providing access to builders outside MATRIX.
 Edit `src/content.json`, then rebuild the HTML and Markdown together:
 
 ```powershell
-Set-Location -LiteralPath 'C:\Users\cam2t\Documents\MATRIX\PROJECTS\WORKING_WITH_CAM'
+Set-Location -LiteralPath 'C:\Users\cam2t\Documents\The Castle\PROJECTS\WORKING_WITH_CAM'
 python build.py
 ```
 
@@ -45,7 +45,7 @@ The builder uses only the Python standard library. Reading the finished briefing
 | `verification/` | Preservation baseline, focused checks and review evidence |
 | `checkpoints/` | Retained before-adoption recovery material, not the current edition |
 
-The project remains at `MATRIX/PROJECTS/WORKING_WITH_CAM`. Its current folder
+The project remains at `The Castle/PROJECTS/WORKING_WITH_CAM`. Its current folder
 map was checked on 17 November 2026. [All projects](../README.md) lists the
 other project folders currently present in this workspace.
 
@@ -56,7 +56,7 @@ reading on 13 November 2026. The adoption record documents the Codex-era
 instructions and entrypoints updated at that time.
 
 OpenCode now loads the same approved guide through its global Cam
-instructions, [MATRIX's shared instructions](../../AGENTS.md#required-reading-for-builders)
+instructions, [The Castle's shared instructions](../../AGENTS.md#required-reading-for-builders)
 and the applicable [native agent profiles](../../.opencode/agents/).
 This is a host-startup update, not a new guide edition. Existing task, role
 and release permissions still govern. Publication was not requested.

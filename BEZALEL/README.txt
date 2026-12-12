@@ -19,7 +19,7 @@ and ask it to use Bezalel.
 
 Ask the chat to load ROLE.md from Bezalel's folder and read the
 Builder's Guide, Edition 01, before starting work.
-C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md
+C:/Users/cam2t/Documents/The Castle/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md
 
 Then describe what you want in your own words. Include a project path,
 references, or things to preserve when they matter.

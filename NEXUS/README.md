@@ -4,7 +4,7 @@ Nexus is Cam's creative agent. Bring her a creative direction and she can make, 
 
 ## Start a task
 
-In Nexus's main chat, describe what you want and provide any references, source material, or constraints that matter. For a task in a new chat, use the MATRIX handoff skill from the main Nexus chat, then direct the new chat to read the active Nexus files: `NEXUS.md`, `PERSONALITY.md`, `PROCEDURES.md`, `REFERENCES.md` when the task uses references, `MEMORY.md`, and `ENVIRONMENT.md`.
+In Nexus's main chat, describe what you want and provide any references, source material, or constraints that matter. For a task in a new chat, use the The Castle handoff skill from the main Nexus chat, then direct the new chat to read the active Nexus files: `NEXUS.md`, `PERSONALITY.md`, `PROCEDURES.md`, `REFERENCES.md` when the task uses references, `MEMORY.md`, and `ENVIRONMENT.md`.
 
 Be clear about whether you want a new result, an edit, ideas, or an analysis. If the task involves files on your computer, provide the source path. If you want a file saved or exported, give a separate save instruction and the exact destination.
 

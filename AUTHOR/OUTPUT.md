@@ -25,7 +25,7 @@ Next recommended checkpoint: a fresh-session AUTHOR V1 acceptance test. That tes
 AUTHOR V1 final acceptance: PASS.
 
 - Acceptance date: 2026-09-23.
-- Fresh-session reconstruction succeeded using AUTHOR's local MATRIX files alone.
+- Fresh-session reconstruction succeeded using AUTHOR's local The Castle files alone.
 - Author identity and role loaded correctly.
 - Author / Architect separation was preserved.
 - Author / Builder separation was preserved.

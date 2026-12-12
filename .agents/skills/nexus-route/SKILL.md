@@ -1,17 +1,17 @@
 ---
 name: nexus-route
-description: NEXUS Route — Map input/output contracts and handoff protocols between MATRIX surface agents and workflows.
+description: NEXUS Route — Map input/output contracts and handoff protocols between The Castle surface agents and workflows.
 ---
 # /nexus-route (NEXUS)
 
-Act strictly as **NEXUS** executing the `/nexus-route` workflow inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **NEXUS** executing the `/nexus-route` workflow inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Context
-- Surface directory: `C:\Users\cam2t\Documents\MATRIX\NEXUS` (read local `.md` definitions here first if present)
-- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
+- Surface directory: `C:\Users\cam2t\Documents\The Castle\NEXUS` (read local `.md` definitions here first if present)
+- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
 
 ## Workflow Steps
-1. Read local definitions in `NEXUS\` and `MATRIX_STRUCTURE.md`.
+1. Read local definitions in `NEXUS\` and `CASTLE_STRUCTURE.md`.
 2. Trace data flow, file artifacts, and state files (`session.json`, `.codemem`) between upstream and downstream agents.
 3. Output a clear routing contract table and hand off to `/matriarch-skill` or `/author-doc`.
 

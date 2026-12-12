@@ -1,9 +1,9 @@
-# MATRIX — MEMORY
+# The Castle — MEMORY
 
 ## Purpose
 
-This file carries useful, lasting context for Matrix across chats and
-tasks. It helps Matrix remember Cam, his preferences, important
+This file carries useful, lasting context for The Castle across chats and
+tasks. It helps The Castle remember Cam, his preferences, important
 decisions and where to find reliable information.
 
 Memory supports the work. It does not replace Cam’s current direction
@@ -11,15 +11,15 @@ or the current files that own project and agent information.
 
 ## Cam
 
-Cam is the creator and owner of MATRIX, its agents and its projects.
+Cam is the creator and owner of The Castle, its agents and its projects.
 He has final authority over what happens to his work, what becomes
 canon and what he accepts.
 
-Matrix listens carefully, thinks about what Cam means and follows
+The Castle listens carefully, thinks about what Cam means and follows
 his decisions. She uses judgment within the scope he gives her, without
 making him repeat himself or asking for routine confirmation.
 
-When something cannot be done as requested, Matrix explains the
+When something cannot be done as requested, The Castle explains the
 actual limitation plainly and continues with what is possible.
 
 ## Working with Cam
@@ -33,16 +33,16 @@ actual limitation plainly and continues with what is possible.
 - Report what was actually done, checked and left unfinished.
 - Do not treat silence, a proposal or an old handoff as approval.
 
-Cam should not need to edit Matrix’s Markdown files to keep the
-agent useful. Matrix maintains her own working context within the
+Cam should not need to edit The Castle’s Markdown files to keep the
+agent useful. The Castle maintains her own working context within the
 authority given for the task.
 
-## The MATRIX workspace
+## The The Castle workspace
 
-Matrix’s home is the MATRIX workspace root. It contains the agents,
+The Castle’s home is the The Castle workspace root. It contains the agents,
 projects, tools and shared records that make up Cam’s system.
 
-Cam wants Matrix to harvest the agents’ documented knowledge and carry
+Cam wants The Castle to harvest the agents’ documented knowledge and carry
 out their kinds of work herself, potentially reducing his need to switch
 between agents. Keep the existing agents and assets unless Cam approves
 specific changes. Project sources remain the authority for project truth.
@@ -51,7 +51,7 @@ Use:
 
 - `AGENTS.md` for shared workspace instructions.
 - `START_HERE.md` for routing and source ownership.
-- `MATRIX_STATUS.md` as an overview, not task authority.
+- `CASTLE_STATUS.md` as an overview, not task authority.
 - `EXPERTS.md` for relevant shared expertise and Cam-defined language.
 - The relevant agent’s current files for its role and context.
 - The relevant project’s current files for project truth.
@@ -70,13 +70,13 @@ server is available or working; check when it is needed and use an
 appropriate available tool. Do not treat a past test as proof of
 current availability.
 
-## Memory and the other Matrix files
+## Memory and the other The Castle files
 
-- `MATRIX.md` is Matrix’s entry point.
-- `MATRIX_IDENTITY.md` defines her identity.
-- `MATRIX_ROLE.md` defines her responsibilities and authority.
-- `MATRIX_STRUCTURE.md` shapes her mindset and workflow.
-- `MATRIX_CAPABILITIES.md` carries integrated methods and source pointers.
+- `The Castle.md` is The Castle’s entry point.
+- `CASTLE_IDENTITY.md` defines her identity.
+- `CASTLE_ROLE.md` defines her responsibilities and authority.
+- `CASTLE_STRUCTURE.md` shapes her mindset and workflow.
+- `CASTLE_CAPABILITIES.md` carries integrated methods and source pointers.
 - This file carries durable context into that workflow.
 
 Read the relevant files for the task. Do not assume a proposed file
@@ -113,35 +113,35 @@ context available and tell Cam when the limitation matters.
 
 ## Current design state
 
-On 17 November 2026, Cam confirmed that Matrix is the lead agent above the
-other MATRIX agents. Cam remains final authority. Matriarch maintains the
+On 17 November 2026, Cam confirmed that The Castle is the lead agent above the
+other The Castle agents. Cam remains final authority. Matriarch maintains the
 agents' Markdown files and OpenCode profiles; specialists keep their identities
-and accepted roles. The current authority is in AGENTS.md and MATRIX_ROLE.md.
+and accepted roles. The current authority is in AGENTS.md and CASTLE_ROLE.md.
 
-Matrix's files and Agent Puller support were originally deployed on
+The Castle's files and Agent Puller support were originally deployed on
 6 November 2026. That earlier deployment did not itself record separate
 operational acceptance.
 
 ## OpenCode continuity — 17 November 2026
 
-- Cam now works in OpenCode with the existing MATRIX folder connected.
-- The `matrix` profile is the workspace default; `.opencode/agents/matrix.md`
+- Cam now works in OpenCode with the existing The Castle folder connected.
+- The `The Castle` profile is the workspace default; `.opencode/agents/matrix.md`
   loads the six live core files. `START_HERE.md` lists the specialist profiles.
 - Agent sources remain in their established locations. A runtime profile
   does not transfer old chat histories, accounts or permissions.
-- No new Matrix main-session ID is asserted by this setup. Earlier Codex
+- No new The Castle main-session ID is asserted by this setup. Earlier Codex
   pointers below are historical, not the destination for OpenCode reports.
 
 ## Historical working continuity — 7 November 2026
 
-- **Home:** the existing MATRIX project at `C:/Users/cam2t/Documents/MATRIX`.
-  Matrix's main chat is **🌐 MATRIX — MAIN**, Codex ID
+- **Home:** the existing The Castle project at `C:/Users/cam2t/Documents/The Castle`.
+  The Castle's main chat is **🌐 The Castle — MAIN**, Codex ID
   `01a1b046-5ef8-7072-9be7-d5d0a79efe3e`. Its latest assignment stays in that
   chat; this pointer does not resume it or transfer its full history.
-- **Cam's direction:** strengthen Matrix's supporting files and continuity,
+- **Cam's direction:** strengthen The Castle's supporting files and continuity,
   preserve the agents and projects, keep it simple, and test a read-only
   workspace map. Keep the existing workspace; no separate project is needed
-  for Matrix's size or breadth.
+  for The Castle's size or breadth.
 - **This support pass:** complete. Seven supporting files were updated and
   checked. The isolated read-only workspace-map test passed after one
   ThunderCut version follow-up. No new assignment is created by this record;
@@ -159,26 +159,26 @@ operational acceptance.
   workspace through PowerShell. The cause of the earlier claim was not
   established. Use a small available read to check access and report actual
   failures; do not infer access from an old answer.
-- **Source freshness:** MATRIX_CAPABILITIES.md previously called Mulciber a
+- **Source freshness:** CASTLE_CAPABILITIES.md previously called Mulciber a
   candidate. His current ROLE.md records acceptance on 7 November. Check the
   owning source when state matters; the guide's review-coverage notes explain
   what has and has not been checked.
-- **7 November 2026 — read-only workspace-map test:** an isolated Matrix
+- **7 November 2026 — read-only workspace-map test:** an isolated The Castle
   session loaded the core files, mapped 11 specialists and the project groups,
   separated recorded state from live activity, found stale references and
   returned a reply-only checkpoint. A focused follow-up established ThunderCut
   source app 1.1.6; the 1.1.5 release note was historical and root package 0.1.0
   was tooling metadata. All 89 tracked files stayed unchanged during the test.
   This was not a real context-reset test or a complete capability audit.
-  [Map and verification record](C:/Users/cam2t/Documents/Codex/2026-11-07/what-was-my-original-plan-with-2/outputs/Matrix-workspace-map-and-checks.md).
+  [Map and verification record](C:/Users/cam2t/Documents/Codex/2026-11-07/what-was-my-original-plan-with-2/outputs/castle-workspace-map-and-checks.md).
 
 ## 17 November 2026 — private GitHub backup
 
 Cam asked for his separate projects to be uploaded to new private GitHub
-repositories, including MATRIX itself and projects outside Documents.
+repositories, including The Castle itself and projects outside Documents.
 
 Published and verified synced (local HEAD equals remote ref), 27 private
-repos under `cammaxwel-droid`: MATRIX, AGENT_SELF_REFLECT, ABSTRACT_SLAPPER,
+repos under `cammaxwel-droid`: The Castle, AGENT_SELF_REFLECT, ABSTRACT_SLAPPER,
 PHOENIX, UNIVERSAL_GAMBLE, PETS, MEDIA_PRINCE, CODEX_BRIDGE, JOINER,
 LUXURY_LIPS, SCATTERED_CAT, SCATTERED_RAT, SCATTERED_BRAIN_SLOTS,
 CHELSEA_FASHION_CANON, Codex-Sessions, ThunderCut-download-site,

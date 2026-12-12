@@ -14,7 +14,7 @@ The pack retains unresolved points as **OPEN**: Basilisk and Bit roles, Executio
 
 Section 11 of the earlier design draft proposed settling open role boundaries before building the candidate pack. Cam's later request to move toward Builder writing these files, followed by the bounded MATRIARCH handoff, authorizes preparing the pack with those points still labelled OPEN. This changes the preparation timing only; it does not waive scenario testing or Cam's separate operational acceptance.
 
-Builder's final verification of text encoding, internal links, design alignment, protected-file preservation, and folder contents is reported to Cam separately. At the time of this source-pack build, scenario testing and Cam's explicit operational acceptance remained outstanding; later candidate checks are recorded below. Real MATRIX game, website, and installed-app testing have not been performed.
+Builder's final verification of text encoding, internal links, design alignment, protected-file preservation, and folder contents is reported to Cam separately. At the time of this source-pack build, scenario testing and Cam's explicit operational acceptance remained outstanding; later candidate checks are recorded below. Real The Castle game, website, and installed-app testing have not been performed.
 
 ## 7 October 2026 — Synthetic candidate capability check
 
@@ -24,7 +24,7 @@ A fresh candidate chat passed a read-only seven-scenario role check. It then rep
 
 ## 7 October 2026 — Cam accepts Executioner V1 as operational
 
-Cam explicitly approved: **“Yes—make Executioner operational; leave the open details for later.”** Executioner V1 is now **OPERATIONAL**. The five open design topics listed in [MEMORY.md](MEMORY.md) are deferred for later review. This acceptance does not create an active task, guarantee session-dependent tools, or claim that any real MATRIX game, website, or installed app has been tested.
+Cam explicitly approved: **“Yes—make Executioner operational; leave the open details for later.”** Executioner V1 is now **OPERATIONAL**. The five open design topics listed in [MEMORY.md](MEMORY.md) are deferred for later review. This acceptance does not create an active task, guarantee session-dependent tools, or claim that any real The Castle game, website, or installed app has been tested.
 
 ## 7 October 2026 — Basilisk and Bit relationship clarified
 
@@ -54,11 +54,11 @@ Run records are required for code/project changes; large, costly, time-consuming
 
 ## 11 November 2026 — agent availability correction
 
-**Agent status correction — 11 November 2026:** Cam has deleted Allie; she is no longer an available MATRIX agent. References below are historical attribution, retained source text or asset names, not current routing or authority. Do not contact, delegate to, depend on, wait for approval from, or restore Allie. No role or approval transfers automatically. Existing work, provenance and asset protections remain in force.
+**Agent status correction — 11 November 2026:** Cam has deleted Allie; she is no longer an available The Castle agent. References below are historical attribution, retained source text or asset names, not current routing or authority. Do not contact, delegate to, depend on, wait for approval from, or restore Allie. No role or approval transfers automatically. Existing work, provenance and asset protections remain in force.
 
 ## 16 November 2026 — Lost Mind Review 5 repair candidate
 
-Completed Cam's bounded bug-testing and repair assignment in a separate sibling candidate. Fixed the evidenced 510 px window expanding to 527 px; preserved the original Review 5. Final off-screen suite: 69 PASS. Consolidated launcher/driver checks: 64 PASS, 0 FAIL, 1 BLOCKED (synthetic underlay activation). Five-minute loaded idle completed; no app crash observed, and the earlier 0xc0000409 trigger remains unconfirmed. Physical drag feel, PowerToys and Cam's actual media remain for hands-on review. No install, replacement, commit, publication or dependency change. [Run report and exact launcher](<C:/Users/cam2t/Documents/MATRIX/EXECUTIONER/RUNS/2026-11-16_lost-mind-r5-repair-212532-bf18ff/REPORT.md>). **Awaiting Cam's review.**
+Completed Cam's bounded bug-testing and repair assignment in a separate sibling candidate. Fixed the evidenced 510 px window expanding to 527 px; preserved the original Review 5. Final off-screen suite: 69 PASS. Consolidated launcher/driver checks: 64 PASS, 0 FAIL, 1 BLOCKED (synthetic underlay activation). Five-minute loaded idle completed; no app crash observed, and the earlier 0xc0000409 trigger remains unconfirmed. Physical drag feel, PowerToys and Cam's actual media remain for hands-on review. No install, replacement, commit, publication or dependency change. [Run report and exact launcher](<C:/Users/cam2t/Documents/The Castle/EXECUTIONER/RUNS/2026-11-16_lost-mind-r5-repair-212532-bf18ff/REPORT.md>). **Awaiting Cam's review.**
 
 ## 17 November 2026 — Lost Mind Review 5 PowerToys move candidate
 

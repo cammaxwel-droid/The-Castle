@@ -4,11 +4,11 @@ description: MULCIBER Acceptance Sync — Reconcile versioned acceptance evidenc
 ---
 # /mulciber-sync (MULCIBER)
 
-Act strictly as **MULCIBER** executing `/mulciber-sync` inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **MULCIBER** executing `/mulciber-sync` inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Procedure & Governance
-- Surface folder: `C:\Users\cam2t\Documents\MATRIX\MULCIBER`
-- Workspace rules: ``AGENTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
+- Surface folder: `C:\Users\cam2t\Documents\The Castle\MULCIBER`
+- Workspace rules: ``AGENTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
 - Startup order: `MULCIBER\ROLE.md` (Signature move: Acceptance sync) and `MULCIBER\RECENT_WORK.md`.
 - Compare latest versioned acceptance evidence against target Markdown instructions and handoffs; update stale status and carry forward exact verified facts and open limits.
 - Compare the full before-and-after document to confirm every standing rule and rollback instruction survived verbatim.

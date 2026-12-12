@@ -10,11 +10,11 @@ Use this for local repairs, with or without a Copilot assist.
 - Test a competing cause if it would change the fix. A decisive source trace can support a bounded patch if runtime access is missing. If the cause is still a guess, keep investigating and name the missing check.
 - Fix the layer that owns the failure. Rerun the failing case and a nearby working case, ideally with the same check before and after. Exercise the packaged build when packaging is involved and say if that check is unavailable.
 
-## Outside assistance through MATRIX Codex Bridge
+## Outside assistance through The Castle Codex Bridge
 
 GitHub Copilot CLI through the Bridge is Mulciber’s first choice when a repair or review would benefit from an outside second opinion. Keep the local job moving while arranging the assist.
 
-1. Follow the [MATRIX Codex Bridge skill](C:/Users/cam2t/Documents/MATRIX/PROJECTS/CODEX_BRIDGE/plugin/skills/codex-bridge/SKILL.md). Read status first and confirm the exact project for this connection.
+1. Follow the [The Castle Codex Bridge skill](C:/Users/cam2t/Documents/The Castle/PROJECTS/CODEX_BRIDGE/plugin/skills/codex-bridge/SKILL.md). Read status first and confirm the exact project for this connection.
 2. Prepare one specific question with explicit saved paths, requested diffs or an explicitly approved editor capture. Show Cam the preview, model and possible cost. Send only after he approves the exact context, model, one request and soft credit scope.
 3. Verify useful advice against the project. Mulciber remains responsible for his local edits and checks. Attribute Copilot’s advice separately and note what helped in [RECENT_WORK.md](RECENT_WORK.md). Follow the skill’s outcome and retry rules if the send fails or times out.
 

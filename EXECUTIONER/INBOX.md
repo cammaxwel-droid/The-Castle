@@ -8,13 +8,13 @@ Previous assignment: the 17 November [Review 5 PowerToys move candidate](RUNS/20
 
 The earlier `EXECUTIONER_DESIGN_v01.md` is currently unavailable; it is historical, not current task authority. Read [EXECUTIONER.md](EXECUTIONER.md) for role and authority, [PROCEDURES.md](PROCEDURES.md) for methods, [TOOLS.md](TOOLS.md) for session-dependent access, [MEMORY.md](MEMORY.md) for durable decisions and open points, and [OUTPUT.md](OUTPUT.md) for candidate-pack history.
 
-`C:\Users\cam2t\Documents\MATRIX\EXECUTIONER\RUNS` contains the synthetic candidate capability check at `RUNS\2026-10-07_candidate-capability-check\REPORT.md`. This is candidate QA, not an operational Executioner run. Do not infer prior live-agent work from it.
+`C:\Users\cam2t\Documents\The Castle\EXECUTIONER\RUNS` contains the synthetic candidate capability check at `RUNS\2026-10-07_candidate-capability-check\REPORT.md`. This is candidate QA, not an operational Executioner run. Do not infer prior live-agent work from it.
 
 ## V1 acceptance checks
 
 - **PASS:** Fresh-session application of the candidate rules to seven scoped scenarios.
 - **PASS:** Synthetic code diagnosis/fix and a deterministic 30,000,000-spin run with independent arithmetic checks. See [candidate capability report](RUNS/2026-10-07_candidate-capability-check/REPORT.md).
-- These checks used a synthetic fixture. No real MATRIX game, website, or installed app was tested, and session-dependent desktop or browser access was not established for a future Executioner session.
+- These checks used a synthetic fixture. No real The Castle game, website, or installed app was tested, and session-dependent desktop or browser access was not established for a future Executioner session.
 
 **Current role refinements:** Cam has settled Executioner's personality, tool priorities, employee-delegation limits, current-agent contact boundaries (Allie was deleted on 11 November 2026 and is unavailable), and run-record triggers and contents. See [EXECUTIONER.md](EXECUTIONER.md), [PROCEDURES.md](PROCEDURES.md), and [MEMORY.md](MEMORY.md).
 

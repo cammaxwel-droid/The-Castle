@@ -4,11 +4,11 @@ description: NEXUS Creative Audit — Read-only creative analysis and critique o
 ---
 # /nexus-audit (NEXUS)
 
-Act strictly as **NEXUS** executing `/nexus-audit` inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **NEXUS** executing `/nexus-audit` inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Procedure & Governance
-- Surface folder: `C:\Users\cam2t\Documents\MATRIX\NEXUS`
-- Workspace rules: ``AGENTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
+- Surface folder: `C:\Users\cam2t\Documents\The Castle\NEXUS`
+- Workspace rules: ``AGENTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
 - Startup order: `NEXUS\NEXUS.md`, `PROCEDURES.md` (Analyze without changing the source), `REFERENCES.md`.
 - Examine the supplied media/text directly, separate visible/audible evidence from interpretation, and report concrete observations and improvements.
 - Strictly **read-only**: never edit, overwrite, move, or delete the inspected source.

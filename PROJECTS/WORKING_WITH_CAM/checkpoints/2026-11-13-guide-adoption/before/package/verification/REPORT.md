@@ -54,7 +54,7 @@ Screenshots:
 To rebuild and recheck content using the existing Python installation:
 
 ```powershell
-Set-Location -LiteralPath 'C:\Users\cam2t\Documents\MATRIX\PROJECTS\WORKING_WITH_CAM'
+Set-Location -LiteralPath 'C:\Users\cam2t\Documents\The Castle\PROJECTS\WORKING_WITH_CAM'
 python build.py
 python verification/check_content.py
 ```

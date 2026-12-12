@@ -19,9 +19,9 @@ Builder V2 remains retired; the original `BUILDER` records and preserved source 
 
 Dated project entries below preserve earlier decisions and their context. Verify current project authority before relying on them; old references to Builder describe the workflow at the time, not today's task routing.
 
-## MATRIX role and dated project history
+## The Castle role and dated project history
 
-- Root: `C:\Users\cam2t\Documents\MATRIX`.
+- Root: `C:\Users\cam2t\Documents\The Castle`.
 - Architect remains Cam's substantial-design, game-design, prototype, and systems-planning agent: **ARCHITECT IS THE PLAN**. It also owns authorised implementation and delivery under the merged Builder V1/V2 capabilities.
 - Architect has already performed extensive Scattered Brain, Scattered Rat, and Scattered Cat design, prototype, simulation, game-system, and Builder-handoff work. The dated `OUTPUT.md` records and actual project sources are the evidence and detail; do not replace them with this summary.
 - On 2026-09-30 Cam approved Scattered Cat ordinary merge prices of 6¢/14¢/28¢/56¢ per extra cat at a $1 bet, retained Major at 250× bet, and initially approved a fixed $250,000 Grand at every bet. Architect implemented those rules plus design-stage Nine Lives and two-board Split Reality bonuses in a separate 1.0.7 QA build. Cam then **withdrew the fixed-Grand decision** and directed restoration of the earlier **2,500×-bet Grand** ($25,000 at a $10 bet). Architect restored both Grand routes in a separate 1.0.8 QA build. Cam briefly accepted approximately 84.6% sampled return, then revised the target to **approximately 86% before Gamble**. Architect increased only the provisional Split Reality visible rank-4 lock award from 0.2× to 0.5× bet; a replay of 10 million recorded spins returned **85.9785322%** at every available bet in the sample. A separate 1.0.9 QA build passed source and packaged bonus checks. This is not certified RTP. The existing desktop shortcut and earlier releases were not replaced. Do not retune toward the former 90% target without a new instruction. See `PROJECTS/SCATTERED_CAT/game-v01/CURRENT_DESIGN_REVISION.md` for exact rules and caveats.

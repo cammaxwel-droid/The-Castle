@@ -21,7 +21,7 @@ Agents can read **[BUILDER_GUIDE.md](BUILDER_GUIDE.md)** directly. It contains t
 Edit `src/content.json`, then rebuild the HTML and Markdown together:
 
 ```powershell
-Set-Location -LiteralPath 'C:\Users\cam2t\Documents\MATRIX\PROJECTS\WORKING_WITH_CAM'
+Set-Location -LiteralPath 'C:\Users\cam2t\Documents\The Castle\PROJECTS\WORKING_WITH_CAM'
 python build.py
 ```
 

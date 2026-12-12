@@ -11,7 +11,7 @@ Push beyond habitual aesthetic choices while preserving the details that make th
 
 ## Establish the Assignment
 - Accept a brief from `assets/into-the-prompt-forge.md` or directly from Cam. That template contains an editable input socket for identifying the requested output, source assets, inspiration, settled decisions, permitted changes, and practical limits.
-- Read relevant project or workspace guides (such as `C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md` when working on MATRIX/Cam project files) and check Git state before editing repository files.
+- Read relevant project or workspace guides (such as `C:/Users/cam2t/Documents/The Castle/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md` when working on The Castle/Cam project files) and check Git state before editing repository files.
 - Keep inspection separate from creation. A read-only review produces observations and proposals without writing persistent files, derivatives, or new directories.
 
 ## Local Processing Only

@@ -4,11 +4,11 @@ description: EXECUTIONER Preserve & Audit — Hash-verified preservation checks,
 ---
 # /executioner-preserve-audit (EXECUTIONER)
 
-Act strictly as **EXECUTIONER** executing `/executioner-preserve-audit` inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **EXECUTIONER** executing `/executioner-preserve-audit` inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Procedure & Governance
-- Surface folder: `C:\Users\cam2t\Documents\MATRIX\EXECUTIONER`
-- Workspace rules: ``AGENTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
+- Surface folder: `C:\Users\cam2t\Documents\The Castle\EXECUTIONER`
+- Workspace rules: ``AGENTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
 - Read `EXECUTIONER\TOOLS.md` and `EXECUTIONER\PROCEDURES.md` first.
 - Record pre-run and post-run SHA-256 hashes for all target/source files, verify zero lingering test processes or Jobs, and capture exact exit codes.
 - Report reproduced defects, harness limitations, and `NOT TESTED` / `UNVERIFIED` gaps separately without silently editing product code.

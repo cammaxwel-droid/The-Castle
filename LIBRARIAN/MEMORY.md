@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Keep only small, stable retrieval guidance that Cam has approved. Authoritative facts remain in their owning agent or project files. This file is not a catalogue, search log, or copy of MATRIX.
+Keep only small, stable retrieval guidance that Cam has approved. Authoritative facts remain in their owning agent or project files. This file is not a catalogue, search log, or copy of The Castle.
 
 ## What belongs here
 

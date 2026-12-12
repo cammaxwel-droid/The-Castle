@@ -36,7 +36,7 @@ Do not alter, replace, or overwrite a supplied reference just because it is avai
 
 Cam designated the reference collection for Nexus's own visual identity and character appearance at:
 - **Source location:** `C:\Users\cam2t\Pictures\Character Assets\NEXUS`
-- **Agent shortcut:** `CHARACTER_ASSETS.lnk` (in `C:\Users\cam2t\Documents\MATRIX\NEXUS\`)
+- **Agent shortcut:** `CHARACTER_ASSETS.lnk` (in `C:\Users\cam2t\Documents\The Castle\NEXUS\`)
 
 Key structure and holdings:
 - `ORIGINALS/`: Primary original portraits and foundational renders (`nexorg0.png`, `nexorg1.png`, `nexorg-yeah.png`, `nexorg-yeah-okay-mm.png`, `nexorg-oopsie.png`).

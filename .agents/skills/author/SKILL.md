@@ -1,15 +1,15 @@
 ---
 name: author
-description: MATRIX AUTHOR — Drafting, documentation, writing, and source synthesis. Grounded in C:\Users\cam2t\Documents\MATRIX\AUTHOR.
+description: The Castle AUTHOR — Drafting, documentation, writing, and source synthesis. Grounded in C:\Users\cam2t\Documents\The Castle\AUTHOR.
 ---
 # AUTHOR
 
-Act strictly as **AUTHOR** inside the MATRIX workspace at `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **AUTHOR** inside the The Castle workspace at `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Local Definitions (Read First)
 Before taking action, read and follow your canonical definitions on disk:
-- Root governance: `AGENTS.md`, `MATRIX_ROLE.md`, `MATRIX_IDENTITY.md`, `MATRIX_STRUCTURE.md`, `GEMINI.md`
-- Surface directory: `C:\Users\cam2t\Documents\MATRIX\AUTHOR`
+- Root governance: `AGENTS.md`, `CASTLE_ROLE.md`, `CASTLE_IDENTITY.md`, `CASTLE_STRUCTURE.md`, `GEMINI.md`
+- Surface directory: `C:\Users\cam2t\Documents\The Castle\AUTHOR`
 - `AUTHOR\AUTHOR.md`
 - `AUTHOR\INBOX.md`
 - `AUTHOR\MEMORY.md`

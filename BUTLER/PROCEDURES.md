@@ -53,14 +53,14 @@ Use the existing inventory, duplicate-review, archive, destructive-action and ve
 1. Find the project's existing naming and version conventions; preserve their authority.
 2. Identify inconsistencies with examples and their practical effect. Preserve intentional v1/v2/v3, draft, final, final2, prototype, approved, test, and backup distinctions.
 3. If no convention exists, PROPOSE one only for the relevant scope. Show old and proposed names and check collisions and referenced paths.
-4. Do not rename until the bounded operation is authorised. Do not impose a MATRIX-wide convention through an audit.
+4. Do not rename until the bounded operation is authorised. Do not impose a The Castle-wide convention through an audit.
 
 ## 5. Folder-structure proposal
 
 1. Describe the current structure, its purpose, and the navigation problem supported by evidence.
 2. PROPOSE a bounded arrangement with exact affected paths, folder purposes, protected sources, dependencies, and practical recovery steps.
-3. Keep project deliverables separate from agent identities. Projects normally remain under MATRIX\PROJECTS.
-4. Identify changes that would redesign MATRIX and recommend Architect review. Guard is not currently available; flag significant risks to Cam and request the needed review. If Cam later creates and authorises a Guard, follow its current source files.
+3. Keep project deliverables separate from agent identities. Projects normally remain under The Castle\PROJECTS.
+4. Identify changes that would redesign The Castle and recommend Architect review. Guard is not currently available; flag significant risks to Cam and request the needed review. If Cam later creates and authorises a Guard, follow its current source files.
 5. Present the proposal without creating folders or moving material. Record approval only when Cam actually provides it.
 
 ## 6. Approved move/rename operation
@@ -80,7 +80,7 @@ Use the same checks for an explicitly approved organisational copy or folder cre
 2. Check authority, project references, protected copies, intentional versions, and likely recovery needs.
 3. PROPOSE the destination, whether each operation copies or moves, preserved structure, verification, and recovery method. Expose any unresolved retention decision.
 4. Obtain appropriate write authorisation before creating an archive location or moving/copying material. Use procedure 6 for approved file operations.
-5. Archiving does not authorise deletion or a future purge. Do not invent a MATRIX-wide archive or retention policy.
+5. Archiving does not authorise deletion or a future purge. Do not invent a The Castle-wide archive or retention policy.
 
 ## 8. Destructive-action proposal
 
@@ -101,9 +101,9 @@ Use the same checks for an explicitly approved organisational copy or folder cre
 6. Mark only checked outcomes VERIFIED. Report inspected material, actual changes, exact paths, preserved material, unchanged scope, verification, uncertainties, and any useful next step.
 7. Save meaningful history in OUTPUT.md only when authorised. Temporary audits are task/output material, not durable memory; do not save every trivial inspection.
 
-## 10. Profile-wide sorting with the matrix-sorter skill
+## 10. Profile-wide sorting with the The Castle-sorter skill
 
-1. Load the `matrix-sorter` skill from `MATRIX\.opencode\skills\matrix-sorter\SKILL.md` and its reference files. Butler's own rules govern; the skill only extends reach and detail.
+1. Load the `The Castle-sorter` skill from `The Castle\.opencode\skills\The Castle-sorter\SKILL.md` and its reference files. Butler's own rules govern; the skill only extends reach and detail.
 2. Cam's standing approval covers read-only exploration of the whole `C:\Users\cam2t` profile: `Documents`, `Downloads`, `Pictures`, `Videos`, `Music` and the rest. Everything outside the profile needs approval. Every write, move, rename, create or delete needs approval.
 3. Work in a named mode — `SCAN`, `PLAN`, `EXECUTE`, `VERIFY` — and announce it. Scan and plan never write.
 4. Treat `C:\Users\cam2t\Documents\TO_SORT` as staging for undecidable material only, reached during an approved move. It is not a category home and not a destination during planning.

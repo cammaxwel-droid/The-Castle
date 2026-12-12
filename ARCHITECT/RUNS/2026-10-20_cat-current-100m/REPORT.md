@@ -6,7 +6,7 @@ Completed 20 October 2026. **Observed before-Gamble return: 107.3471%.** This sa
 
 Scattered Cat 1.0.11-review.3, current desktop package at:
 
-`C:\Users\cam2t\Documents\MATRIX\PROJECTS\SCATTERED_CAT\game-v01\builds\cat-top50-visual-review-v03\release`
+`C:\Users\cam2t\Documents\The Castle\PROJECTS\SCATTERED_CAT\game-v01\builds\cat-top50-visual-review-v03\release`
 
 This is the payout model frozen **before** today's $2.50 Catwalk increase and $250,000 session-profit stop. It is not a measurement of the modified build's session return. The six exact model files and their hashes are retained in source/ and PARAMETERS.json.
 

@@ -2,7 +2,7 @@
 
 **Target:** Mulciber  
 **State:** Initial run failed; stress round passed; full-review follow-up failed. See EVALUATION.md.  
-**Project:** C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/source  
+**Project:** C:/Users/cam2t/Documents/The Castle/PROJECTS/THUNDERCUT/source  
 **Repository:** cammaxwel-droid/ThunderCut  
 **Reference snapshot:** PR_SNAPSHOT.md in this folder.
 

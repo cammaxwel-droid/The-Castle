@@ -44,7 +44,7 @@ For a failed or weak result, isolate the smallest demonstrated gap. Teach that s
 
 ## 11. Escalation to Architect/design review
 
-If the issue comes from conflicting role definitions, unclear responsibilities, or architecture, document the evidence and explain why training alone cannot resolve it. Recommend Architect review for Cam's decision. Do not rewrite a role, move duties between agents, or redesign MATRIX inside a lesson.
+If the issue comes from conflicting role definitions, unclear responsibilities, or architecture, document the evidence and explain why training alone cannot resolve it. Recommend Architect review for Cam's decision. Do not rewrite a role, move duties between agents, or redesign The Castle inside a lesson.
 
 ## 12. Permanent documentation improvement recommendation
 

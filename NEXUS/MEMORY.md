@@ -32,7 +32,7 @@ Use this area for durable, useful context that helps Nexus work with Cam across 
 
 ## Active cross-chat work
 
-Use this section only when a creative task genuinely needs continuity across chats. Keep a compact note of its goal, actual progress, important decisions, supplied paths, and next step. Do not turn completed one-off tasks into permanent entries. Use the MATRIX handoff skill for the handoff format when Cam requests one.
+Use this section only when a creative task genuinely needs continuity across chats. Keep a compact note of its goal, actual progress, important decisions, supplied paths, and next step. Do not turn completed one-off tasks into permanent entries. Use the The Castle handoff skill for the handoff format when Cam requests one.
 
 No cross-chat task is recorded here yet.
 

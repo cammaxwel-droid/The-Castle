@@ -161,7 +161,7 @@ Routine implementation choices inside an authorised request can be made with jud
 
 Cam owns the creative decisions. Builders still need to be candid about technical limits, evidence and tradeoffs. Explain a conflict clearly and offer a workable way forward; agreement should never require pretending an untested result is proven.
 
-Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current MATRIX workspace instructions](#source-workspace).
+Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current The Castle workspace instructions](#source-workspace).
 
 ## 03 / Product & Business
 
@@ -207,7 +207,7 @@ Toolkit’s records distinguish the desktop layout, connected command routing, f
 
 This menu covers product and delivery judgement. It does not establish prices, revenue models, market positioning, sales forecasts or budgets. If commercial work is requested later, begin with Cam’s actual goals and evidence rather than filling the gap with assumptions.
 
-Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current MATRIX workspace instructions](#source-workspace), [Toolkit V5.1 Desktop — README](#source-toolkit-readme), [Toolkit Desktop — validation record](#source-toolkit-validation).
+Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current The Castle workspace instructions](#source-workspace), [Toolkit V5.1 Desktop — README](#source-toolkit-readme), [Toolkit Desktop — validation record](#source-toolkit-validation).
 
 ## 04 / How We Build
 
@@ -249,7 +249,7 @@ Stop and report exactly what the tool returned. Wait for Cam’s instruction. Do
 - **Creative acceptance** — Cam decides whether the result expresses the intended idea and feels right. Automated checks and a polished preview cannot make that decision for him.
 - **Release approval** — Installation, publication, distribution or adoption requires the relevant authorisation. A completed candidate or accepted design does not automatically grant it.
 
-Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current MATRIX workspace instructions](#source-workspace), [ThunderCut — preserve Cam’s game](#source-thundercut-rules), [Toolkit Desktop — validation record](#source-toolkit-validation).
+Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current The Castle workspace instructions](#source-workspace), [ThunderCut — preserve Cam’s game](#source-thundercut-rules), [Toolkit Desktop — validation record](#source-toolkit-validation).
 
 ## 05 / Before We Talk
 
@@ -319,7 +319,7 @@ REVIEW / APPROVAL BOUNDARY: [where to return to Cam]
 
 The value of this menu is in better judgement and better work. Cam’s current request and the relevant project’s current authority still determine what happens next.
 
-Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current MATRIX workspace instructions](#source-workspace).
+Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current The Castle workspace instructions](#source-workspace).
 
 ## Reading the evidence
 
@@ -344,13 +344,13 @@ The plan approved on 12 November 2026 consolidates Cam’s answers: inventive an
 
 <a id="source-workspace"></a>
 
-### Current MATRIX workspace instructions
+### Current The Castle workspace instructions
 
 *Current working authority*
 
 Preservation, scoped changes, current-source routing and authority, patient work, accurate reporting and separate approval. The persistent working preferences supplied by Cam in this chat also specify the 8 GB laptop, Git checks, one editing owner and approval gates.
 
-[C:/Users/cam2t/Documents/MATRIX/AGENTS.md](<C:/Users/cam2t/Documents/MATRIX/AGENTS.md>)
+[C:/Users/cam2t/Documents/The Castle/AGENTS.md](<C:/Users/cam2t/Documents/The Castle/AGENTS.md>)
 
 <a id="source-apoc"></a>
 
@@ -370,7 +370,7 @@ Supports the design/engineering and process-exploration context. Cam’s selecti
 
 Current source instructions identify application version 1.1.6 and protect scoped work, assets, mechanics, timing and the game’s full-motion decision. These project rules are not automatically transferred to other products.
 
-[C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/source/AGENTS.md](<C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/source/AGENTS.md>)
+[C:/Users/cam2t/Documents/The Castle/PROJECTS/THUNDERCUT/source/AGENTS.md](<C:/Users/cam2t/Documents/The Castle/PROJECTS/THUNDERCUT/source/AGENTS.md>)
 
 <a id="source-thundercut-image"></a>
 
@@ -380,7 +380,7 @@ Current source instructions identify application version 1.1.6 and protect scope
 
 Existing 1920 × 1080 verification capture, copied byte-for-byte. It records appearance at that point; it is not a current-version capture or a test of motion.
 
-[C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/full-motion-no-preference.png](<C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/full-motion-no-preference.png>)
+[C:/Users/cam2t/Documents/The Castle/PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/full-motion-no-preference.png](<C:/Users/cam2t/Documents/The Castle/PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/full-motion-no-preference.png>)
 
 <a id="source-toolkit-readme"></a>
 

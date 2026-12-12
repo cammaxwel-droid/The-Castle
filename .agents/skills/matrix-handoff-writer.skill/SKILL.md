@@ -1,9 +1,9 @@
 ---
-name: matrix-handoff-writer
-description: Draft or review concise, evidence-aware MATRIX briefs and copy-ready task handoffs for named agents such as Architect, Builder, and Executioner. Use when Cam asks to prepare, revise, or check instructions for an agent. Do not use to implement work or send messages.
+name: The Castle-handoff-writer
+description: Draft or review concise, evidence-aware The Castle briefs and copy-ready task handoffs for named agents such as Architect, Builder, and Executioner. Use when Cam asks to prepare, revise, or check instructions for an agent. Do not use to implement work or send messages.
 ---
 
-# MATRIX Handoff Writer
+# The Castle Handoff Writer
 
 Turn Cam’s current direction into a clear brief without expanding its scope or authority.
 

@@ -1,14 +1,14 @@
-# MATRIX STATUS
+# The Castle STATUS
 
 Targeted OpenCode agent-maintenance update: 2026-11-17. Cam confirmed
-Matrix as lead agent and Matriarch as agent-file maintainer. Startup routing
-and profiles cover Matrix and the ten existing specialist folders. This is
+The Castle as lead agent and Matriarch as agent-file maintainer. Startup routing
+and profiles cover The Castle and the ten existing specialist folders. This is
 not a new verification of the project snapshots below.
 All eleven profiles registered successfully in the live OpenCode service;
 source-path checks passed. Individual fresh-session behaviour is not yet
 tested. Exact changes and evidence: MATRIARCH/OUTPUT.md, 17 November entry.
 
-Targeted Matrix support update: 2026-11-07. Matrix's entry, startup routing
+Targeted The Castle support update: 2026-11-07. The Castle's entry, startup routing
 and continuity were reconciled. Other agent and project entries retain their
 own verification dates; this was not a new audit of every project.
 
@@ -70,20 +70,20 @@ Cam has archived AMY and ended active RAWR dolls work. There is no active AMY ca
 
 ## OPERATIONAL / STATUS NOTES
 
-### MATRIX — lead whole-workspace agent
+### The Castle — lead whole-workspace agent
 
-- Core files deployed on 6 November 2026; home is the MATRIX workspace root.
-- Cam confirmed Matrix as the lead agent above the other MATRIX agents on
-  17 November 2026. The OpenCode workspace default is `matrix`; Cam remains
-  final authority. See MATRIX_ROLE.md for the current hierarchy.
+- Core files deployed on 6 November 2026; home is the The Castle workspace root.
+- Cam confirmed The Castle as the lead agent above the other The Castle agents on
+  17 November 2026. The OpenCode workspace default is `The Castle`; Cam remains
+  final authority. See CASTLE_ROLE.md for the current hierarchy.
 - Learns the specialists' documented methods and performs assigned work across
-  disciplines herself. Entry point: [MATRIX.md](MATRIX.md).
+  disciplines herself. Entry point: [The Castle.md](The Castle.md).
 - Current continuity, main chat and verified results:
-  [MATRIX_MEMORY.md](MATRIX_MEMORY.md). Source coverage:
-  [MATRIX_CAPABILITIES.md](MATRIX_CAPABILITIES.md).
+  [CASTLE_MEMORY.md](CASTLE_MEMORY.md). Source coverage:
+  [CASTLE_CAPABILITIES.md](CASTLE_CAPABILITIES.md).
 - Supporting-file corrections completed on 7 November 2026. The isolated
   read-only workspace-map test passed after a ThunderCut version follow-up;
-  see MATRIX_MEMORY.md for evidence and limits. Broader capability and separate
+  see CASTLE_MEMORY.md for evidence and limits. Broader capability and separate
   operational acceptance are not established by this test.
 
 ### MATRIARCH
@@ -91,9 +91,9 @@ Cam has archived AMY and ended active RAWR dolls work. There is no active AMY ca
 - Status: OPERATIONAL.
 - The existing role was updated in place with Cam’s approval on
   2026-10-24; it is not a new agent or version.
-- Scope includes MATRIX structure, governance and the agent lifecycle.
+- Scope includes The Castle structure, governance and the agent lifecycle.
 - On 17 November 2026, Cam confirmed her responsibility for maintaining
-  agent Markdown and OpenCode profiles beneath Matrix's lead role.
+  agent Markdown and OpenCode profiles beneath The Castle's lead role.
 - Role and authority: MATRIARCH/ROLE.md. Current assignments belong in
   Matriarch’s own current records.
 
@@ -135,7 +135,7 @@ Cam has archived AMY and ended active RAWR dolls work. There is no active AMY ca
 
 * Power-Up fresh-session acceptance (2026-09-29): PASS WITH ISSUES
 * Acceptance criteria: SATISFIED
-* Issues: START_HERE.md contained simplified pre-Power-Up Builder guidance; MATRIX_STATUS.md had not recorded the acceptance result.
+* Issues: START_HERE.md contained simplified pre-Power-Up Builder guidance; CASTLE_STATUS.md had not recorded the acceptance result.
 * Both were documentation/status consistency issues, not acceptance-blocking Architect defects.
 
 Architect retains its authorised design and build capabilities.
@@ -156,9 +156,9 @@ recipient and scope of each assignment.
 ### FEMINIE
 
 - Earlier project setup and an approved first experiment were recorded
-  in the October MATRIX snapshot.
+  in the October The Castle snapshot.
 - Later FEMINIE development records and candidate builds exist outside
-  MATRIX, under the Codex development workspace.
+  The Castle, under the Codex development workspace.
 - The 2026-10-31 handoff records Cam’s acceptance of the Mask Clarity
   candidate and describes a separate proposed usability review.
 - Current build, review and release status: check FEMINIE’s own current

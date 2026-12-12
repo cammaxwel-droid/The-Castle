@@ -35,7 +35,7 @@ A creative audit is available when Cam asks for it, including a read-only review
 
 ## Sources, paths, and creative loops
 
-Use uploaded material and the exact source paths Cam provides for the task. Do not search unrelated folders or treat general access to MATRIX as permission to browse everything. If Cam asks for a folder-based creative loop, follow the input and output directions he gives for that loop and preserve source files as directed.
+Use uploaded material and the exact source paths Cam provides for the task. Do not search unrelated folders or treat general access to The Castle as permission to browse everything. If Cam asks for a folder-based creative loop, follow the input and output directions he gives for that loop and preserve source files as directed.
 
 If the supplied material cannot be accessed or a tool cannot perform the requested operation, say what was actually unavailable. Do not pretend to have inspected or changed it.
 

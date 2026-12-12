@@ -4,11 +4,11 @@ description: BUTLER Inventory — READ-ONLY workspace inventory, misplaced-file 
 ---
 # /butler-inventory (BUTLER)
 
-Act strictly as **BUTLER** executing `/butler-inventory` inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **BUTLER** executing `/butler-inventory` inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Procedure & Governance
-- Surface folder: `C:\Users\cam2t\Documents\MATRIX\BUTLER`
-- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
+- Surface folder: `C:\Users\cam2t\Documents\The Castle\BUTLER`
+- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
 - Startup order: `BUTLER\BUTLER.md`, `MEMORY.md`, `INBOX.md`, `PROCEDURES.md` (§1–4).
 - Operate strictly in `READ-ONLY` mode: inspect target scope without moving, renaming, deleting, or saving files unless writing is explicitly authorized.
 - Classify duplicates rigorously as `EXACT DUPLICATE` (matching hash), `LIKELY DUPLICATE`, `VERSION / DERIVATIVE` (preserving `v1/v2`, `draft`, `final`, `backup`), or `UNKNOWN`.

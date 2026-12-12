@@ -10,7 +10,7 @@ These are written working procedures, not executable software. Start from the qu
 4. Compare content and provenance; separate what a source states from what Librarian infers.
 5. Return the answer, strongest source paths, status, and any material uncertainty. Stop.
 
-Use **FOUND** when sources answer the request; **PARTIALLY FOUND** when only part is supported; **NOT FOUND** after a bounded, described search; **CONFLICTING** when sources disagree; and **UNCERTAIN** when authority or meaning cannot be established. Use **CURRENT**, **SUPERSEDED**, **PROPOSED**, and **APPROVED** only when evidence supports them. A `NOT FOUND` result describes the searched scope, not proof that nothing exists anywhere in MATRIX.
+Use **FOUND** when sources answer the request; **PARTIALLY FOUND** when only part is supported; **NOT FOUND** after a bounded, described search; **CONFLICTING** when sources disagree; and **UNCERTAIN** when authority or meaning cannot be established. Use **CURRENT**, **SUPERSEDED**, **PROPOSED**, and **APPROVED** only when evidence supports them. A `NOT FOUND` result describes the searched scope, not proof that nothing exists anywhere in The Castle.
 
 ## 1. Quick source lookup
 

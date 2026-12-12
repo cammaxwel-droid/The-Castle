@@ -2,9 +2,9 @@
   "status": "DESIGN_STAGE_SIMULATION_NOT_CERTIFIED",
   "scenario": "d",
   "source": {
-    "accepted": "C:\\Users\\cam2t\\Documents\\MATRIX\\PROJECTS\\SCATTERED_CAT\\game-v01\\builds\\cat-top25-grand-review-v01\\src",
-    "reviewConfig": "C:\\Users\\cam2t\\Documents\\MATRIX\\PROJECTS\\SCATTERED_CAT\\game-v01\\builds\\cat-top50-tower-design-review-v01\\src\\cat-test-config.js",
-    "script": "C:\\Users\\cam2t\\Documents\\MATRIX\\ARCHITECT\\SCATTERED_CAT_BOARD_DISTRIBUTION_STUDY_2026-10-13\\runner.cjs",
+    "accepted": "C:\\Users\\cam2t\\Documents\\The Castle\\PROJECTS\\SCATTERED_CAT\\game-v01\\builds\\cat-top25-grand-review-v01\\src",
+    "reviewConfig": "C:\\Users\\cam2t\\Documents\\The Castle\\PROJECTS\\SCATTERED_CAT\\game-v01\\builds\\cat-top50-tower-design-review-v01\\src\\cat-test-config.js",
+    "script": "C:\\Users\\cam2t\\Documents\\The Castle\\ARCHITECT\\SCATTERED_CAT_BOARD_DISTRIBUTION_STUDY_2026-10-13\\runner.cjs",
     "sha256": {
       "model": "3c3d505d9d809fe23deeadf0eed15edf71cf33573c707b991cbaa4ab65cc49d8",
       "paytable": "a12bba7aabcba8e76470dd40883a19bf76cfc5749685bc70ee12c4d888b05f2e",

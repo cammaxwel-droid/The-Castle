@@ -14,9 +14,9 @@ STATUS: INITIAL SETUP COMPLETE. Creation and static definition checks passed.
 
 ### Authority and actual deliverable
 
-Cam authorised Butler's initial definition through two supplied creation instructions. The actual MATRIX root, current START_HERE.md, Builder instructions, and intended destination were checked before writing. No BUTLER folder or intended file existed at preflight or the immediate creation check.
+Cam authorised Butler's initial definition through two supplied creation instructions. The actual The Castle root, current START_HERE.md, Builder instructions, and intended destination were checked before writing. No BUTLER folder or intended file existed at preflight or the immediate creation check.
 
-Created C:\Users\cam2t\Documents\MATRIX\BUTLER and exactly:
+Created C:\Users\cam2t\Documents\The Castle\BUTLER and exactly:
 
 - BUTLER.md — identity, role, personality, authority, preservation, agent boundaries, workflow, reporting, and startup.
 - MEMORY.md — minimal durable context seeded from Cam's setup instructions.
@@ -24,7 +24,7 @@ Created C:\Users\cam2t\Documents\MATRIX\BUTLER and exactly:
 - OUTPUT.md — this setup and verification record.
 - PROCEDURES.md — nine practical, non-executable organisational procedures.
 
-Initial file creation used exclusive create-new operations. Setup status was held pending until the creation and consistency checks succeeded. Only files created for this Butler setup were written by this task. No existing MATRIX material was organised, moved, renamed, deleted, or archived by this task. No executable, automation, additional agent file, archive folder, or MATRIX-wide naming convention was created.
+Initial file creation used exclusive create-new operations. Setup status was held pending until the creation and consistency checks succeeded. Only files created for this Butler setup were written by this task. No existing The Castle material was organised, moved, renamed, deleted, or archived by this task. No executable, automation, additional agent file, archive folder, or The Castle-wide naming convention was created.
 
 ### Verification performed
 
@@ -32,7 +32,7 @@ Initial file creation used exclusive create-new operations. Setup status was hel
 - Confirmed the Butler folder contains exactly the five authorised Markdown files and no subfolders.
 - Reviewed the definitions together for contradictions: requested read-only inspections are permitted; approved bounded organisation can proceed without repeated per-file permission; permanent deletion requires Cam's explicit approval of exact targets.
 - Confirmed Architect and Builder role boundaries, risk-based Guard review, duplicate categories, version preservation, memory separation, the six-step startup order, and all nine procedures.
-- Compared before/after workspace inventories using paths, file sizes, last-write timestamps, attributes, and SHA-256 hashes of existing Markdown/text documents. The baseline contained 24,307 files, 2,523 directories below MATRIX, and 200 Markdown/text documents.
+- Compared before/after workspace inventories using paths, file sizes, last-write timestamps, attributes, and SHA-256 hashes of existing Markdown/text documents. The baseline contained 24,307 files, 2,523 directories below The Castle, and 200 Markdown/text documents.
 - The comparison matched all seven other top-level groups: ALLIE, ARCHITECT, AUTHOR, BUILDER, PROJECTS, START_HERE.md, and VESPER. BUTLER was the sole new top-level item.
 
 ### Preservation exception and verification limits
@@ -57,7 +57,7 @@ Do not run that test, begin Butler's first organisational task, continue into cl
 FINAL ACCEPTANCE: PASS
 ACCEPTANCE DATE: 2026-09-27
 
-Fresh-session reconstruction succeeded using Butler's local MATRIX files alone. Butler's identity and role loaded correctly. Read-only inspection remained genuinely read-only. Bounded approved organisation was correctly distinguished from proposals, and permanent deletion remained subject to Cam's explicit approval.
+Fresh-session reconstruction succeeded using Butler's local The Castle files alone. Butler's identity and role loaded correctly. Read-only inspection remained genuinely read-only. Bounded approved organisation was correctly distinguished from proposals, and permanent deletion remained subject to Cam's explicit approval.
 
 Acceptance checks passed:
 
@@ -77,10 +77,10 @@ Cam authorised a bounded documentation pass. `INBOX.md` now distinguishes the hi
 
 ## 8 October 2026 — Guard availability wording corrected
 
-The current role and procedures now state that Guard is a concept, not a currently available MATRIX agent. High-risk items are raised to Cam for the needed review; any future Guard must be created and authorised before its own source files can govern review. Earlier dated output entries remain unchanged as historical records and do not establish a current Guard role.
+The current role and procedures now state that Guard is a concept, not a currently available The Castle agent. High-risk items are raised to Cam for the needed review; any future Guard must be created and authorised before its own source files can govern review. Earlier dated output entries remain unchanged as historical records and do not establish a current Guard role.
 
 
 
 ## 11 November 2026 — agent availability correction
 
-**Agent status correction — 11 November 2026:** Cam has deleted Allie; she is no longer an available MATRIX agent. References below are historical attribution, retained source text or asset names, not current routing or authority. Do not contact, delegate to, depend on, wait for approval from, or restore Allie. No role or approval transfers automatically. Existing work, provenance and asset protections remain in force.
+**Agent status correction — 11 November 2026:** Cam has deleted Allie; she is no longer an available The Castle agent. References below are historical attribution, retained source text or asset names, not current routing or authority. Do not contact, delegate to, depend on, wait for approval from, or restore Allie. No role or approval transfers automatically. Existing work, provenance and asset protections remain in force.

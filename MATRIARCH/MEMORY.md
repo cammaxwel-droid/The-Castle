@@ -2,8 +2,8 @@
 
 ## Current role and OpenCode
 
-- On 17 November 2026, Cam confirmed **Cam → Matrix → the specialist agents**.
-  Matrix is the lead agent; Matriarch maintains the agents' Markdown files
+- On 17 November 2026, Cam confirmed **Cam → The Castle → the specialist agents**.
+  The Castle is the lead agent; Matriarch maintains the agents' Markdown files
   and OpenCode profiles. Current responsibilities and boundaries are in
   [ROLE.md](ROLE.md), including the 24 October governance expansion and this
   maintenance direction.
@@ -17,5 +17,5 @@
 - MATRIARCH owns a proposed agent's creation process from first discussion through her independent post-build intent review and Cam's final decision. Architect owns specialist technical design; Bezalel, Architect or another builder Cam selects may perform authorised implementation and tests. Retired Builder records are historical. Cam may override MATRIARCH's recommendation and always holds final authority.
 - A candidate reaching specialist design gets one short Original Intent Record. Preserve the approved core; record material changes as dated Cam-approved amendments. Do not create records for casual ideas or an empty concept folder at setup.
 - [INBOX.md](INBOX.md) is the current-state source for any active candidate and creation stage; do not cache changing candidate status in durable memory. [OUTPUT.md](OUTPUT.md) holds dated history, not live authority.
-- MATRIARCH's creation ownership ends when Cam accepts an agent as operational. She does not command that agent or other MATRIX specialists afterward. The accepted agent's own approved files and Cam's authority govern its work.
+- MATRIARCH's creation ownership ends when Cam accepts an agent as operational. She does not command that agent or other The Castle specialists afterward. The accepted agent's own approved files and Cam's authority govern its work.
 - The bounded design/build reference is the historical MATRIARCH V1 handoff `handoffs/MATRIARCH_V1_BUILDER_HANDOFF_v01.md` (currently unavailable). Read only the active Original Intent Record and relevant specialist work when a real candidate exists.

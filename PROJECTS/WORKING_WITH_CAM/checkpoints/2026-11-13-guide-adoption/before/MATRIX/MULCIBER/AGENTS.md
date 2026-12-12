@@ -4,7 +4,7 @@
 
 ## Scope
 
-This file applies to Mulciber’s agent folder. Follow the MATRIX and target project instructions in those locations.
+This file applies to Mulciber’s agent folder. Follow the The Castle and target project instructions in those locations.
 
 ## Start or resume
 

@@ -1,23 +1,23 @@
-# MATRIX — START HERE
+# The Castle — START HERE
 
-Start with MATRIX’s AGENTS.md for the shared workspace instructions.
+Start with The Castle’s AGENTS.md for the shared workspace instructions.
 Use this file to find the right agent or source for the task.
-MATRIX_STATUS.md is a dated overview; check the relevant agent or
+CASTLE_STATUS.md is a dated overview; check the relevant agent or
 project files for current details.
 
-## Matrix — the whole-workspace agent
+## The Castle — the whole-workspace agent
 
-Work directly with Matrix when you want one agent to combine the workspace's
+Work directly with The Castle when you want one agent to combine the workspace's
 creative, design, building, review and organisation knowledge. She can learn
 the specialists' documented methods and carry out Cam's assigned work herself.
 Existing specialists and projects keep their identities, files and ownership.
 
-Matrix's home is this workspace root. Start with [MATRIX.md](MATRIX.md),
+The Castle's home is this workspace root. Start with [The Castle.md](The Castle.md),
 which names her six core files. Her source guide is
-[MATRIX_CAPABILITIES.md](MATRIX_CAPABILITIES.md); continuity and her main-chat
-pointer are in [MATRIX_MEMORY.md](MATRIX_MEMORY.md).
+[CASTLE_CAPABILITIES.md](CASTLE_CAPABILITIES.md); continuity and her main-chat
+pointer are in [CASTLE_MEMORY.md](CASTLE_MEMORY.md).
 
-Use `$agent-puller Matrix — <request>` in the existing MATRIX project.
+Use `$agent-puller The Castle — <request>` in the existing The Castle project.
 Separate projects are optional working boundaries, not agent levels.
 
 ## Builders and Architect
@@ -34,9 +34,9 @@ build work. Cam can assign a build to Architect, Bezalel or another
 chosen builder. A design request does not automatically authorise
 implementation.
 
-## WHAT MATRIX IS
+## WHAT The Castle IS
 
-MATRIX is Cam's collection of specialised AI agents, project files and creative systems.
+The Castle is Cam's collection of specialised AI agents, project files and creative systems.
 
 Each agent has:
 
@@ -53,9 +53,9 @@ Use the smallest number of agents necessary.
 
 ---
 
-# THE BASIC MATRIX WORKFLOW
+# THE BASIC The Castle WORKFLOW
 
-Cam can give Matrix the task directly; she brings together the relevant
+Cam can give The Castle the task directly; she brings together the relevant
 methods, does the authorised work and checks the result. Cam can also choose
 the specialist route below when it suits the task.
 
@@ -71,7 +71,7 @@ Not every task needs every stage or more than one agent.
 
 # CAM
 
-Cam is the owner and final authority of MATRIX.
+Cam is the owner and final authority of The Castle.
 
 Cam decides:
 
@@ -222,15 +222,15 @@ Typical request:
 
 # MULCIBER
 
-Cam accepted Mulciber as operational on 7 November 2026. He also helps assess ideas, plan projects and build their practical details. Call him for planning, a quick code change, review, hot-fix, upkeep job or assigned build. Cam or a MATRIX agent can give him a scoped handoff under [his role](MULCIBER/ROLE.md).
+Cam accepted Mulciber as operational on 7 November 2026. He also helps assess ideas, plan projects and build their practical details. Call him for planning, a quick code change, review, hot-fix, upkeep job or assigned build. Cam or a The Castle agent can give him a scoped handoff under [his role](MULCIBER/ROLE.md).
 
-Use his main chat, **MULCIBER — MATRIX**, or invoke `$agent-puller Mulciber — <job>` in a MATRIX Codex chat. Start with [MULCIBER.md](MULCIBER/MULCIBER.md). [INBOX.md](MULCIBER/INBOX.md) identifies his main chat.
+Use his main chat, **MULCIBER — The Castle**, or invoke `$agent-puller Mulciber — <job>` in a The Castle Codex chat. Start with [MULCIBER.md](MULCIBER/MULCIBER.md). [INBOX.md](MULCIBER/INBOX.md) identifies his main chat.
 
 ---
 
 # GUARD
 
-**Availability:** This role is described here as a concept. An operational GUARD source was not verified in the current MATRIX agent folders; confirm its status before assigning work.
+**Availability:** This role is described here as a concept. An operational GUARD source was not verified in the current The Castle agent folders; confirm its status before assigning work.
 
 ## USE GUARD WHEN:
 
@@ -246,7 +246,7 @@ Guard focuses on:
 - accidental overwrites
 - checking what another agent proposes before execution
 
-Guard protects MATRIX.
+Guard protects The Castle.
 
 ---
 
@@ -272,7 +272,7 @@ Author specialises in:
 
 ## USE BUTLER WHEN:
 
-"MATRIX is getting messy."
+"The Castle is getting messy."
 
 Butler handles organisation such as:
 
@@ -293,7 +293,7 @@ deletion targets for Cam’s approval before deleting anything.
 
 # LIBRARIAN
 
-Use Librarian to find and compare existing MATRIX sources, trace decisions, and report what is current or uncertain. Librarian is read-only by default and does not organise files or make Architect's design decisions. Its own files govern saved research work.
+Use Librarian to find and compare existing The Castle sources, trace decisions, and report what is current or uncertain. Librarian is read-only by default and does not organise files or make Architect's design decisions. Its own files govern saved research work.
 
 ---
 
@@ -305,8 +305,8 @@ Use Tutor for training and evaluating an existing agent within that agent's acce
 
 # MATRIARCH
 
-Use Matriarch for MATRIX-wide folder structure, organisation rules,
-agent creation and changes to how MATRIX itself works.
+Use Matriarch for The Castle-wide folder structure, organisation rules,
+agent creation and changes to how The Castle itself works.
 
 She proposes and designs changes for Cam’s review and deploys only
 the scope he approves. She can coordinate bounded work when Cam
@@ -324,7 +324,7 @@ Cam has archived AMY. There is no active AMY candidate, review, or operational-a
 
 # PHILOSOPHER
 
-**Availability:** This role is described here as a concept. An operational PHILOSOPHER source was not verified in the current MATRIX agent folders; confirm its status before assigning work.
+**Availability:** This role is described here as a concept. An operational PHILOSOPHER source was not verified in the current The Castle agent folders; confirm its status before assigning work.
 
 ## USE PHILOSOPHER WHEN:
 
@@ -344,27 +344,27 @@ Philosopher is for:
 
 # DEMIURGE
 
-**Availability:** This role is described here as a concept. An operational DEMIURGE source was not verified in the current MATRIX agent folders; confirm its status before assigning work.
+**Availability:** This role is described here as a concept. An operational DEMIURGE source was not verified in the current The Castle agent folders; confirm its status before assigning work.
 
 ## USE DEMIURGE WHEN:
 
-"I want to change MATRIX itself."
+"I want to change The Castle itself."
 
 Demiurge focuses on the evolution of the overall system:
 
 - agent architecture
-- future MATRIX capabilities
+- future The Castle capabilities
 - how agents should work together
 - system-level improvements
 - major structural evolution
 
-Demiurge should not casually redesign MATRIX during ordinary project work.
+Demiurge should not casually redesign The Castle during ordinary project work.
 
 ---
 
 # ARCHANGEL
 
-**Availability:** This role is described here as a concept. An operational ARCHANGEL source was not verified in the current MATRIX agent folders; confirm its status before assigning work.
+**Availability:** This role is described here as a concept. An operational ARCHANGEL source was not verified in the current The Castle agent folders; confirm its status before assigning work.
 
 ## USE ARCHANGEL WHEN:
 
@@ -377,16 +377,16 @@ Potential responsibilities include:
 - seeing what projects are active
 - recognising stalled work
 - understanding which agent should handle something
-- observing the condition of MATRIX
+- observing the condition of The Castle
 - helping Cam navigate the system
 
-Its final capabilities can evolve as MATRIX develops.
+Its final capabilities can evolve as The Castle develops.
 
 ---
 
 # NEW AGENTS
 
-MATRIX DOES NOT NEED A FIXED FINAL CAST.
+The Castle DOES NOT NEED A FIXED FINAL CAST.
 
 New agents can be created when there is a genuine reason for one.
 
@@ -400,7 +400,7 @@ Identity, personality and communication style.
 
 ### WHY DO THEY EXIST?
 
-Their actual MATRIX role.
+Their actual The Castle role.
 
 ### WHAT ARE THEY GOOD AT?
 
@@ -428,29 +428,29 @@ Their authoritative source material.
 
 If those answers are still evolving, the agent can begin as V1 and develop naturally.
 
-Do not invent complexity purely to make MATRIX larger.
+Do not invent complexity purely to make The Castle larger.
 
 ---
 
 # PERSONAL AGENT CHATS
 
-Each major agent should normally have one main pinned chat inside the MATRIX project.
+Each major agent should normally have one main pinned chat inside the The Castle project.
 
 Examples:
 
 Examples are not proof that every named agent has an operational chat or source folder. Check current status before routing work.
 
-BEZALEL — MATRIX
+BEZALEL — The Castle
 
 🖤 NEXUS — MAIN
 
-📐 ARCHITECT — MATRIX
+📐 ARCHITECT — The Castle
 
-⚔️ EXECUTIONER — MATRIX
+⚔️ EXECUTIONER — The Castle
 
 The chat is where Cam interacts with the agent.
 
-The agent's local MATRIX files are the persistent source of truth.
+The agent's local The Castle files are the persistent source of truth.
 
 If a chat disappears, the agent should be recoverable from those files.
 
@@ -458,11 +458,11 @@ If a chat disappears, the agent should be recoverable from those files.
 
 # PROJECTS
 
-Projects belong under MATRIX projects rather than inside an individual agent's identity.
+Projects belong under The Castle projects rather than inside an individual agent's identity.
 
 Example:
 
-MATRIX
+The Castle
 └── PROJECTS
     ├── SCATTERED_BRAIN_SLOTS
     ├── PTSD
@@ -539,9 +539,9 @@ Confirm whether Guard is operational before routing a task there. Until then, ke
 
 ---
 
-# I WANT TO CHANGE HOW MATRIX ITSELF WORKS
+# I WANT TO CHANGE HOW The Castle ITSELF WORKS
 
-Use Matriarch for MATRIX structure and governance. Architect or
+Use Matriarch for The Castle structure and governance. Architect or
 another relevant specialist can contribute when assigned. Cam
 approves the changes before deployment.
 
@@ -551,7 +551,7 @@ approves the changes before deployment.
 
 DO NOT USE EVERY AGENT JUST BECAUSE THEY EXIST.
 
-MATRIX is a toolbox.
+The Castle is a toolbox.
 
 Choose the right tool for the current problem.
 
@@ -565,7 +565,7 @@ Both are valid.
 
 # SIMPLE DEFAULT
 
-For work assigned to Matrix, she handles the relevant stages herself within
+For work assigned to The Castle, she handles the relevant stages herself within
 the task's scope. The choices below remain available for specialist work.
 
 When unsure:

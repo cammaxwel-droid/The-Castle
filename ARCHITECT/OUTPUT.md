@@ -129,7 +129,7 @@ Extend the existing Builder instructions so Builder performs app, video, graphic
 Deliver actual built artifacts and verified outcomes from Cam's requests or approved Architect plans.
 
 ### PLAN
-Keep the existing Builder and MATRIX structure. Extend Builder's operating instructions with practical implementation routes, direct-request intake, artifact verification, tool limits, and clear blocker reporting.
+Keep the existing Builder and The Castle structure. Extend Builder's operating instructions with practical implementation routes, direct-request intake, artifact verification, tool limits, and clear blocker reporting.
 
 ### SAFETY CONSTRAINTS
 Preserve all existing content and structures. No unrelated project edits, new agents, redesigns, deletions, renames, or moves. Existing media sources remain protected. A future build needs its own concrete brief; this capability work is not approval to invent one.
@@ -520,7 +520,7 @@ The handoff contains exact source, scope, rules, artwork/audio, deliverables, pr
 - Result: **PASS WITH ISSUES**. Acceptance criteria: **SATISFIED**. Do not restate the historical test result as an unqualified PASS.
 - Verified: substantial game-design authority; design-stage prototype/demo and playable-skeleton authority; design-stage simulation and experimentation authority; Builder's substantial implementation and production boundary; authoritative-source investigation and fallback behaviour; Architect's ownership of its assigned substantial design process, subject to Cam's final approval.
 - Current state reconstructed correctly: no active Architect design assignment; Builder exists; old Builder/Jester setup priorities are historical. Earlier Architect history and dated handoffs remain preserved.
-- Issues recorded by the test: START_HERE.md contained simplified pre-Power-Up Builder guidance, and MATRIX_STATUS.md had not recorded the acceptance result. These were documentation/status consistency issues, not acceptance-blocking Architect defects. No acceptance-blocking Architect issue remains.
+- Issues recorded by the test: START_HERE.md contained simplified pre-Power-Up Builder guidance, and CASTLE_STATUS.md had not recorded the acceptance result. These were documentation/status consistency issues, not acceptance-blocking Architect defects. No acceptance-blocking Architect issue remains.
 
 
 
@@ -535,7 +535,7 @@ The handoff contains exact source, scope, rules, artwork/audio, deliverables, pr
 ## 2026-09-30 — Scattered Cat merge/Grand and two-bonus design revision
 
 - Cam explicitly approved reducing ordinary merge pay to 6¢/14¢/28¢/56¢ per extra connected cat at a $1 bet, keeping Major at 250× bet, and making Grand a fixed $250,000 at every bet. He also authorised implementation and groundwork for Nine Lives and a second, two-board Split Reality bonus.
-- Architect updated the editable Scattered Cat player source and created a separate versioned 1.0.7 design QA executable. The current desktop shortcut, earlier releases, original artwork/audio and unrelated MATRIX projects were preserved. The existing nine-real-rank-4 opening Grand remains; Split Reality adds a second, far rarer Grand route.
+- Architect updated the editable Scattered Cat player source and created a separate versioned 1.0.7 design QA executable. The current desktop shortcut, earlier releases, original artwork/audio and unrelated The Castle projects were preserved. The existing nine-real-rank-4 opening Grand remains; Split Reality adds a second, far rarer Grand route.
 - Third merge into rank 5 opens Nine Lives except for rare highlighted shape IDs NL-09–NL-15, which open 3–10 free spins on two visible 3×3 bonus boards. Nine Lives has a provisional random 0×/0.5×/1×/2× extra award. Split Reality provisionally locks every visible rank-4 landing, pays 0.2× bet per new lock, and awards fixed Grand when all 18 cells are locked. These bonus payouts and the 7% bonus rank-4 chance are Architect prototype choices for Cam's review, not independently approved final maths. Results are determined before presentation; Auto pauses and wins remain gamble eligible.
 - A replay of 10,000,000 recorded paid-spin outcomes reconciled the earlier audit's base-spin counts and measured 836,674 Nine Lives and 79,924 Split Reality triggers. Sampled before-Gamble return: 119.25%/$1, 101.75%/$2, 91.25%/$5, 87.75%/$10. No bonus Grand appeared in that sample. The model demonstrates one reachable two-board Grand seed and estimates that additional Grand route around one in 169 million paid spins. Simulation is not certified theoretical RTP. Fixed Grand across bets leaves an unresolved mathematical balance issue; no hidden denial or unapproved odds change was introduced.
 - Browser source and packaged Windows QA tests passed for approved paytable at all four bets, base Major/Grand, $250,000 Grand settlement at $1 and $10, Nine Lives, Split Reality, bonus Grand, Half Gamble, yarn, bank-on-Spin, Auto/Space, desktop and narrow layout, and page error checks. Actual screenshots were inspected. Package manifest integrity was checked. Handoff: `PROJECTS/SCATTERED_CAT/game-v01/CURRENT_DESIGN_REVISION.md`; build: `PROJECTS/SCATTERED_CAT/game-v01/builds/cat-bonus-design-qa-v01/Scattered Cat.exe`; replay: `PROJECTS/SCATTERED_CAT/game-v01/evidence/bonus-v01/math-10m.json`. This is a playable design reference, not balanced production delivery.
@@ -577,7 +577,7 @@ The handoff contains exact source, scope, rules, artwork/audio, deliverables, pr
 
 - Cam approved a Grand of **$250,000 at a $10 bet, scaled by bet** ($25,000/$50,000/$125,000/$250,000 at $1/$2/$5/$10), and set a **below-92% before-Gamble design ceiling**. Architect recorded this as a play-credit demo design revision for Builder in `ARCHITECT/SCATTERED_CAT_GRAND_DEMO_REVISION_v01.md`. Both existing Grand routes use the same 25,000×-bet amount; Major and other approved mechanics remain unchanged.
 - The earlier top-25 handoff's ~85.97817% figure is an analytical projection under the previous 2,500× Grand, not an integrated result for the new prize. The revised planning estimate is **about 90.5% before Gamble**, accounting for the ten-million-spin sample's low opening-Grand count relative to its calculated probability. It is not certified RTP or a guarantee that the integrated game stays below 92%; Builder must verify the complete math and report discrepancies without silent retuning.
-- The larger prize is **demo-only pending jurisdiction-specific regulatory assessment**. A below-92% projection by itself does not establish real-money compliance. No game source, build, desktop app, artwork, audio or unrelated MATRIX file was modified for this design record.
+- The larger prize is **demo-only pending jurisdiction-specific regulatory assessment**. A below-92% projection by itself does not establish real-money compliance. No game source, build, desktop app, artwork, audio or unrelated The Castle file was modified for this design record.
 
 
 - V0.2 task **`task-8b54a0a6f7ba401da4c1454b2810f2ce`** was recorded under Cam's direction, with Architect as owner. It passed **DISCUSSING → DESIGNING → READY FOR BUILDER REVIEW** on design revision **`task-8b54a0a6f7ba401da4c1454b2810f2ce-design-r1`**. The only prospective write boundary is a new isolated Cat review-build directory under `game-v01/builds`.
@@ -594,7 +594,7 @@ The handoff contains exact source, scope, rules, artwork/audio, deliverables, pr
 ## 2026-10-01 — Scattered Cat “SPINNING” overlay correction technically verified
 
 - Builder's focused source/packaged test passed eight checks across normal and reduced-motion settings, with two consecutive spins each. Architect inspected the report, confirmed the reel/landing animation selectors remain, compared the pre/post manifests (only packaged CSS and verification document differ), and independently checked all 220 current package hashes with zero mismatches.
-- Architect's focused technical review passed. Cam's playable visual acceptance is separate, so the task remains at **TASK OWNER REVIEW**, not ACCEPTED or CLOSED. No game, build, shortcut or unrelated MATRIX file was changed by Architect during this review; only Architect's review, inbox and historical output were updated.
+- Architect's focused technical review passed. Cam's playable visual acceptance is separate, so the task remains at **TASK OWNER REVIEW**, not ACCEPTED or CLOSED. No game, build, shortcut or unrelated The Castle file was changed by Architect during this review; only Architect's review, inbox and historical output were updated.
 
 
 - Cam stated that he was very happy with the corrected build. Architect recorded that playable approval alongside the technical review, moved V0.2 task `task-8b54a0a6f7ba401da4c1454b2810f2ce` from **TASK OWNER REVIEW → ACCEPTED**, then completed the final checkpoint and historical-preservation record and moved **ACCEPTED → CLOSED**. The task's approved design revision remained `task-8b54a0a6f7ba401da4c1454b2810f2ce-design-r1`.
@@ -605,9 +605,9 @@ The handoff contains exact source, scope, rules, artwork/audio, deliverables, pr
 - Cam rejected Architect's earlier MATRIARCH design direction and supplied a replacement brief: MATRIARCH must own the **end-to-end agent-creation lifecycle** and retain original purpose, identity and intent through Architect design, Builder implementation, her separate review and Cam's final acceptance. Architect owns technical/system design within that lifecycle, not the whole creation process. The locked creative source remains `MATRIARCH/MATRIARCH.md`.
 - Architect presented a lightweight revised proposal: one role/operations file, current inbox, durable memory, append-only output and on-demand Original Intent Records for developed candidate agents. It uses broad stages, optional specialist support, a separate MATRIARCH post-build intent review, and release of authority once an agent becomes operational. Cam replied **“Approved.”**
 
-## 2026-10-04 — MATRIX agent current-state reconciliation
+## 2026-10-04 — The Castle agent current-state reconciliation
 
-- Cam requested an audit of existing MATRIX agents other than Builder and Allie, approved the file-by-file correction proposal, then authorised Pass 3 implementation. This was a documentation correction, not an agent redesign.
+- Cam requested an audit of existing The Castle agents other than Builder and Allie, approved the file-by-file correction proposal, then authorised Pass 3 implementation. This was a documentation correction, not an agent redesign.
 - Preserved all earlier setup and acceptance records. No Builder or Allie files were edited; all 16 protected files matched their pre/post SHA-256 hashes. No AMY identity/role file or project file was edited by this reconciliation. MATRIARCH's identity and accepted role were untouched; her memory was corrected after her active AMY review became idle.
 - Focused current-state assertions passed; inspected local links in the changed documents resolved. This was a source-level continuity check, not a new independent fresh-session acceptance test for every agent. No new agent, project, role authority, or operational acceptance was created.
 
@@ -620,7 +620,7 @@ The handoff contains exact source, scope, rules, artwork/audio, deliverables, pr
 ## 2026-10-19 — Builder V1 and V2 capabilities integrated into Architect
 
 - **TASK / APPROVED SCOPE:** Cam directly requested integration of Builder's Markdown files so the existing Architect possesses Builder's powers. Cam clarified Builder V1, then explicitly added Builder V2. Both versions are sources; Architect's identity, established design authority, and Cam's preservation rules remain.
-- **FILES CHANGED:** Updated `ARCHITECT/ARCHITECT.md`, `ARCHITECT/MEMORY.md`, `ARCHITECT/INBOX.md`, this `ARCHITECT/OUTPUT.md`, `START_HERE.md`, and `MATRIX_STATUS.md`; added `ARCHITECT/TOOLS.md`. The active role now covers substantial implementation, integration, apps/games/websites/code, graphics/video/sound, verification, packaging and delivery without requiring a separate Builder handoff for Cam-authorised work.
+- **FILES CHANGED:** Updated `ARCHITECT/ARCHITECT.md`, `ARCHITECT/MEMORY.md`, `ARCHITECT/INBOX.md`, this `ARCHITECT/OUTPUT.md`, `START_HERE.md`, and `CASTLE_STATUS.md`; added `ARCHITECT/TOOLS.md`. The active role now covers substantial implementation, integration, apps/games/websites/code, graphics/video/sound, verification, packaging and delivery without requiring a separate Builder handoff for Cam-authorised work.
 - **VERIFICATION:** Reviewed role/startup/continuity/routing consistency and preservation of the design-only versus approved-build boundary. Before this appended entry, all pre-existing dated Architect output history matched the checkpoint. All 438 protected original Builder/recovery files matched their pre-edit SHA-256 hashes, and all three V1 Markdown snapshots matched their sources. The final document hashes, source-snapshot checks, local-link checks and retained-history result are recorded in `ARCHITECT/checkpoints/2026-10-19-builder-integration/verification.json`.
 - **RECOVERY / DELIVERY:** Six pre-edit live documents, the three original Builder V1 Markdown snapshots, all eight retired Builder V2 source files, and the preservation manifests are in `ARCHITECT/checkpoints/2026-10-19-builder-integration/`. Start with `ARCHITECT/ARCHITECT.md` and `ARCHITECT/TOOLS.md`; the normal startup order also reads Architect memory and inbox.
 
@@ -756,7 +756,7 @@ Installer is unsigned. A fresh-PC install/upgrade/uninstall was not run; current
 
 ## 11 November 2026 — agent availability correction
 
-**Agent status correction — 11 November 2026:** Cam has deleted Allie; she is no longer an available MATRIX agent. References below are historical attribution, retained source text or asset names, not current routing or authority. Do not contact, delegate to, depend on, wait for approval from, or restore Allie. No role or approval transfers automatically. Existing work, provenance and asset protections remain in force.
+**Agent status correction — 11 November 2026:** Cam has deleted Allie; she is no longer an available The Castle agent. References below are historical attribution, retained source text or asset names, not current routing or authority. Do not contact, delegate to, depend on, wait for approval from, or restore Allie. No role or approval transfers automatically. Existing work, provenance and asset protections remain in force.
 
 ## psycho-launcher audit fixes - phases 1-4 - 2026-11-29
 
@@ -766,7 +766,7 @@ Installer is unsigned. A fresh-PC install/upgrade/uninstall was not run; current
 
 **ACTIONS TAKEN.** Recovery checkpoint tagged pre-audit-fixes-2026-11-29 at 4bcdd41 (working tree was clean; the four "uncommitted" files named in the brief were already committed as 4bcdd41, one commit above 88bb88c). Fixed IPC argument casing, the stale SDK path, the wrong preview directory, canon/archive write containment, exit-time process cleanup, cross-SDK env bleed, concurrent preview/run, and the log buffer.
 
-**FILES OR SYSTEMS CHANGED.** src-tauri/src/lib.rs; src/main.ts; src/styles.css; src-tauri/tauri.conf.json; src-tauri/capabilities/default.json; src-tauri/Cargo.toml (+Cargo.lock); README.md. No other project or MATRIX files touched.
+**FILES OR SYSTEMS CHANGED.** src-tauri/src/lib.rs; src/main.ts; src/styles.css; src-tauri/tauri.conf.json; src-tauri/capabilities/default.json; src-tauri/Cargo.toml (+Cargo.lock); README.md. No other project or The Castle files touched.
 
 **TESTS / VERIFICATION.** PASS: cargo check clean; cargo test 6/6 (including the live-kit test that proves the ANTCUT path, 14 fragments and reference index resolve); npm run build (tsc + vite) clean; cargo build --release succeeded; ANTCUT dry-run of the exact argv the Rust now emits, exit 0, typed model targets shown as gemini-4-hydrogen [text] and gemini-3.1-flash-lite-image [image], no API call. Not run: the GUI window, so CSP and assetProtocol scope are unexercised at runtime.
 

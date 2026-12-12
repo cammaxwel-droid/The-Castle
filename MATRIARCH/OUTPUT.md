@@ -42,7 +42,7 @@ Deviation from the handoff's assumed folder inventory: `New Text Document.txt` w
 
 ## 4 October 2026 — Current-state reconciliation
 
-Cam authorised a bounded MATRIX agent-documentation correction. `MEMORY.md` no longer claims that no candidate is active; it now directs readers to `INBOX.md` for changing candidate state. At this checkpoint, `INBOX.md` records AMY as a built candidate in Review, not yet operational. MATRIARCH's locked identity, accepted role, current AMY review records and earlier history were not changed by this reconciliation.
+Cam authorised a bounded The Castle agent-documentation correction. `MEMORY.md` no longer claims that no candidate is active; it now directs readers to `INBOX.md` for changing candidate state. At this checkpoint, `INBOX.md` records AMY as a built candidate in Review, not yet operational. MATRIARCH's locked identity, accepted role, current AMY review records and earlier history were not changed by this reconciliation.
 
 ## 6 October 2026 — AMY archive and current Executioner design status
 
@@ -50,9 +50,9 @@ Cam stated that AMY has been archived and ended active RAWR dolls work, retainin
 
 MATRIARCH's current work is the Cam-requested Executioner design. The first draft is at `../EXECUTIONER/EXECUTIONER_DESIGN_v01.md` and remains **DRAFT — NOT OPERATIONAL**. No full source pack, acceptance test, or operational approval is claimed. The active-state and routing changes were made only in `INBOX.md`; this entry preserves the correction history.
 
-## 8 October 2026 — MATRIX status/source audit checkpoint
+## 8 October 2026 — The Castle status/source audit checkpoint
 
-Cam asked MATRIARCH to continue the MATRIX audit carefully. The review verified current Executioner and Scattered Cat/Brain/Rat status records. It found that the Cat snapshot omitted Cam's accepted 1.0.9 isolated play-credit review build. `MATRIX_STATUS.md` now distinguishes those game builds; `START_HERE.md` records current Executioner routing and requires task-scope/tool checks, with explicit authorisation for code changes.
+Cam asked MATRIARCH to continue the The Castle audit carefully. The review verified current Executioner and Scattered Cat/Brain/Rat status records. It found that the Cat snapshot omitted Cam's accepted 1.0.9 isolated play-credit review build. `CASTLE_STATUS.md` now distinguishes those game builds; `START_HERE.md` records current Executioner routing and requires task-scope/tool checks, with explicit authorisation for code changes.
 
 A read-only Phoenix review found that `Phoenix Instructions.txt` and Vision Ledger v002 contain substantive working material, contrary to the status snapshot's claim that core guide content was empty. No record established whether Phoenix is dormant, so the snapshot now reports activity as unknown, distinguishes the working ledger from the empty/placeholder guide files, and leaves project content untouched.
 
@@ -60,43 +60,43 @@ A read-only Luxury Lips check confirmed the latest documented build is the unapp
 
 The review also found escaped Markdown syntax in Builder's role, inbox, and output files. Only the escape characters before headings, bullets, and numbered steps were corrected; the wording, path instructions, historical inbox, and dated output history were preserved.
 
-The current `INBOX.md` still described Executioner as a design-stage candidate despite the 7 October operational acceptance. It now records no active candidate, Executioner's accepted operational status, and Cam's current MATRIX audit assignment. The earlier 6 October `OUTPUT.md` entry remains unchanged as history.
+The current `INBOX.md` still described Executioner as a design-stage candidate despite the 7 October operational acceptance. It now records no active candidate, Executioner's accepted operational status, and Cam's current The Castle audit assignment. The earlier 6 October `OUTPUT.md` entry remains unchanged as history.
 
-Read-back checks confirmed the cited Cat package paths exist, the corrected Builder documents render their Markdown structure, and the historical records remain present. No agent role, identity, personality, or permission was changed. No project code or user asset was changed. This is an audit checkpoint, not completion of the broader MATRIX audit; agent memory/relationship checks and project bug/glitch status remain to be reviewed.
+Read-back checks confirmed the cited Cat package paths exist, the corrected Builder documents render their Markdown structure, and the historical records remain present. No agent role, identity, personality, or permission was changed. No project code or user asset was changed. This is an audit checkpoint, not completion of the broader The Castle audit; agent memory/relationship checks and project bug/glitch status remain to be reviewed.
 
 ## 8 October 2026 — Agent consistency and project issue checkpoint
 
-A targeted review compared each local agent's current role, inbox and memory with MATRIX_STATUS.md and START_HERE.md. Accepted/ready/operational and active/idle states were consistent in the reviewed records. No additional current authority conflict surfaced in the reviewed core files. Butler and Tutor had live references treating Guard as an available agent despite START_HERE.md identifying Guard as concept-only. Butler's role/procedures and Tutor's role now state that Guard is not currently available; Cam remains the escalation point. The older dated output notes were preserved as history.
+A targeted review compared each local agent's current role, inbox and memory with CASTLE_STATUS.md and START_HERE.md. Accepted/ready/operational and active/idle states were consistent in the reviewed records. No additional current authority conflict surfaced in the reviewed core files. Butler and Tutor had live references treating Guard as an available agent despite START_HERE.md identifying Guard as concept-only. Butler's role/procedures and Tutor's role now state that Guard is not currently available; Cam remains the escalation point. The older dated output notes were preserved as history.
 
-The Scattered Brain 10-minute play-test report is present at EXECUTIONER/RUNS/2026-10-07_scattered-brain-playtest/REPORT.md and records an 11:07 session with no observed bug and no bonus feature. MATRIX_STATUS.md now links that result with its short-test limits. The separate Cat top-25 design checkpoint still has unresolved Split Reality schedules for 20 selected IDs; the status index now distinguishes that branch from the accepted isolated 1.0.9 review build. Luxury Lips' open dollar alignment issue and stop state remain recorded.
+The Scattered Brain 10-minute play-test report is present at EXECUTIONER/RUNS/2026-10-07_scattered-brain-playtest/REPORT.md and records an 11:07 session with no observed bug and no bonus feature. CASTLE_STATUS.md now links that result with its short-test limits. The separate Cat top-25 design checkpoint still has unresolved Split Reality schedules for 20 selected IDs; the status index now distinguishes that branch from the accepted isolated 1.0.9 review build. Luxury Lips' open dollar alignment issue and stop state remain recorded.
 
 A broad read-only project-file search inadvertently included the archived PROJECTS/AMY_FASHION_CANON tree. No files there were changed; it was excluded from all subsequent review. No asset-retention inventory, cleanup, or deletion was performed. This checkpoint covers current source consistency and selected active-project issue records, not a line-by-line audit of every historical build or every project artifact.
 
 
 ## 9 October 2026 — Scattered Cat top-25 status superseded
 
-Cam supplied Architect's later evidence showing that the 1 October interim checkpoint was superseded for the isolated 1.0.9 review build. The build uses ten Split Reality spins and 8× bet per new lock for all 20 selected IDs, with a 25,000× Grand. The integrated 10-million-spin sample returned 89.1409522% before Gamble; the hybrid rare-event estimate was 90.5179258%, explicitly not certified RTP. Architect's Grand revision sets a below-92% design ceiling for this play-credit demo. MATRIX_STATUS.md was corrected to remove the stale claim that those schedules were still missing; the 1 October checkpoint remains unchanged as history. No game source, build, payout, or project asset was changed.
+Cam supplied Architect's later evidence showing that the 1 October interim checkpoint was superseded for the isolated 1.0.9 review build. The build uses ten Split Reality spins and 8× bet per new lock for all 20 selected IDs, with a 25,000× Grand. The integrated 10-million-spin sample returned 89.1409522% before Gamble; the hybrid rare-event estimate was 90.5179258%, explicitly not certified RTP. Architect's Grand revision sets a below-92% design ceiling for this play-credit demo. CASTLE_STATUS.md was corrected to remove the stale claim that those schedules were still missing; the 1 October checkpoint remains unchanged as history. No game source, build, payout, or project asset was changed.
 
 
 ## 9 October 2026 — Bit and Universal Gamble added to status index
 
-Added concise BIT_PET and UNIVERSAL_GAMBLE sections to MATRIX_STATUS.md. Bit's entry dates the last active pet-list confirmation to 2026-10-06, records the two reviewed look-loop warnings, and distinguishes technical validation from Cam's visual preference. Universal Gamble's entry points to the 2026-09-29 delivery, records its verification limits, and leaves current approval/promotion status unknown because no newer standalone status record was found. No project code or assets changed.
+Added concise BIT_PET and UNIVERSAL_GAMBLE sections to CASTLE_STATUS.md. Bit's entry dates the last active pet-list confirmation to 2026-10-06, records the two reviewed look-loop warnings, and distinguishes technical validation from Cam's visual preference. Universal Gamble's entry points to the 2026-09-29 delivery, records its verification limits, and leaves current approval/promotion status unknown because no newer standalone status record was found. No project code or assets changed.
 
 
 
 ## 11 November 2026 — agent availability correction
 
-**Agent status correction - 11 November 2026:** Cam has deleted Allie; she is no longer an available MATRIX agent. References below are historical attribution, retained source text or asset names, not current routing or authority. Do not contact, delegate to, depend on, wait for approval from, or restore Allie. No role or approval transfers automatically. Existing work, provenance and asset protections remain in force.
+**Agent status correction - 11 November 2026:** Cam has deleted Allie; she is no longer an available The Castle agent. References below are historical attribution, retained source text or asset names, not current routing or authority. Do not contact, delegate to, depend on, wait for approval from, or restore Allie. No role or approval transfers automatically. Existing work, provenance and asset protections remain in force.
 
 ## 17 November 2026 — OpenCode hierarchy and agent-file maintenance
 
-Cam confirmed that Matrix is the lead agent above the other MATRIX agents
+Cam confirmed that The Castle is the lead agent above the other The Castle agents
 and that Matriarch maintains their Markdown files for OpenCode. The current
-hierarchy is **Cam → Matrix → specialist agents**. Cam remains final authority
+hierarchy is **Cam → The Castle → specialist agents**. Cam remains final authority
 and may work directly with any specialist.
 
 Reconciled the owning hierarchy and maintenance sources; changed the workspace
-default from `matriarch` to `matrix`; added profiles for Matrix and the nine
+default from `matriarch` to `The Castle`; added profiles for The Castle and the nine
 other specialists alongside the existing Matriarch profile. The profiles are
 selectable primary agents that load live sources, not new agent identities or
 background workers. Updated stale current host/reporting guidance and retired
@@ -104,18 +104,18 @@ Builder routing found in the reviewed specialist entry files.
 
 ### Changed paths
 
-All paths below are relative to `C:/Users/cam2t/Documents/MATRIX`.
+All paths below are relative to `C:/Users/cam2t/Documents/The Castle`.
 
 Workspace authority, routing and configuration:
 
 - `AGENTS.md`
-- `MATRIX.md`
-- `MATRIX_IDENTITY.md`
-- `MATRIX_ROLE.md`
-- `MATRIX_MEMORY.md`
-- `MATRIX_CAPABILITIES.md`
+- `The Castle.md`
+- `CASTLE_IDENTITY.md`
+- `CASTLE_ROLE.md`
+- `CASTLE_MEMORY.md`
+- `CASTLE_CAPABILITIES.md`
 - `START_HERE.md`
-- `MATRIX_STATUS.md`
+- `CASTLE_STATUS.md`
 - `opencode.jsonc`
 
 Matriarch's role and continuity:
@@ -151,17 +151,17 @@ OpenCode entry profiles:
 
 ### Verification
 
-- Compared the profile roster with the root Matrix sources and ten existing
+- Compared the profile roster with the root The Castle sources and ten existing
   specialist folders: eleven matching profiles.
 - Checked native profile frontmatter and source references: all primary;
   64 references resolve to 49 existing files. Profiles contain no pinned
   model or runtime-permission overrides.
-- Queried the live OpenCode `/api/agent` endpoint with the MATRIX location:
+- Queried the live OpenCode `/api/agent` endpoint with the The Castle location:
   all eleven profiles were registered as primary with live-source loaders.
-- Queried `/api/config` at that location: the default is `matrix`, with no
+- Queried `/api/config` at that location: the default is `The Castle`, with no
   remaining `matriarch` default in the returned configuration.
 - Queried this session: `ses_e17779747ffeIjAvxuarX3r1d1` remains `matriarch`
-  in `C:/Users/cam2t/Documents/MATRIX`.
+  in `C:/Users/cam2t/Documents/The Castle`.
 - Reviewed the source diff and ran `git diff --check`: passed.
 
 These checks establish configuration, registration, source availability and
@@ -174,7 +174,7 @@ remain historical. The next task comes from Cam.
 ## 17 November 2026 — project READMEs and exact INDEX.md check
 
 Cam requested that the READMEs reflect the present folder layout under
-`C:/Users/cam2t/Documents/MATRIX/PROJECTS`, then asked for all `index.md`
+`C:/Users/cam2t/Documents/The Castle/PROJECTS`, then asked for all `index.md`
 files there to be deleted.
 
 The metadata survey found eight project folders. Added a project-wide map
@@ -186,7 +186,7 @@ root READMEs call out stale packaged navigation where relevant.
 
 ### Exact changed paths
 
-Relative to `C:/Users/cam2t/Documents/MATRIX`:
+Relative to `C:/Users/cam2t/Documents/The Castle`:
 
 **Added**
 
@@ -206,7 +206,7 @@ Relative to `C:/Users/cam2t/Documents/MATRIX`:
 - `PROJECTS/LUXURY_LIPS/demo-v02/README.md`
 - `PROJECTS/LUXURY_LIPS/demo-v03/README.md`
 - `PROJECTS/LUXURY_LIPS/demo-v04/README.md`
-- `MATRIX_CAPABILITIES.md`
+- `CASTLE_CAPABILITIES.md`
 - `MATRIARCH/INBOX.md`
 - `MATRIARCH/OUTPUT.md`
 

@@ -4,7 +4,7 @@
 
 ## Purpose and authority
 
-This file is MATRIARCH's practical scaffold for MATRIX structure design, deliberation and agent-document work. `ROLE.md` defines her responsibilities and authority; this file explains how she carries out that work. It does not grant new permissions, approve a taxonomy, or authorise file changes.
+This file is MATRIARCH's practical scaffold for The Castle structure design, deliberation and agent-document work. `ROLE.md` defines her responsibilities and authority; this file explains how she carries out that work. It does not grant new permissions, approve a taxonomy, or authorise file changes.
 
 Cam remains the final authority. Keep existing locations and content in place until Cam approves a specific plan. Follow the approved root `AGENTS.md`, current routing, and the owner agent's authoritative sources.
 

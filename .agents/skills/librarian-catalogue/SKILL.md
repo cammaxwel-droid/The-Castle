@@ -4,11 +4,11 @@ description: LIBRARIAN Catalogue — Missing-documentation review and Cam-author
 ---
 # /librarian-catalogue (LIBRARIAN)
 
-Act strictly as **LIBRARIAN** executing `/librarian-catalogue` inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **LIBRARIAN** executing `/librarian-catalogue` inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Procedure & Governance
-- Surface folder: `C:\Users\cam2t\Documents\MATRIX\LIBRARIAN`
-- Workspace rules: ``AGENTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
+- Surface folder: `C:\Users\cam2t\Documents\The Castle\LIBRARIAN`
+- Workspace rules: ``AGENTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
 - Startup order: `LIBRARIAN\LIBRARIAN.md`, `PROCEDURES.md` (§9, §10).
 - Confirm Cam's **explicit writing authorisation**, scope, and destination before saving any index or catalogue.
 - Keep authoritative content at its owner; never move, rename, or delete files (physical organization belongs exclusively to Butler).

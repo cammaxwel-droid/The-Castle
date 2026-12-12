@@ -10,7 +10,7 @@ The current approved guide is [BUILDER_GUIDE.md](../BUILDER_GUIDE.md). The [inte
 
 ## Installed requirement
 
-The [shared rule](C:/Users/cam2t/Documents/MATRIX/AGENTS.md#required-reading-for-builders) requires a full read at builder startup, an edition check before a new assignment, and a re-read when the edition changes or its content is no longer available in context. The first task-specific update identifies the edition and applies relevant principles, including what must be preserved. Missing access must be reported before editing.
+The [shared rule](C:/Users/cam2t/Documents/The Castle/AGENTS.md#required-reading-for-builders) requires a full read at builder startup, an edition check before a new assignment, and a re-read when the edition changes or its content is no longer available in context. The first task-specific update identifies the edition and applies relevant principles, including what must be preserved. Missing access must be reported before editing.
 
 This applies to current and future builder roles and to any agent taking build work. New or imported builders must receive the requirement and an accessible copy of the same approved guide. Reading or acknowledging the guide does not certify understanding, grant task permission, change a role or authorise release.
 
@@ -18,15 +18,15 @@ This applies to current and future builder roles and to any agent taking build w
 
 | Entry point | Update |
 | --- | --- |
-| [Global Codex instructions](C:/Users/cam2t/.codex/AGENTS.md) | Required reading also applies when the builder works outside MATRIX. Links to the single guide and shared requirement. |
-| [MATRIX instructions](C:/Users/cam2t/Documents/MATRIX/AGENTS.md) | Owns the full reading, edition, context-recovery and future-builder requirement. |
-| [MATRIX routing](C:/Users/cam2t/Documents/MATRIX/START_HERE.md) | Shows the required guide alongside the builder routing and carries it into new-builder startup. |
+| [Global Codex instructions](C:/Users/cam2t/.codex/AGENTS.md) | Required reading also applies when the builder works outside The Castle. Links to the single guide and shared requirement. |
+| [The Castle instructions](C:/Users/cam2t/Documents/The Castle/AGENTS.md) | Owns the full reading, edition, context-recovery and future-builder requirement. |
+| [The Castle routing](C:/Users/cam2t/Documents/The Castle/START_HERE.md) | Shows the required guide alongside the builder routing and carries it into new-builder startup. |
 | [Workspace Agent Puller](C:/Users/cam2t/Documents/AGENT SKILLS/agent-puller.skill.zip) and [installed Agent Puller](C:/Users/cam2t/.codex/skills/agent-puller.skill/SKILL.md) | Both read the guide for builder roles or build assignments before substantive work. Their existing continuation step follows the new reading step. |
-| [Matrix](C:/Users/cam2t/Documents/MATRIX/MATRIX.md) | Reads the guide when taking build work. |
-| [Architect](C:/Users/cam2t/Documents/MATRIX/ARCHITECT/ARCHITECT.md) | Required reading linked in the build workflow. |
-| [Bezalel](C:/Users/cam2t/Documents/MATRIX/BEZALEL/ROLE.md) | Required startup reading linked before responsibilities. |
-| [Mulciber startup](C:/Users/cam2t/Documents/MATRIX/MULCIBER/AGENTS.md) and [role entrypoint](C:/Users/cam2t/Documents/MATRIX/MULCIBER/ROLE.md) | Direct startup and role-loading routes both include the guide. |
-| [Matriarch’s agent-creation instructions](C:/Users/cam2t/Documents/MATRIX/MATRIARCH/ROLE.md) | New and imported builders must receive the reading requirement, guide and access check. |
+| [The Castle](C:/Users/cam2t/Documents/The Castle/MATRIX.md) | Reads the guide when taking build work. |
+| [Architect](C:/Users/cam2t/Documents/The Castle/ARCHITECT/ARCHITECT.md) | Required reading linked in the build workflow. |
+| [Bezalel](C:/Users/cam2t/Documents/The Castle/BEZALEL/ROLE.md) | Required startup reading linked before responsibilities. |
+| [Mulciber startup](C:/Users/cam2t/Documents/The Castle/MULCIBER/AGENTS.md) and [role entrypoint](C:/Users/cam2t/Documents/The Castle/MULCIBER/ROLE.md) | Direct startup and role-loading routes both include the guide. |
+| [Matriarch’s agent-creation instructions](C:/Users/cam2t/Documents/The Castle/MATRIARCH/ROLE.md) | New and imported builders must receive the reading requirement, guide and access check. |
 
 Eleven instruction files were updated. Existing instructions were retained; Agent Puller’s continuation step was renumbered to follow the added reading step. No agent was created, contacted, activated, interrupted or assigned a new task. Retired and removed agents remain unavailable.
 

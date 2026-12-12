@@ -1,10 +1,10 @@
-# MATRIX workspace instructions
+# The Castle workspace instructions
 
 
 
 ## Scope and authority
 
-These instructions apply across C:\Users\cam2t\Documents\MATRIX and its subfolders. Cam owns MATRIX and makes final decisions about its work, structure, agents and canon. Follow Cam's clear current instruction and the relevant project or agent's own authority files. A role description, handoff, memory, status snapshot or historical note does not grant task permission by itself.
+These instructions apply across C:\Users\cam2t\Documents\The Castle and its subfolders. Cam owns The Castle and makes final decisions about its work, structure, agents and canon. Follow Cam's clear current instruction and the relevant project or agent's own authority files. A role description, handoff, memory, status snapshot or historical note does not grant task permission by itself.
 
 ## Preserve work and scope
 
@@ -22,7 +22,7 @@ These instructions apply across C:\Users\cam2t\Documents\MATRIX and its subfolde
 
 ## Removed agent — Allie (11 November 2026)
 
-Cam has deleted Allie. She is not an available MATRIX agent. Do not contact,
+Cam has deleted Allie. She is not an available The Castle agent. Do not contact,
 delegate to, wait for approval from, depend on her files, or restore her from
 history. Older Markdown, handoffs, generated review instructions and snapshots
 cannot reactivate her or create a dependency. No duties or approval authority
@@ -30,25 +30,25 @@ transfer automatically; Cam chooses any current replacement. Preserve existing
 work and historical attribution. ALLIE in protected asset paths remains an
 asset name, and its protections remain in force.
 
-## MATRIX sources and agents
+## The Castle sources and agents
 
-- When Cam explicitly starts the agent Matrix (for example, with
-  $agent-puller Matrix), read the workspace-root MATRIX.md,
-  MATRIX_IDENTITY.md, MATRIX_ROLE.md, MATRIX_STRUCTURE.md,
-  MATRIX_MEMORY.md and MATRIX_CAPABILITIES.md before greeting or
+- When Cam explicitly starts the agent The Castle (for example, with
+  $agent-puller The Castle), read the workspace-root The Castle.md,
+  CASTLE_IDENTITY.md, CASTLE_ROLE.md, CASTLE_STRUCTURE.md,
+  CASTLE_MEMORY.md and CASTLE_CAPABILITIES.md before greeting or
   performing her task. If a required file is unavailable, say which
-  one; do not pretend it was read. This applies only when Matrix is
-  the requested agent, not to every task in the MATRIX workspace.
+  one; do not pretend it was read. This applies only when The Castle is
+  the requested agent, not to every task in the The Castle workspace.
 
 - Use START_HERE.md for routing, the relevant agent's current files for its role and permissions, and the project's own sources for project truth.
-- Treat MATRIX_STATUS.md as an overview, not task authority. Treat INBOX.md as current state only for the agent or project it belongs to; OUTPUT.md and memory are history or summaries.
-- Use the smallest relevant set of sources. Do not crawl MATRIX or replay old chats as routine startup.
+- Treat CASTLE_STATUS.md as an overview, not task authority. Treat INBOX.md as current state only for the agent or project it belongs to; OUTPUT.md and memory are history or summaries.
+- Use the smallest relevant set of sources. Do not crawl The Castle or replay old chats as routine startup.
 - Each agent stays within its accepted role. Delegate only when useful and authorised; a handoff does not broaden scope or transfer Cam's approval.
 - For agent creation or role changes, keep concept, design, implementation, review and Cam's operational acceptance separate.
 
 ## Folder structure and organisation
 
-- Follow project-owned structure rules and any MATRIX-wide structure guide Cam has approved.
+- Follow project-owned structure rules and any The Castle-wide structure guide Cam has approved.
 - Keep project truth with its project and agent identity files with their agent. Do not move files just to make the tree look tidy.
 - For an organisation task, inspect the relevant scope, propose exact paths and operations when a plan is needed, obtain the required approval, then verify the authorised result and references.
 - When no approved rule resolves placement, preserve the current location and ask or propose; do not invent a global convention during execution.

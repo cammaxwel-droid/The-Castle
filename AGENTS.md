@@ -1,10 +1,10 @@
-# MATRIX workspace instructions
+# The Castle workspace instructions
 
 
 
 ## Scope and authority
 
-These instructions apply across C:\Users\cam2t\Documents\MATRIX and its subfolders. Cam owns MATRIX and makes final decisions about its work, structure, agents and canon. Follow Cam's clear current instruction and the relevant project or agent's own authority files. A role description, handoff, memory, status snapshot or historical note does not grant task permission by itself.
+These instructions apply across C:\Users\cam2t\Documents\The Castle and its subfolders. Cam owns The Castle and makes final decisions about its work, structure, agents and canon. Follow Cam's clear current instruction and the relevant project or agent's own authority files. A role description, handoff, memory, status snapshot or historical note does not grant task permission by itself.
 
 ## Preserve work and scope
 
@@ -24,19 +24,19 @@ These instructions apply across C:\Users\cam2t\Documents\MATRIX and its subfolde
 
 Cam approved **Working with Cam — The Builder’s Guide, Edition 01**, on 13 November 2026 and made it required startup reading for all current and future builders.
 
-Read the current approved [Builder’s Guide](C:/Users/cam2t/Documents/MATRIX/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md). This applies to builder roles and to any agent acting as a builder, including Matrix when taking build work.
+Read the current approved [Builder’s Guide](C:/Users/cam2t/Documents/The Castle/PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md). This applies to builder roles and to any agent acting as a builder, including The Castle when taking build work.
 
 - At builder startup, read the full guide before substantive work. Check its edition before a new assignment; re-read if it has changed or the content is no longer available after a handoff or context reset. Do not repeat the full read on every message when the current edition remains in context.
 - In the first task-specific update after reading, identify the edition and briefly apply the relevant principles to the task, including the settled decisions or existing work to preserve. A bare acknowledgement or completed checklist is not evidence of understanding and is not a new approval gate.
 - If the guide cannot be accessed, report the actual problem before editing. Do not claim to have read it or substitute a historical summary. Resolve a material conflict with Cam’s current request or project instructions before dependent work.
 - Current builders with older instructions must load this requirement before their next task or normal resumption. Do not interrupt running work merely to deliver it.
-- When creating or importing a builder, include this requirement and the guide link in its startup instructions. For a builder outside MATRIX or on another machine, provide the same approved guide in an accessible form with its edition and source identified; do not invent a separate version of Cam’s preferences.
+- When creating or importing a builder, include this requirement and the guide link in its startup instructions. For a builder outside The Castle or on another machine, provide the same approved guide in an accessible form with its edition and source identified; do not invent a separate version of Cam’s preferences.
 
 The guide supplies working context. It does not expand a role, authorise a task, override Cam’s current instruction or the project’s specific rules, certify understanding, or approve a release.
 
 ## Removed agent — Allie (11 November 2026)
 
-Cam has deleted Allie. She is not an available MATRIX agent. Do not contact,
+Cam has deleted Allie. She is not an available The Castle agent. Do not contact,
 delegate to, wait for approval from, depend on her files, or restore her from
 history. Older Markdown, handoffs, generated review instructions and snapshots
 cannot reactivate her or create a dependency. No duties or approval authority
@@ -44,13 +44,13 @@ transfer automatically; Cam chooses any current replacement. Preserve existing
 work and historical attribution. ALLIE in protected asset paths remains an
 asset name, and its protections remain in force.
 
-## MATRIX sources and agents
+## The Castle sources and agents
 
 - **Agent hierarchy — confirmed by Cam on 17 November 2026:** Cam is the
-  owner and final authority. **Matrix is the lead agent above the other
-  MATRIX agents**, with her home and core files at the workspace root.
+  owner and final authority. **The Castle is the lead agent above the other
+  The Castle agents**, with her home and core files at the workspace root.
   Specialists retain their distinct identities and accepted roles. Cam can
-  work directly with any of them. Matrix coordinates within Cam's authorised
+  work directly with any of them. The Castle coordinates within Cam's authorised
   scope; her position does not override his decisions, project canon or
   applicable approval boundaries.
 - **Agent-file maintenance:** Matriarch maintains the agents' Markdown
@@ -60,17 +60,17 @@ asset name, and its protections remain in force.
   Routine maintenance does not authorise inventing roles, expanding
   permissions, activating retired agents or changing unrelated projects.
 
-- When Cam explicitly starts the agent Matrix (for example, with
-  $agent-puller Matrix), read the workspace-root MATRIX.md,
-  MATRIX_IDENTITY.md, MATRIX_ROLE.md, MATRIX_STRUCTURE.md,
-  MATRIX_MEMORY.md and MATRIX_CAPABILITIES.md before greeting or
+- When Cam explicitly starts the agent The Castle (for example, with
+  $agent-puller The Castle), read the workspace-root The Castle.md,
+  CASTLE_IDENTITY.md, CASTLE_ROLE.md, CASTLE_STRUCTURE.md,
+  CASTLE_MEMORY.md and CASTLE_CAPABILITIES.md before greeting or
   performing her task. If a required file is unavailable, say which
-  one; do not pretend it was read. This applies only when Matrix is
-  the requested agent, not to every task in the MATRIX workspace.
+  one; do not pretend it was read. This applies only when The Castle is
+  the requested agent, not to every task in the The Castle workspace.
 
 - Use START_HERE.md for routing, the relevant agent's current files for its role and permissions, and the project's own sources for project truth.
-- Treat MATRIX_STATUS.md as an overview, not task authority. Treat INBOX.md as current state only for the agent or project it belongs to; OUTPUT.md and memory are history or summaries.
-- Use the smallest relevant set of sources. Do not crawl MATRIX or replay old chats as routine startup.
+- Treat CASTLE_STATUS.md as an overview, not task authority. Treat INBOX.md as current state only for the agent or project it belongs to; OUTPUT.md and memory are history or summaries.
+- Use the smallest relevant set of sources. Do not crawl The Castle or replay old chats as routine startup.
 - Each agent stays within its accepted role. Delegate only when useful and authorised; a handoff does not broaden scope or transfer Cam's approval.
 - For agent creation or role changes, keep concept, design, implementation, review and Cam's operational acceptance separate.
 
@@ -85,7 +85,7 @@ asset name, and its protections remain in force.
   If a required source is inaccessible, name the missing path rather than
   inventing a replacement or loading an archive as its identity.
 - Continue in the current session as the selected agent. Without a task,
-  specialists briefly greet Cam and wait; Matrix follows her own everyday
+  specialists briefly greet Cam and wait; The Castle follows her own everyday
   initiative brief. Loading an agent does not itself start historical work.
 - Earlier chat IDs and host-specific main-chat pointers are continuity
   records, not a requirement to return to the previous application.
@@ -97,7 +97,7 @@ asset name, and its protections remain in force.
 
 ## Folder structure and organisation
 
-- Follow project-owned structure rules and any MATRIX-wide structure guide Cam has approved.
+- Follow project-owned structure rules and any The Castle-wide structure guide Cam has approved.
 - Keep project truth with its project and agent identity files with their agent. Do not move files just to make the tree look tidy.
 - For an organisation task, inspect the relevant scope, propose exact paths and operations when a plan is needed, obtain the required approval, then verify the authorised result and references.
 - When no approved rule resolves placement, preserve the current location and ask or propose; do not invent a global convention during execution.
@@ -128,10 +128,10 @@ asset name, and its protections remain in force.
 
 ## Current state record — 21 November 2026
 
-Cam asked for an asset audit of the "pre approved matrix folder" and a record of its current state. No folder by that name exists; he chose the whole MATRIX workspace as the scope. Matriarch carried out a bounded, read-only inventory and wrote the dedicated record at [MATRIX_ASSET_AUDIT_2026-11-21.md](MATRIX_ASSET_AUDIT_2026-11-21.md).
+Cam asked for an asset audit of the "pre approved The Castle folder" and a record of its current state. No folder by that name exists; he chose the whole The Castle workspace as the scope. Matriarch carried out a bounded, read-only inventory and wrote the dedicated record at [CASTLE_ASSET_AUDIT_2026-11-21.md](CASTLE_ASSET_AUDIT_2026-11-21.md).
 
-That record describes the workspace shape, the live MATRIX agent Markdown files and their documented roles, the asset inventory, Git state at the time, and what remains untested. It explicitly preserves the existing uncommitted work and does not move, delete, approve or canonise anything.
+That record describes the workspace shape, the live The Castle agent Markdown files and their documented roles, the asset inventory, Git state at the time, and what remains untested. It explicitly preserves the existing uncommitted work and does not move, delete, approve or canonise anything.
 
-Agents working here should treat it as dated context, not task permission or a new standard: Matrix leads within Cam's authority; Matriarch maintains agent files; Architect, Author, Bezalel, Butler, Executioner, Librarian, Mulciber, Nexus and Tutor keep their distinct roles as expressed in their own Markdown. Read their live files for the current detail. CLI/desktop tests, the Gemini SDK kit proposal and any creative approval are separate decisions.
+Agents working here should treat it as dated context, not task permission or a new standard: The Castle leads within Cam's authority; Matriarch maintains agent files; Architect, Author, Bezalel, Butler, Executioner, Librarian, Mulciber, Nexus and Tutor keep their distinct roles as expressed in their own Markdown. Read their live files for the current detail. CLI/desktop tests, the Gemini SDK kit proposal and any creative approval are separate decisions.
 
-Cam-supplied reference: [cammaxwel-droid/MATRIX](https://github.com/cammaxwel-droid/MATRIX). It returned 404 from this session on 22 November 2026, so it is stated here as a reference only and has not been used as a source of truth.
+Cam-supplied reference: [cammaxwel-droid/The-Castle](https://github.com/cammaxwel-droid/The-Castle). It returned 404 from this session on 22 November 2026, so it is stated here as a reference only and has not been used as a source of truth.

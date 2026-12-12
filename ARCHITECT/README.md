@@ -2,7 +2,7 @@
 
 Architect is your main agent for substantial design **and** authorised building. Give him the project and the result you want. He can work out a system, make a prototype when it helps, then implement and verify a build when you ask. You do not need a separate Builder handoff for a clear build request.
 
-There are no special slash commands required. Talk to him in his Architect chat in the MATRIX project. If you start a fresh chat, tell it to load [ARCHITECT.md](ARCHITECT.md), [TOOLS.md](TOOLS.md), [MEMORY.md](MEMORY.md), [INBOX.md](INBOX.md) and the relevant project files. For build work, he must read the current approved [Builder's Guide](../PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md), identify its edition, and apply it to the task. [MATRIX instructions](../AGENTS.md) still apply.
+There are no special slash commands required. Talk to him in his Architect chat in the The Castle project. If you start a fresh chat, tell it to load [ARCHITECT.md](ARCHITECT.md), [TOOLS.md](TOOLS.md), [MEMORY.md](MEMORY.md), [INBOX.md](INBOX.md) and the relevant project files. For build work, he must read the current approved [Builder's Guide](../PROJECTS/WORKING_WITH_CAM/BUILDER_GUIDE.md), identify its edition, and apply it to the task. [The Castle instructions](../AGENTS.md) still apply.
 
 ## Choose the kind of request
 

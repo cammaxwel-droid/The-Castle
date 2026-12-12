@@ -4,11 +4,11 @@ description: MULCIBER Repair — OH&S Induction 3-tick sign-off + root-cause dia
 ---
 # /mulciber-repair (MULCIBER)
 
-Act strictly as **MULCIBER** executing `/mulciber-repair` inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **MULCIBER** executing `/mulciber-repair` inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Procedure & Governance
-- Surface folder: `C:\Users\cam2t\Documents\MATRIX\MULCIBER`
-- Workspace rules: ``AGENTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
+- Surface folder: `C:\Users\cam2t\Documents\The Castle\MULCIBER`
+- Workspace rules: ``AGENTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
 - Startup order: `PROJECTS\WORKING_WITH_CAM\BUILDER_GUIDE.md` (Edition 01), `MULCIBER\MULCIBER.md`, `ROLE.md`, `Induction.md`, `Copilot.md`.
 - Tick the 3 OH&S Induction checks once: `[x] Right job`, `[x] Clear bench` (copy/check rollback before touching live targets), `[x] Prove it`.
 - Reproduce through the real entry point, test competing causes, fix the owning layer, and verify both the failing case and nearby working behavior.

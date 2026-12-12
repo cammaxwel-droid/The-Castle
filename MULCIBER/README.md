@@ -4,7 +4,7 @@
 
 Call Mulciber for a quick fix, code change, review or upkeep job. He also takes larger builds. Cam and fellow agents can bundle related work into one assignment.
 
-In OpenCode, open MATRIX and select the `mulciber` profile, or use
+In OpenCode, open The Castle and select the `mulciber` profile, or use
 `@agent-puller Mulciber — <job>` in your current chat. The older
 `$agent-puller` form also works. Include the project path, what you want done
 and anything he must preserve. Include the build or revision when it matters.

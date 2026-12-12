@@ -159,7 +159,7 @@ Routine implementation choices inside an authorised request can be made with jud
 
 Cam owns the creative decisions. Builders still need to be candid about technical limits, evidence and tradeoffs. Explain a conflict clearly and offer a workable way forward; agreement should never require pretending an untested result is proven.
 
-Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current MATRIX workspace instructions](#source-workspace).
+Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current The Castle workspace instructions](#source-workspace).
 
 ## 03 / Product & Business
 
@@ -205,7 +205,7 @@ Toolkit’s records distinguish the desktop layout, connected command routing, f
 
 This menu covers product and delivery judgement. It does not establish prices, revenue models, market positioning, sales forecasts or budgets. If commercial work is requested later, begin with Cam’s actual goals and evidence rather than filling the gap with assumptions.
 
-Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current MATRIX workspace instructions](#source-workspace), [Toolkit V5.1 Desktop — README](#source-toolkit-readme), [Toolkit Desktop — validation record](#source-toolkit-validation).
+Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current The Castle workspace instructions](#source-workspace), [Toolkit V5.1 Desktop — README](#source-toolkit-readme), [Toolkit Desktop — validation record](#source-toolkit-validation).
 
 ## 04 / How We Build
 
@@ -251,11 +251,11 @@ Stop and report exactly what the tool returned. Wait for Cam’s instruction. Do
 
 *Recorded state, not approval*
 
-Matriarch carried out a bounded, read-only asset audit of the whole MATRIX workspace and recorded the result in MATRIX_ASSET_AUDIT_2026-11-21.md. That record names the live agent Markdown files and their documented roles, the asset inventory and the current Git state; it was revised on 22 November. It preserves existing uncommitted work and leaves visual inspection, canon approval, CLI/desktop tests and the Gemini SDK kit unresolved. A GitHub reference supplied by Cam is noted but returned 404 and is not a source of truth. This note records state; it does not change Edition 01 or grant permission.
+Matriarch carried out a bounded, read-only asset audit of the whole The Castle workspace and recorded the result in CASTLE_ASSET_AUDIT_2026-11-21.md. That record names the live agent Markdown files and their documented roles, the asset inventory and the current Git state; it was revised on 22 November. It preserves existing uncommitted work and leaves visual inspection, canon approval, CLI/desktop tests and the Gemini SDK kit unresolved. A GitHub reference supplied by Cam is noted but returned 404 and is not a source of truth. This note records state; it does not change Edition 01 or grant permission.
 
-Sources: [MATRIX asset audit and current-state record](#source-matrix-asset-audit-2026-11-21), [Current MATRIX workspace instructions](#source-workspace), [cammaxwel-droid/MATRIX (Cam-supplied reference)](#source-matrix-github).
+Sources: [The Castle asset audit and current-state record](#source-The Castle-asset-audit-2026-11-21), [Current The Castle workspace instructions](#source-workspace), [cammaxwel-droid/The-Castle (Cam-supplied reference)](#source-The Castle-github).
 
-Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current MATRIX workspace instructions](#source-workspace), [ThunderCut — preserve Cam’s game](#source-thundercut-rules), [Toolkit Desktop — validation record](#source-toolkit-validation), [MATRIX asset audit and current-state record](#source-matrix-asset-audit-2026-11-21), [cammaxwel-droid/MATRIX (Cam-supplied reference)](#source-matrix-github).
+Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current The Castle workspace instructions](#source-workspace), [ThunderCut — preserve Cam’s game](#source-thundercut-rules), [Toolkit Desktop — validation record](#source-toolkit-validation), [The Castle asset audit and current-state record](#source-The Castle-asset-audit-2026-11-21), [cammaxwel-droid/The-Castle (Cam-supplied reference)](#source-The Castle-github).
 
 ## 05 / Before We Talk
 
@@ -325,7 +325,7 @@ REVIEW / APPROVAL BOUNDARY: [where to return to Cam]
 
 The value of this menu is in better judgement and better work. Cam’s current request and the relevant project’s current authority still determine what happens next.
 
-Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current MATRIX workspace instructions](#source-workspace).
+Section sources: [Cam’s answers and approved implementation plan](#source-cam), [Current The Castle workspace instructions](#source-workspace).
 
 ## Reading the evidence
 
@@ -350,13 +350,13 @@ The plan approved on 12 November 2026 consolidates Cam’s answers: inventive an
 
 <a id="source-workspace"></a>
 
-### Current MATRIX workspace instructions
+### Current The Castle workspace instructions
 
 *Current working authority*
 
 Preservation, scoped changes, current-source routing and authority, patient work, accurate reporting and separate approval. The persistent working preferences supplied by Cam in this chat also specify the 8 GB laptop, Git checks, one editing owner and approval gates.
 
-[C:/Users/cam2t/Documents/MATRIX/AGENTS.md](<C:/Users/cam2t/Documents/MATRIX/AGENTS.md>)
+[C:/Users/cam2t/Documents/The Castle/AGENTS.md](<C:/Users/cam2t/Documents/The Castle/AGENTS.md>)
 
 <a id="source-apoc"></a>
 
@@ -376,7 +376,7 @@ Supports the design/engineering and process-exploration context. Cam’s selecti
 
 Current source instructions identify application version 1.1.6 and protect scoped work, assets, mechanics, timing and the game’s full-motion decision. These project rules are not automatically transferred to other products.
 
-[C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/source/AGENTS.md](<C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/source/AGENTS.md>)
+[C:/Users/cam2t/Documents/The Castle/PROJECTS/THUNDERCUT/source/AGENTS.md](<C:/Users/cam2t/Documents/The Castle/PROJECTS/THUNDERCUT/source/AGENTS.md>)
 
 <a id="source-thundercut-image"></a>
 
@@ -386,7 +386,7 @@ Current source instructions identify application version 1.1.6 and protect scope
 
 Existing 1920 × 1080 verification capture, copied byte-for-byte. It records appearance at that point; it is not a current-version capture or a test of motion.
 
-[C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/full-motion-no-preference.png](<C:/Users/cam2t/Documents/MATRIX/PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/full-motion-no-preference.png>)
+[C:/Users/cam2t/Documents/The Castle/PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/full-motion-no-preference.png](<C:/Users/cam2t/Documents/The Castle/PROJECTS/THUNDERCUT/verification-1.1.3-final-20261031/full-motion-no-preference.png>)
 
 <a id="source-toolkit-readme"></a>
 
@@ -418,25 +418,25 @@ Existing 1280 × 810 compiled off-screen render, copied byte-for-byte. It exclud
 
 [C:/Users/cam2t/Documents/SOURCE/WINDOWS 11/Toolkit-V5.1-GitHub/Toolkit-Desktop/artifacts/desktop-preview.png](<C:/Users/cam2t/Documents/SOURCE/WINDOWS 11/Toolkit-V5.1-GitHub/Toolkit-Desktop/artifacts/desktop-preview.png>)
 
-<a id="source-matrix-asset-audit-2026-11-21"></a>
+<a id="source-The Castle-asset-audit-2026-11-21"></a>
 
-### MATRIX asset audit and current-state record
+### The Castle asset audit and current-state record
 
 *Dated read-only record, not approval*
 
-Bounded inventory of the whole MATRIX workspace recorded on 21 November and revised on 22 November 2026: workspace shape, live agent Markdown files and roles, asset counts, Git state and explicit untested limits. A 16-file metadata pass was run; its per-file detail was removed at Cam's 22 November instruction. Visual inspection and canon approval were not performed.
+Bounded inventory of the whole The Castle workspace recorded on 21 November and revised on 22 November 2026: workspace shape, live agent Markdown files and roles, asset counts, Git state and explicit untested limits. A 16-file metadata pass was run; its per-file detail was removed at Cam's 22 November instruction. Visual inspection and canon approval were not performed.
 
-[C:/Users/cam2t/Documents/MATRIX/MATRIX_ASSET_AUDIT_2026-11-21.md](<C:/Users/cam2t/Documents/MATRIX/MATRIX_ASSET_AUDIT_2026-11-21.md>)
+[C:/Users/cam2t/Documents/The Castle/CASTLE_ASSET_AUDIT_2026-11-21.md](<C:/Users/cam2t/Documents/The Castle/CASTLE_ASSET_AUDIT_2026-11-21.md>)
 
-<a id="source-matrix-github"></a>
+<a id="source-The Castle-github"></a>
 
-### cammaxwel-droid/MATRIX (Cam-supplied reference)
+### cammaxwel-droid/The-Castle (Cam-supplied reference)
 
 *Reference, not verified*
 
 Supplied by Cam on 22 November 2026. Returned 404 from this session, so it is recorded as a reference only and was not used as a source of truth.
 
-[Official source](https://github.com/cammaxwel-droid/MATRIX)
+[Official source](https://github.com/cammaxwel-droid/The-Castle)
 
 ---
 

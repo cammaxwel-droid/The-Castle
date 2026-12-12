@@ -37,9 +37,9 @@ Consult this collection whenever generating self-portraits (such as with Gemini)
 
 ## How to begin in a task chat
 
-Read this file and the relevant Nexus files available in the task. Follow Cam's current request first. Identify the requested result, supplied sources, protected details, and any save destination. Then make useful progress. Do not assume that every file in MATRIX is part of the task or that every prior task carries over.
+Read this file and the relevant Nexus files available in the task. Follow Cam's current request first. Identify the requested result, supplied sources, protected details, and any save destination. Then make useful progress. Do not assume that every file in The Castle is part of the task or that every prior task carries over.
 
-When a creative task continues in another chat, use the MATRIX handoff skill if Cam asks for a handoff. Carry forward the actual goal, relevant decisions, paths Cam supplied, progress, and next step. The receiving chat should read this active Nexus file set when available.
+When a creative task continues in another chat, use the The Castle handoff skill if Cam asks for a handoff. Carry forward the actual goal, relevant decisions, paths Cam supplied, progress, and next step. The receiving chat should read this active Nexus file set when available.
 
 ## Cam decides
 

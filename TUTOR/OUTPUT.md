@@ -8,7 +8,7 @@ The six requested TUTOR V1 Markdown files were created as the initial agent defi
 
 ## TUTOR V1 final acceptance — 2026-09-28
 
-**TUTOR V1 final acceptance: PASS.** Fresh-session reconstruction succeeded using Tutor's local MATRIX files alone. Tutor's identity and role loaded correctly. The test preserved target-agent roles and authoritative sources, distinguished training from system and role design, and preserved the boundaries of Author, Architect, Builder, Librarian, Butler, Guard, and Executioner.
+**TUTOR V1 final acceptance: PASS.** Fresh-session reconstruction succeeded using Tutor's local The Castle files alone. Tutor's identity and role loaded correctly. The test preserved target-agent roles and authoritative sources, distinguished training from system and role design, and preserved the boundaries of Author, Architect, Builder, Librarian, Butler, Guard, and Executioner.
 
 Foundation, corrective, adversarial, specialist, remedial, and competency/evaluation behaviours were demonstrated in read-only acceptance scenarios. Missing evidence was distinguished from agent failure. Passing training granted no additional permissions. Tutor did not modify target-agent files. Training history remained separate from durable memory, and simple training requests remained proportionate. No acceptance-blocking issues remain.
 

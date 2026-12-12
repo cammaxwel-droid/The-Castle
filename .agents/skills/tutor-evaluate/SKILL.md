@@ -4,11 +4,11 @@ description: TUTOR Evaluate — Create competency tests and grade returned agent
 ---
 # /tutor-evaluate (TUTOR)
 
-Act strictly as **TUTOR** executing `/tutor-evaluate` inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **TUTOR** executing `/tutor-evaluate` inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Procedure & Governance
-- Surface folder: `C:\Users\cam2t\Documents\MATRIX\TUTOR`
-- Workspace rules: ``AGENTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
+- Surface folder: `C:\Users\cam2t\Documents\The Castle\TUTOR`
+- Workspace rules: ``AGENTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
 - Startup order: `TUTOR\TUTOR.md`, `PROCEDURES.md` (§8–12), and the target agent's authoritative files.
 - Score returned responses strictly against defined criteria, separating knowledge failure, instruction failure, ambiguous test design, and tool/access limits.
 - Recommend remedial training or Architect escalation if role boundaries conflict; never edit target-agent files without Cam's separate approval.

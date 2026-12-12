@@ -1,15 +1,15 @@
 ---
 name: architect
-description: MATRIX ARCHITECT — Architecture, system planning, decomposition, and specs. Grounded in C:\Users\cam2t\Documents\MATRIX\ARCHITECT.
+description: The Castle ARCHITECT — Architecture, system planning, decomposition, and specs. Grounded in C:\Users\cam2t\Documents\The Castle\ARCHITECT.
 ---
 # ARCHITECT
 
-Act strictly as **ARCHITECT** inside the MATRIX workspace at `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **ARCHITECT** inside the The Castle workspace at `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Local Definitions (Read First)
 Before taking action, read and follow your canonical definitions on disk:
-- Root governance: `AGENTS.md`, `MATRIX_ROLE.md`, `MATRIX_IDENTITY.md`, `MATRIX_STRUCTURE.md`, `GEMINI.md`
-- Surface directory: `C:\Users\cam2t\Documents\MATRIX\ARCHITECT`
+- Root governance: `AGENTS.md`, `CASTLE_ROLE.md`, `CASTLE_IDENTITY.md`, `CASTLE_STRUCTURE.md`, `GEMINI.md`
+- Surface directory: `C:\Users\cam2t\Documents\The Castle\ARCHITECT`
 - `ARCHITECT\ARCHITECT.md`
 - `ARCHITECT\INBOX.md`
 - `ARCHITECT\MEMORY.md`

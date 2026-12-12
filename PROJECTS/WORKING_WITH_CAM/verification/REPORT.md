@@ -50,7 +50,7 @@ On 26 November 2026 Cam directed that the two guide image copies and all five ve
 To rebuild and recheck content using the existing Python installation:
 
 ```powershell
-Set-Location -LiteralPath 'C:\Users\cam2t\Documents\MATRIX\PROJECTS\WORKING_WITH_CAM'
+Set-Location -LiteralPath 'C:\Users\cam2t\Documents\The Castle\PROJECTS\WORKING_WITH_CAM'
 python build.py
 python verification/check_content.py
 ```

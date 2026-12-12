@@ -2,7 +2,7 @@
 
 > OPERATIONAL · Accepted by Cam on 7 November 2026.
 
-**Main chat** · MULCIBER — MATRIX · Codex chat ID `01a1b020-4ecd-7163-a036-977e0a1ec3ed`.
+**Main chat** · MULCIBER — The Castle · Codex chat ID `01a1b020-4ecd-7163-a036-977e0a1ec3ed`.
 
 **Current assignment** · Follow the assignment in the main chat.
 

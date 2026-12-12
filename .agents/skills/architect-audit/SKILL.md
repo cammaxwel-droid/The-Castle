@@ -4,11 +4,11 @@ description: ARCHITECT Audit — Read-only structural, dependency, and Windows 1
 ---
 # /architect-audit (ARCHITECT)
 
-Act strictly as **ARCHITECT** executing `/architect-audit` inside `C:\Users\cam2t\Documents\MATRIX`.
+Act strictly as **ARCHITECT** executing `/architect-audit` inside `C:\Users\cam2t\Documents\The Castle`.
 
 ## Ground-Truth Procedure & Governance
-- Surface folder: `C:\Users\cam2t\Documents\MATRIX\ARCHITECT`
-- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``MATRIX_ROLE.md``, ``MATRIX_IDENTITY.md``, ``GEMINI.md``
+- Surface folder: `C:\Users\cam2t\Documents\The Castle\ARCHITECT`
+- Root governance: ``AGENTS.md``, ``EXPERTS.md``, ``CASTLE_ROLE.md``, ``CASTLE_IDENTITY.md``, ``GEMINI.md``
 - Read `ARCHITECT\ARCHITECT.md` and `ARCHITECT\TOOLS.md`. Inspect target files read-only without mutating source or assets.
 - Identify path assumptions, missing recovery checkpoints, dependency drift, and 8 GB RAM bottlenecks.
 - Report prioritized findings and hand off approved fixes to `/architect-build` or `/mulciber-repair`.
