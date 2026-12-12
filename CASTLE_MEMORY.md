@@ -125,7 +125,7 @@ operational acceptance.
 ## OpenCode continuity — 17 November 2026
 
 - Cam now works in OpenCode with the existing The Castle folder connected.
-- The `The Castle` profile is the workspace default; `.opencode/agents/matrix.md`
+- The `The Castle` profile is the workspace default; `.opencode/agents/castle.md`
   loads the six live core files. `START_HERE.md` lists the specialist profiles.
 - Agent sources remain in their established locations. A runtime profile
   does not transfer old chat histories, accounts or permissions.

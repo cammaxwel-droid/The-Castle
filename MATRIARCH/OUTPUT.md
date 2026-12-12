@@ -137,7 +137,7 @@ Targeted specialist corrections:
 
 OpenCode entry profiles:
 
-- `.opencode/agents/matrix.md`
+- `.opencode/agents/castle.md`
 - `.opencode/agents/matriarch.md`
 - `.opencode/agents/architect.md`
 - `.opencode/agents/author.md`

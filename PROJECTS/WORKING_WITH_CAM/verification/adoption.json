@@ -18,10 +18,10 @@
       "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/The Castle/START_HERE.md"
     },
     {
-      "path": "C:/Users/cam2t/Documents/The Castle/MATRIX.md",
+      "path": "C:/Users/cam2t/Documents/The Castle/The Castle.md",
       "before_sha256": "a1cb2438abf4d40c5880d68868937b2d02bb10d00969305005fad7c42e6ebd7f",
       "after_sha256": "9f8e4168ef37aae08a08ea9d3f304d4ad0bcbb5995b7cb287ca6c893ef7c07de",
-      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/The Castle/MATRIX.md"
+      "before_snapshot": "checkpoints/2026-11-13-guide-adoption/before/MATRIX/MATRIX.md"
     },
     {
       "path": "C:/Users/cam2t/Documents/The Castle/ARCHITECT/ARCHITECT.md",
